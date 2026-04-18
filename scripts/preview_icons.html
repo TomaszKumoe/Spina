@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><title>Preview</title>
+<style>
+body { background:#222; margin:0; padding:16px; font-family:sans-serif; }
+.grid { display:flex; flex-wrap:wrap; gap:8px; }
+.item { background:#fff; border-radius:8px; padding:6px; width:110px; text-align:center; }
+.item img { width:80px; height:80px; object-fit:contain; }
+.item div { font-size:9px; color:#333; margin-top:4px; word-break:break-all; }
+</style>
+</head>
+<body>
+<div class="grid" id="g"></div>
+<script>
+const NAMES = [
+  'Mozg','Mozdzek','Przysadka','Czaszka','Oko','Ucho','Nos','Usta','Jezyk','Siatkowka',
+  'Receptory','Slinianki','Krtan','Tarczyca','Migdalki','Tchawica','Przelyk','Wezly_chlonne',
+  'Serce','Miesien_sercowy','Pluca','Pecherzyki_plucne','Oskrzela','Przepona','Zebra','Grasica',
+  'Tetnice','Zyly','Kapilary','Erytrocyty','Osocze','Chlonka','Naczynia_limfatyczne',
+  'Watroba','Zoladek','Sledziona','Trzustka','Jelito_cienkie','Jelito_grube','Nerki','Nerka',
+  'Nadnercza','Tetnica_nerkowa','Nefron','Moczowody','Kregoslup','Rdzen_kregowy',
+  'Pecherz_moczowy','Cewka_moczowa','Macica','Jajniki','Komorka_jajowa','Zaplodnienie',
+  'Jadra','Plemniki','Miednica','Kosc_udowa','Rzepka','Chrzastka','Stawy','Triceps',
+  'Miesnie_poprzecznie_prazkowane','Miesnie_gladkie','Sciegna','Nerwy','Neurony','Synapsy',
+  'Synapsa','Neurotransmiter','Odruchy','Hormony','Glukagon','Insulina','Skora','Naskorek',
+  'Skora_wlasciwa','Tkanka_podskorna','Wlosy','Paznokcie','Gruczoly_potowe','Gruczoly_lojowe'
+];
+const g = document.getElementById('g');
+NAMES.forEach(n => {
+  const d = document.createElement('div');
+  d.className = 'item';
+  d.innerHTML = `<img src="../icons_clean/${n}.png" onerror="this.style.border='2px solid red'"><div>${n}</div>`;
+  g.appendChild(d);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,388 @@
+[
+  {
+    "concept": "Cewka moczowa",
+    "info": {
+      "en_name": "Ureter",
+      "view": "front",
+      "shape_desc": "long narrow tube",
+      "color": "deep red",
+      "key_features": "peristaltic movement",
+      "avoid": "bulging or kinking"
+    },
+    "positive": "v3ct0r style, 2d flat vector icon, Ureter, long narrow tube, front view, peristaltic movement, deep red color, solid flat color fills, crisp sharp outlines, hard edges, high contrast borders, completely flat no depth, svg style, minimal shapes, no shading, no shadows, pure white background, bold saturated colors, razor sharp lines",
+    "negative": "bulging or kinking, (3d:2.0), realistic, photo, render, shading, soft shading, highlights, specular, depth, shadows, gradients, blur, blurry, soft edges, fuzzy, out of focus, embossed, pastel wash, watercolor, sketch, hand drawn, complex background, text, labels"
+  },
+  {
+    "concept": "Chrząstka",
+    "info": {
+      "en_name": "Cricoid cartilage",
+      "view": "front",
+      "shape_desc": "shield trapezoid cartilage",
+      "color": "pale yellow",
+      "key_features": "three lateral processes",
+      "avoid": "round or smooth surface"
+    },
+    "positive": "v3ct0r style, 2d flat vector icon, Cricoid cartilage, shield trapezoid cartilage, front view, three lateral processes, pale yellow color, solid flat color fills, crisp sharp outlines, hard edges, high contrast borders, completely flat no depth, svg style, minimal shapes, no shading, no shadows, pure white background, bold saturated colors, razor sharp lines",
+    "negative": "round or smooth surface, (3d:2.0), realistic, photo, render, shading, soft shading, highlights, specular, depth, shadows, gradients, blur, blurry, soft edges, fuzzy, out of focus, embossed, pastel wash, watercolor, sketch, hand drawn, complex background, text, labels"
+  },
+  {
+    "concept": "Czaszka",
+    "info": {
+      "en_name": "Skull",
+      "view": "front",
+      "shape_desc": "bony irregular shape",
+      "color": "bone white",
+      "key_features": "various bone projections",
+      "avoid": "detailed internal structures"
+    },
+    "positive": "v3ct0r style, 2d flat vector icon, Skull, bony irregular shape, front view, various bone projections, bone white color, solid flat color fills, crisp sharp outlines, hard edges, high contrast borders, completely flat no depth, svg style, minimal shapes, no shading, no shadows, pure white background, bold saturated colors, razor sharp lines",
+    "negative": "detailed internal structures, (3d:2.0), realistic, photo, render, shading, soft shading, highlights, specular, depth, shadows, gradients, blur, blurry, soft edges, fuzzy, out of focus, embossed, pastel wash, watercolor, sketch, hand drawn, complex background, text, labels"
+  },
+  {
+    "concept": "Erytrocyty",
+    "info": {
+      "en_name": "Red Blood Cells",
+      "view": "side",
+      "shape_desc": "flexible disk shape",
+      "color": "deep red",
+      "key_features": "central nucleus",
+      "avoid": " visible cytoplasmic organelles"
+    },
+    "positive": "v3ct0r style, 2d flat vector icon, Red Blood Cells, flexible disk shape, side view, central nucleus, deep red color, solid flat color fills, crisp sharp outlines, hard edges, high contrast borders, completely flat no depth, svg style, minimal shapes, no shading, no shadows, pure white background, bold saturated colors, razor sharp lines",
+    "negative": " visible cytoplasmic organelles, (3d:2.0), realistic, photo, render, shading, soft shading, highlights, specular, depth, shadows, gradients, blur, blurry, soft edges, fuzzy, out of focus, embossed, pastel wash, watercolor, sketch, hand drawn, complex background, text, labels"
+  },
+  {
+    "concept": "Jelito cienkie",
+    "info": {
+      "en_name": "Thin Intestine",
+      "view": "side",
+      "shape_desc": "long narrow tube",
+      "color": "pale pink",
+      "key_features": "many small villi",
+      "avoid": "fatty appearance, no visible lumen"
+    },
+    "positive": "v3ct0r style, 2d flat vector icon, Thin Intestine, long narrow tube, side view, many small villi, pale pink color, solid flat color fills, crisp sharp outlines, hard edges, high contrast borders, completely flat no depth, svg style, minimal shapes, no shading, no shadows, pure white background, bold saturated colors, razor sharp lines",
+    "negative": "fatty appearance, no visible lumen, (3d:2.0), realistic, photo, render, shading, soft shading, highlights, specular, depth, shadows, gradients, blur, blurry, soft edges, fuzzy, out of focus, embossed, pastel wash, watercolor, sketch, hand drawn, complex background, text, labels"
+  },
+  {
+    "concept": "Jelito grube",
+    "info": {
+      "en_name": "Large Intestine",
+      "view": "front",
+      "shape_desc": "Long thin muscular tube",
+      "color": "pale pinkish grey",
+      "key_features": "folded into loops",
+      "avoid": "visible contents, excessive folds"
+    },
+    "positive": "v3ct0r style, 2d flat vector icon, Large Intestine, Long thin muscular tube, front view, folded into loops, pale pinkish grey color, solid flat color fills, crisp sharp outlines, hard edges, high contrast borders, completely flat no depth, svg style, minimal shapes, no shading, no shadows, pure white background, bold saturated colors, razor sharp lines",
+    "negative": "visible contents, excessive folds, (3d:2.0), realistic, photo, render, shading, soft shading, highlights, specular, depth, shadows, gradients, blur, blurry, soft edges, fuzzy, out of focus, embossed, pastel wash, watercolor, sketch, hand drawn, complex background, text, labels"
+  },
+  {
+    "concept": "Kapilary",
+    "info": {
+      "en_name": "Capillary",
+      "view": "front",
+      "shape_desc": "tiny, winding tube",
+      "color": "deep red",
+      "key_features": "network of short tubes",
+      "avoid": "large vessels, prominent walls"
+    },
+    "positive": "v3ct0r style, 2d flat vector icon, Capillary, tiny, winding tube, front view, network of short tubes, deep red color, solid flat color fills, crisp sharp outlines, hard edges, high contrast borders, completely flat no depth, svg style, minimal shapes, no shading, no shadows, pure white background, bold saturated colors, razor sharp lines",
+    "negative": "large vessels, prominent walls, (3d:2.0), realistic, photo, render, shading, soft shading, highlights, specular, depth, shadows, gradients, blur, blurry, soft edges, fuzzy, out of focus, embossed, pastel wash, watercolor, sketch, hand drawn, complex background, text, labels"
+  },
+  {
+    "concept": "Kość udowa",
+    "info": {
+      "en_name": "Femur",
+      "view": "front",
+      "shape_desc": "long cylindrical bone",
+      "color": "white",
+      "key_features": "tubular shaft with condyles",
+      "avoid": "cartilaginous joint, no surrounding muscles"
+    },
+    "positive": "v3ct0r style, 2d flat vector icon, Femur, long cylindrical bone, front view, tubular shaft with condyles, white color, solid flat color fills, crisp sharp outlines, hard edges, high contrast borders, completely flat no depth, svg style, minimal shapes, no shading, no shadows, pure white background, bold saturated colors, razor sharp lines",
+    "negative": "cartilaginous joint, no surrounding muscles, (3d:2.0), realistic, photo, render, shading, soft shading, highlights, specular, depth, shadows, gradients, blur, blurry, soft edges, fuzzy, out of focus, embossed, pastel wash, watercolor, sketch, hand drawn, complex background, text, labels"
+  },
+  {
+    "concept": "Krew",
+    "info": {
+      "en_name": "Aorta",
+      "view": "front",
+      "shape_desc": "large muscular tube",
+      "color": "deep red",
+      "key_features": "curved wide diameter",
+      "avoid": "artery with multiple branches"
+    },
+    "positive": "v3ct0r style, 2d flat vector icon, Aorta, large muscular tube, front view, curved wide diameter, deep red color, solid flat color fills, crisp sharp outlines, hard edges, high contrast borders, completely flat no depth, svg style, minimal shapes, no shading, no shadows, pure white background, bold saturated colors, razor sharp lines",
+    "negative": "artery with multiple branches, (3d:2.0), realistic, photo, render, shading, soft shading, highlights, specular, depth, shadows, gradients, blur, blurry, soft edges, fuzzy, out of focus, embossed, pastel wash, watercolor, sketch, hand drawn, complex background, text, labels"
+  },
+  {
+    "concept": "Kręgosłup",
+    "info": {
+      "en_name": "Spine",
+      "view": "side",
+      "shape_desc": "long curved column",
+      "color": "deep yellow-brown",
+      "key_features": "vertebrae stacked rings",
+      "avoid": "smooth continuous surface"
+    },
+    "positive": "v3ct0r style, 2d flat vector icon, Spine, long curved column, side view, vertebrae stacked rings, deep yellow-brown color, solid flat color fills, crisp sharp outlines, hard edges, high contrast borders, completely flat no depth, svg style, minimal shapes, no shading, no shadows, pure white background, bold saturated colors, razor sharp lines",
+    "negative": "smooth continuous surface, (3d:2.0), realistic, photo, render, shading, soft shading, highlights, specular, depth, shadows, gradients, blur, blurry, soft edges, fuzzy, out of focus, embossed, pastel wash, watercolor, sketch, hand drawn, complex background, text, labels"
+  },
+  {
+    "concept": "Miednica",
+    "info": {
+      "en_name": "Thigh",
+      "view": "side",
+      "shape_desc": "long slender muscle",
+      "color": "deep red",
+      "key_features": "two heads origin",
+      "avoid": "isolated limb with no context"
+    },
+    "positive": "v3ct0r style, 2d flat vector icon, Thigh, long slender muscle, side view, two heads origin, deep red color, solid flat color fills, crisp sharp outlines, hard edges, high contrast borders, completely flat no depth, svg style, minimal shapes, no shading, no shadows, pure white background, bold saturated colors, razor sharp lines",
+    "negative": "isolated limb with no context, (3d:2.0), realistic, photo, render, shading, soft shading, highlights, specular, depth, shadows, gradients, blur, blurry, soft edges, fuzzy, out of focus, embossed, pastel wash, watercolor, sketch, hand drawn, complex background, text, labels"
+  },
+  {
+    "concept": "Moczowody",
+    "info": {
+      "en_name": "Urinary Ureters",
+      "view": "front",
+      "shape_desc": "long winding tube",
+      "color": "dull yellow-brown",
+      "key_features": "thin muscular layer",
+      "avoid": [
+        "visible kidneys",
+        "open bladder"
+      ]
+    },
+    "positive": "v3ct0r style, 2d flat vector icon, Urinary Ureters, long winding tube, front view, thin muscular layer, dull yellow-brown color, solid flat color fills, crisp sharp outlines, hard edges, high contrast borders, completely flat no depth, svg style, minimal shapes, no shading, no shadows, pure white background, bold saturated colors, razor sharp lines",
+    "negative": "['visible kidneys', 'open bladder'], (3d:2.0), realistic, photo, render, shading, soft shading, highlights, specular, depth, shadows, gradients, blur, blurry, soft edges, fuzzy, out of focus, embossed, pastel wash, watercolor, sketch, hand drawn, complex background, text, labels"
+  },
+  {
+    "concept": "Nefron",
+    "info": {
+      "en_name": "Nephron",
+      "view": "front",
+      "shape_desc": "hollow muscular tube",
+      "color": "pinkish-red",
+      "key_features": "tiny looped structure",
+      "avoid": "simplistic diagram, unclear details"
+    },
+    "positive": "v3ct0r style, 2d flat vector icon, Nephron, hollow muscular tube, front view, tiny looped structure, pinkish-red color, solid flat color fills, crisp sharp outlines, hard edges, high contrast borders, completely flat no depth, svg style, minimal shapes, no shading, no shadows, pure white background, bold saturated colors, razor sharp lines",
+    "negative": "simplistic diagram, unclear details, (3d:2.0), realistic, photo, render, shading, soft shading, highlights, specular, depth, shadows, gradients, blur, blurry, soft edges, fuzzy, out of focus, embossed, pastel wash, watercolor, sketch, hand drawn, complex background, text, labels"
+  },
+  {
+    "concept": "Nerki",
+    "info": {
+      "en_name": "Kidney",
+      "view": "side",
+      "shape_desc": "bean shaped organ",
+      "color": "pinkish red",
+      "key_features": "hilum at top",
+      "avoid": "not visible in abdominal cavity"
+    },
+    "positive": "v3ct0r style, 2d flat vector icon, Kidney, bean shaped organ, side view, hilum at top, pinkish red color, solid flat color fills, crisp sharp outlines, hard edges, high contrast borders, completely flat no depth, svg style, minimal shapes, no shading, no shadows, pure white background, bold saturated colors, razor sharp lines",
+    "negative": "not visible in abdominal cavity, (3d:2.0), realistic, photo, render, shading, soft shading, highlights, specular, depth, shadows, gradients, blur, blurry, soft edges, fuzzy, out of focus, embossed, pastel wash, watercolor, sketch, hand drawn, complex background, text, labels"
+  },
+  {
+    "concept": "Osocze",
+    "info": {
+      "en_name": "Bone Marrow",
+      "view": "side",
+      "shape_desc": "hollow spongy cavity",
+      "color": "deep red",
+      "key_features": "porous network within cancellous bone",
+      "avoid": "clear liquid or distinct cell clusters"
+    },
+    "positive": "v3ct0r style, 2d flat vector icon, Bone Marrow, hollow spongy cavity, side view, porous network within cancellous bone, deep red color, solid flat color fills, crisp sharp outlines, hard edges, high contrast borders, completely flat no depth, svg style, minimal shapes, no shading, no shadows, pure white background, bold saturated colors, razor sharp lines",
+    "negative": "clear liquid or distinct cell clusters, (3d:2.0), realistic, photo, render, shading, soft shading, highlights, specular, depth, shadows, gradients, blur, blurry, soft edges, fuzzy, out of focus, embossed, pastel wash, watercolor, sketch, hand drawn, complex background, text, labels"
+  },
+  {
+    "concept": "Przełyk",
+    "info": {
+      "en_name": "Esophagus",
+      "view": "side",
+      "shape_desc": "long muscular tube",
+      "color": "deep pink",
+      "key_features": "vertical tube with rings",
+      "avoid": [
+        "flat",
+        "broad"
+      ]
+    },
+    "positive": "v3ct0r style, 2d flat vector icon, Esophagus, long muscular tube, side view, vertical tube with rings, deep pink color, solid flat color fills, crisp sharp outlines, hard edges, high contrast borders, completely flat no depth, svg style, minimal shapes, no shading, no shadows, pure white background, bold saturated colors, razor sharp lines",
+    "negative": "['flat', 'broad'], (3d:2.0), realistic, photo, render, shading, soft shading, highlights, specular, depth, shadows, gradients, blur, blurry, soft edges, fuzzy, out of focus, embossed, pastel wash, watercolor, sketch, hand drawn, complex background, text, labels"
+  },
+  {
+    "concept": "Pęcherz moczowy",
+    "info": {
+      "en_name": "Bladder",
+      "view": "side",
+      "shape_desc": "hollow muscular sac",
+      "color": "deep blue",
+      "key_features": "distensible wall",
+      "avoid": "no clear boundaries, no prominent ridges"
+    },
+    "positive": "v3ct0r style, 2d flat vector icon, Bladder, hollow muscular sac, side view, distensible wall, deep blue color, solid flat color fills, crisp sharp outlines, hard edges, high contrast borders, completely flat no depth, svg style, minimal shapes, no shading, no shadows, pure white background, bold saturated colors, razor sharp lines",
+    "negative": "no clear boundaries, no prominent ridges, (3d:2.0), realistic, photo, render, shading, soft shading, highlights, specular, depth, shadows, gradients, blur, blurry, soft edges, fuzzy, out of focus, embossed, pastel wash, watercolor, sketch, hand drawn, complex background, text, labels"
+  },
+  {
+    "concept": "Rzepka",
+    "info": {
+      "en_name": "Faucial pad",
+      "view": "side",
+      "shape_desc": "Triangular mass of tissue",
+      "color": "pinkish white",
+      "key_features": "prominent at the angle of jaw",
+      "avoid": "distinct facial features other than Rzepka"
+    },
+    "positive": "v3ct0r style, 2d flat vector icon, Faucial pad, Triangular mass of tissue, side view, prominent at the angle of jaw, pinkish white color, solid flat color fills, crisp sharp outlines, hard edges, high contrast borders, completely flat no depth, svg style, minimal shapes, no shading, no shadows, pure white background, bold saturated colors, razor sharp lines",
+    "negative": "distinct facial features other than Rzepka, (3d:2.0), realistic, photo, render, shading, soft shading, highlights, specular, depth, shadows, gradients, blur, blurry, soft edges, fuzzy, out of focus, embossed, pastel wash, watercolor, sketch, hand drawn, complex background, text, labels"
+  },
+  {
+    "concept": "Serce",
+    "info": {
+      "en_name": "Heart",
+      "view": "front",
+      "shape_desc": "hollow muscular sac",
+      "color": "deep red",
+      "key_features": "atrioventricular septum",
+      "avoid": [
+        "flat",
+        " compact"
+      ]
+    },
+    "positive": "v3ct0r style, 2d flat vector icon, Heart, hollow muscular sac, front view, atrioventricular septum, deep red color, solid flat color fills, crisp sharp outlines, hard edges, high contrast borders, completely flat no depth, svg style, minimal shapes, no shading, no shadows, pure white background, bold saturated colors, razor sharp lines",
+    "negative": "['flat', ' compact'], (3d:2.0), realistic, photo, render, shading, soft shading, highlights, specular, depth, shadows, gradients, blur, blurry, soft edges, fuzzy, out of focus, embossed, pastel wash, watercolor, sketch, hand drawn, complex background, text, labels"
+  },
+  {
+    "concept": "Stawy",
+    "info": {
+      "en_name": "Joints",
+      "view": "side",
+      "shape_desc": "varied complex",
+      "color": "no specific color",
+      "key_features": "movable articulation",
+      "avoid": "single uniform shape"
+    },
+    "positive": "v3ct0r style, 2d flat vector icon, Joints, varied complex, side view, movable articulation, no specific color color, solid flat color fills, crisp sharp outlines, hard edges, high contrast borders, completely flat no depth, svg style, minimal shapes, no shading, no shadows, pure white background, bold saturated colors, razor sharp lines",
+    "negative": "single uniform shape, (3d:2.0), realistic, photo, render, shading, soft shading, highlights, specular, depth, shadows, gradients, blur, blurry, soft edges, fuzzy, out of focus, embossed, pastel wash, watercolor, sketch, hand drawn, complex background, text, labels"
+  },
+  {
+    "concept": "Trzustka",
+    "info": {
+      "en_name": "Pancreas",
+      "view": "side",
+      "shape_desc": "bean shaped organ",
+      "color": "deep yellow-brown",
+      "key_features": "rounded head and body",
+      "avoid": "clear visibility of surrounding vessels"
+    },
+    "positive": "v3ct0r style, 2d flat vector icon, Pancreas, bean shaped organ, side view, rounded head and body, deep yellow-brown color, solid flat color fills, crisp sharp outlines, hard edges, high contrast borders, completely flat no depth, svg style, minimal shapes, no shading, no shadows, pure white background, bold saturated colors, razor sharp lines",
+    "negative": "clear visibility of surrounding vessels, (3d:2.0), realistic, photo, render, shading, soft shading, highlights, specular, depth, shadows, gradients, blur, blurry, soft edges, fuzzy, out of focus, embossed, pastel wash, watercolor, sketch, hand drawn, complex background, text, labels"
+  },
+  {
+    "concept": "Tętnica nerkowa",
+    "info": {
+      "en_name": "Renal artery",
+      "view": "side",
+      "shape_desc": "long muscular tube",
+      "color": "deep red",
+      "key_features": "three main branches",
+      "avoid": "multiple segments with unclear origin"
+    },
+    "positive": "v3ct0r style, 2d flat vector icon, Renal artery, long muscular tube, side view, three main branches, deep red color, solid flat color fills, crisp sharp outlines, hard edges, high contrast borders, completely flat no depth, svg style, minimal shapes, no shading, no shadows, pure white background, bold saturated colors, razor sharp lines",
+    "negative": "multiple segments with unclear origin, (3d:2.0), realistic, photo, render, shading, soft shading, highlights, specular, depth, shadows, gradients, blur, blurry, soft edges, fuzzy, out of focus, embossed, pastel wash, watercolor, sketch, hand drawn, complex background, text, labels"
+  },
+  {
+    "concept": "Tętnice",
+    "info": {
+      "en_name": "Arteries",
+      "view": "front",
+      "shape_desc": "long muscular tubes",
+      "color": "deep red",
+      "key_features": "elastic walls with ridges",
+      "avoid": "irregular shapes, no distinct features"
+    },
+    "positive": "v3ct0r style, 2d flat vector icon, Arteries, long muscular tubes, front view, elastic walls with ridges, deep red color, solid flat color fills, crisp sharp outlines, hard edges, high contrast borders, completely flat no depth, svg style, minimal shapes, no shading, no shadows, pure white background, bold saturated colors, razor sharp lines",
+    "negative": "irregular shapes, no distinct features, (3d:2.0), realistic, photo, render, shading, soft shading, highlights, specular, depth, shadows, gradients, blur, blurry, soft edges, fuzzy, out of focus, embossed, pastel wash, watercolor, sketch, hand drawn, complex background, text, labels"
+  },
+  {
+    "concept": "Usta",
+    "info": {
+      "en_name": "Mandible",
+      "view": "side",
+      "shape_desc": "long flat bone",
+      "color": "white",
+      "key_features": "angle with ramus",
+      "avoid": "symmetrical skull"
+    },
+    "positive": "v3ct0r style, 2d flat vector icon, Mandible, long flat bone, side view, angle with ramus, white color, solid flat color fills, crisp sharp outlines, hard edges, high contrast borders, completely flat no depth, svg style, minimal shapes, no shading, no shadows, pure white background, bold saturated colors, razor sharp lines",
+    "negative": "symmetrical skull, (3d:2.0), realistic, photo, render, shading, soft shading, highlights, specular, depth, shadows, gradients, blur, blurry, soft edges, fuzzy, out of focus, embossed, pastel wash, watercolor, sketch, hand drawn, complex background, text, labels"
+  },
+  {
+    "concept": "Wątroba",
+    "info": {
+      "en_name": "Liver",
+      "view": "front",
+      "shape_desc": "lobulated organ",
+      "color": "deep yellow-brown",
+      "key_features": "multiple lobes with veins",
+      "avoid": "smooth surface, no visible vessels"
+    },
+    "positive": "v3ct0r style, 2d flat vector icon, Liver, lobulated organ, front view, multiple lobes with veins, deep yellow-brown color, solid flat color fills, crisp sharp outlines, hard edges, high contrast borders, completely flat no depth, svg style, minimal shapes, no shading, no shadows, pure white background, bold saturated colors, razor sharp lines",
+    "negative": "smooth surface, no visible vessels, (3d:2.0), realistic, photo, render, shading, soft shading, highlights, specular, depth, shadows, gradients, blur, blurry, soft edges, fuzzy, out of focus, embossed, pastel wash, watercolor, sketch, hand drawn, complex background, text, labels"
+  },
+  {
+    "concept": "Ślinianki",
+    "info": {
+      "en_name": "Adrenal glands",
+      "view": "front",
+      "shape_desc": "bean shaped organs",
+      "color": "yellow-brown",
+      "key_features": "bulbous capsules",
+      "avoid": "unilateral position"
+    },
+    "positive": "v3ct0r style, 2d flat vector icon, Adrenal glands, bean shaped organs, front view, bulbous capsules, yellow-brown color, solid flat color fills, crisp sharp outlines, hard edges, high contrast borders, completely flat no depth, svg style, minimal shapes, no shading, no shadows, pure white background, bold saturated colors, razor sharp lines",
+    "negative": "unilateral position, (3d:2.0), realistic, photo, render, shading, soft shading, highlights, specular, depth, shadows, gradients, blur, blurry, soft edges, fuzzy, out of focus, embossed, pastel wash, watercolor, sketch, hand drawn, complex background, text, labels"
+  },
+  {
+    "concept": "Żebra",
+    "info": {
+      "en_name": "Spine",
+      "view": "side",
+      "shape_desc": "long curved vertebral column",
+      "color": "yellow-brown",
+      "key_features": "distinctive curve and vertebrae",
+      "avoid": "smooth surface, no disc spaces"
+    },
+    "positive": "v3ct0r style, 2d flat vector icon, Spine, long curved vertebral column, side view, distinctive curve and vertebrae, yellow-brown color, solid flat color fills, crisp sharp outlines, hard edges, high contrast borders, completely flat no depth, svg style, minimal shapes, no shading, no shadows, pure white background, bold saturated colors, razor sharp lines",
+    "negative": "smooth surface, no disc spaces, (3d:2.0), realistic, photo, render, shading, soft shading, highlights, specular, depth, shadows, gradients, blur, blurry, soft edges, fuzzy, out of focus, embossed, pastel wash, watercolor, sketch, hand drawn, complex background, text, labels"
+  },
+  {
+    "concept": "Żołądek",
+    "info": {
+      "en_name": "Stomach",
+      "view": "side",
+      "shape_desc": "dome-shaped organ",
+      "color": "deep red",
+      "key_features": "two large curvatures",
+      "avoid": "flattened, linear appearance"
+    },
+    "positive": "v3ct0r style, 2d flat vector icon, Stomach, dome-shaped organ, side view, two large curvatures, deep red color, solid flat color fills, crisp sharp outlines, hard edges, high contrast borders, completely flat no depth, svg style, minimal shapes, no shading, no shadows, pure white background, bold saturated colors, razor sharp lines",
+    "negative": "flattened, linear appearance, (3d:2.0), realistic, photo, render, shading, soft shading, highlights, specular, depth, shadows, gradients, blur, blurry, soft edges, fuzzy, out of focus, embossed, pastel wash, watercolor, sketch, hand drawn, complex background, text, labels"
+  },
+  {
+    "concept": "Żyły",
+    "info": {
+      "en_name": "Veins",
+      "view": "side",
+      "shape_desc": "tubular serpentine",
+      "color": "deep blue",
+      "key_features": "twisted wavy structure",
+      "avoid": "arterial appearance, distinct pulsation"
+    },
+    "positive": "v3ct0r style, 2d flat vector icon, Veins, tubular serpentine, side view, twisted wavy structure, deep blue color, solid flat color fills, crisp sharp outlines, hard edges, high contrast borders, completely flat no depth, svg style, minimal shapes, no shading, no shadows, pure white background, bold saturated colors, razor sharp lines",
+    "negative": "arterial appearance, distinct pulsation, (3d:2.0), realistic, photo, render, shading, soft shading, highlights, specular, depth, shadows, gradients, blur, blurry, soft edges, fuzzy, out of focus, embossed, pastel wash, watercolor, sketch, hand drawn, complex background, text, labels"
+  }
+]

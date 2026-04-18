@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><title>Icon Renderer</title></head>
+<body>
+<canvas id="c" width="256" height="256" style="display:none"></canvas>
+<div id="status">Loading...</div>
+<div id="log" style="font-family:monospace;font-size:12px;white-space:pre;max-height:400px;overflow:auto"></div>
+<script>
+// ASCII keys — match iconMapping.js exactly
+const ICON_MAP = {
+  // GŁOWA / MÓZG
+  'Mozg':          'healthicons:neurology',
+  'Mozdzek':       'healthicons:head',
+  'Przysadka':     'healthicons:enzyme',
+  'Czaszka':       'healthicons:skull',
+  'Oko':           'healthicons:eye',
+  'Ucho':          'healthicons:ear',
+  'Nos':           'healthicons:nose',
+  'Usta':          'healthicons:mouth',
+  'Jezyk':         'game-icons:tongue',
+  'Siatkowka':     'healthicons:eye',
+  'Receptory':     'healthicons:nerve',
+  // SZYJA
+  'Slinianki':     'healthicons:tooth',
+  'Krtan':         'medical-icon:ear-nose-throat',
+  'Tarczyca':      'healthicons:thyroid',
+  'Migdalki':      'healthicons:lymph-nodes',
+  'Tchawica':      'healthicons:lungs',
+  'Przelyk':       'healthicons:stomach',
+  'Wezly_chlonne': 'healthicons:lymph-nodes',
+  // KLATKA PIERSIOWA
+  'Serce':                      'healthicons:heart-organ',
+  'Miesien_sercowy':            'healthicons:heart-organ',
+  'Pluca':                      'healthicons:lungs',
+  'Pecherzyki_plucne':          'healthicons:bacteria',
+  'Oskrzela':                   'healthicons:lungs',
+  'Przepona':                   'healthicons:body',
+  'Zebra':                      'healthicons:skeleton',
+  'Grasica':                    'healthicons:antibody',
+  'Tetnice':                    'healthicons:blood-vessel',
+  'Zyly':                       'healthicons:blood-vessel',
+  'Kapilary':                   'healthicons:blood-cells',
+  'Erytrocyty':                 'healthicons:blood-cells',
+  'Osocze':                     'healthicons:blood-drop',
+  'Chlonka':                    'healthicons:lymph-nodes',
+  'Naczynia_limfatyczne':       'healthicons:blood-vessel',
+  // GÓRNA JAMA BRZUSZNA
+  'Watroba':       'healthicons:liver',
+  'Zoladek':       'healthicons:stomach',
+  'Sledziona':     'healthicons:spleen',
+  'Trzustka':      'healthicons:pancreas',
+  // JAMA BRZUSZNA
+  'Jelito_cienkie':        'healthicons:intestine',
+  'Jelito_grube':          'healthicons:colon',
+  'Nerki':                 'healthicons:kidneys',
+  'Nerka':                 'healthicons:kidneys',
+  'Nadnercza':             'healthicons:gallbladder',
+  'Tetnica_nerkowa':       'healthicons:blood-vessel',
+  'Nefron':                'healthicons:cell-nuclei',
+  'Moczowody':             'healthicons:bladder',
+  'Kregoslup':             'healthicons:spine',
+  'Rdzen_kregowy':         'healthicons:spine',
+  // MIEDNICA
+  'Pecherz_moczowy':       'healthicons:bladder',
+  'Cewka_moczowa':         'healthicons:bladder',
+  'Macica':                'healthicons:female-reproductive-system',
+  'Jajniki':               'healthicons:female-reproductive-system',
+  'Komorka_jajowa':        'healthicons:dna',
+  'Zaplodnienie':          'healthicons:dna',
+  'Jadra':                 'healthicons:testicles',
+  'Plemniki':              'healthicons:testicles',
+  'Miednica':              'healthicons:skeleton',
+  // SZKIELET
+  'Kosc_udowa':    'healthicons:leg',
+  'Rzepka':        'healthicons:joints',
+  'Chrzastka':     'healthicons:joints',
+  'Stawy':         'healthicons:joints',
+  // MIĘŚNIE
+  'Triceps':                          'healthicons:arm',
+  'Miesnie_poprzecznie_prazkowane':   'healthicons:arm',
+  'Miesnie_gladkie':                  'healthicons:intestine',
+  'Sciegna':                          'healthicons:arm',
+  // UKŁAD NERWOWY
+  'Nerwy':          'healthicons:nerve',
+  'Neurony':        'healthicons:nerve',
+  'Synapsy':        'healthicons:cell-nuclei',
+  'Synapsa':        'healthicons:cell-nuclei',
+  'Neurotransmiter':'healthicons:enzyme',
+  'Odruchy':        'healthicons:spine',
+  // UKŁAD HORMONALNY
+  'Hormony':        'healthicons:antibody',
+  'Glukagon':       'healthicons:dna',
+  'Insulina':       'game-icons:syringe',
+  // SKÓRA
+  'Skora':                 'healthicons:tissue',
+  'Naskorek':              'healthicons:bacteria',
+  'Skora_wlasciwa':        'healthicons:tissue',
+  'Tkanka_podskorna':      'healthicons:body',
+  'Wlosy':                 'healthicons:head',
+  'Paznokcie':             'healthicons:foot',
+  'Gruczoly_potowe':       'healthicons:blood-drop',
+  'Gruczoly_lojowe':       'healthicons:gallbladder',
+};
+
+const COLOR = '%234A6FA5';
+const RECEIVER = 'http://localhost:9999';
+
+function log(msg) {
+  const el = document.getElementById('log');
+  el.textContent += msg + '\n';
+  el.scrollTop = el.scrollHeight;
+}
+
+async function loadSvgAsImage(iconPath) {
+  const [prefix, name] = iconPath.split(':');
+  const url = `https://api.iconify.design/${prefix}/${name}.svg?color=${COLOR}&width=256&height=256`;
+  return new Promise((resolve, reject) => {
+    const img = new Image();
+    img.crossOrigin = 'anonymous';
+    img.onload = () => resolve(img);
+    img.onerror = () => reject(new Error(`Failed to load: ${url}`));
+    img.src = url;
+  });
+}
+
+async function sendToReceiver(name, dataUrl) {
+  const res = await fetch(`${RECEIVER}/icon`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ name, data: dataUrl }),
+  });
+  if (!res.ok) throw new Error(`Receiver error: ${res.status}`);
+}
+
+async function renderAll() {
+  const canvas = document.getElementById('c');
+  const ctx = canvas.getContext('2d');
+  const entries = Object.entries(ICON_MAP);
+  let ok = 0, fail = 0;
+
+  for (let i = 0; i < entries.length; i++) {
+    const [name, icon] = entries[i];
+    document.getElementById('status').textContent =
+      `${i+1}/${entries.length}: ${name} (${icon})`;
+    try {
+      ctx.clearRect(0, 0, 256, 256);
+      const img = await loadSvgAsImage(icon);
+      ctx.drawImage(img, 0, 0, 256, 256);
+      const dataUrl = canvas.toDataURL('image/png');
+      await sendToReceiver(name, dataUrl);
+      ok++;
+      log(`✓ ${name} → ${icon}`);
+    } catch(e) {
+      fail++;
+      log(`✗ ${name}: ${e.message}`);
+    }
+  }
+
+  // Signal done
+  try {
+    await fetch(`${RECEIVER}/done`, { method: 'POST' });
+  } catch(e) {}
+
+  document.getElementById('status').textContent =
+    `DONE — ${ok} ok, ${fail} failed`;
+}
+
+renderAll();
+</script>
+</body>
+</html>

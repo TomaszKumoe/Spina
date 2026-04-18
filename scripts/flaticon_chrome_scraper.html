@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><title>Flaticon Scraper</title></head>
+<body>
+<div id="status" style="font-size:14px;font-weight:bold;margin-bottom:8px">Starting...</div>
+<div id="log" style="font-family:monospace;font-size:11px;white-space:pre;max-height:600px;overflow:auto;border:1px solid #ccc;padding:8px"></div>
+<iframe id="frame" style="display:none" width="1200" height="800"></iframe>
+<script>
+const SEARCH_MAP = {
+  'Mozg':          'brain anatomy',
+  'Mozdzek':       'cerebellum',
+  'Przysadka':     'pituitary gland',
+  'Czaszka':       'skull',
+  'Oko':           'eye anatomy',
+  'Ucho':          'ear anatomy',
+  'Nos':           'nose anatomy',
+  'Usta':          'mouth lips',
+  'Jezyk':         'tongue anatomy',
+  'Siatkowka':     'retina',
+  'Receptory':     'nerve cell',
+  'Slinianki':     'salivary gland',
+  'Krtan':         'larynx',
+  'Tarczyca':      'thyroid',
+  'Migdalki':      'tonsils',
+  'Tchawica':      'trachea',
+  'Przelyk':       'esophagus',
+  'Wezly_chlonne': 'lymph node',
+  'Serce':         'heart organ',
+  'Miesien_sercowy':'heart muscle',
+  'Pluca':         'lungs',
+  'Pecherzyki_plucne':'alveoli',
+  'Oskrzela':      'bronchi',
+  'Przepona':      'diaphragm',
+  'Zebra':         'ribs',
+  'Grasica':       'thymus',
+  'Tetnice':       'artery',
+  'Zyly':          'vein',
+  'Kapilary':      'capillary blood',
+  'Erytrocyty':    'red blood cell',
+  'Osocze':        'blood drop',
+  'Chlonka':       'lymph',
+  'Naczynia_limfatyczne':'lymphatic vessel',
+  'Watroba':       'liver',
+  'Zoladek':       'stomach',
+  'Sledziona':     'spleen',
+  'Trzustka':      'pancreas',
+  'Jelito_cienkie':'small intestine',
+  'Jelito_grube':  'colon',
+  'Nerki':         'kidneys',
+  'Nerka':         'kidney',
+  'Nadnercza':     'adrenal gland',
+  'Tetnica_nerkowa':'renal artery',
+  'Nefron':        'nephron',
+  'Moczowody':     'ureter',
+  'Kregoslup':     'spine vertebra',
+  'Rdzen_kregowy': 'spinal cord',
+  'Pecherz_moczowy':'urinary bladder',
+  'Cewka_moczowa': 'urethra',
+  'Macica':        'uterus',
+  'Jajniki':       'ovary',
+  'Komorka_jajowa':'egg cell',
+  'Zaplodnienie':  'sperm fertilization',
+  'Jadra':         'testicles',
+  'Plemniki':      'sperm cell',
+  'Miednica':      'pelvis',
+  'Kosc_udowa':    'femur bone',
+  'Rzepka':        'kneecap',
+  'Chrzastka':     'cartilage',
+  'Stawy':         'joint bone',
+  'Triceps':       'arm muscle',
+  'Miesnie_poprzecznie_prazkowane':'skeletal muscle',
+  'Miesnie_gladkie':'intestine muscle',
+  'Sciegna':       'tendon',
+  'Nerwy':         'nerve',
+  'Neurony':       'neuron',
+  'Synapsy':       'synapse',
+  'Synapsa':       'synapse',
+  'Neurotransmiter':'molecule chemical',
+  'Odruchy':       'reflex',
+  'Hormony':       'hormone',
+  'Glukagon':      'pancreas hormone',
+  'Insulina':      'insulin syringe',
+  'Skora':         'skin',
+  'Naskorek':      'skin layer',
+  'Skora_wlasciwa':'dermis',
+  'Tkanka_podskorna':'fat tissue',
+  'Wlosy':         'hair',
+  'Paznokcie':     'fingernail',
+  'Gruczoly_potowe':'sweat',
+  'Gruczoly_lojowe':'skin gland',
+};
+
+const RECEIVER = 'http://localhost:9999';
+let iframe = document.getElementById('frame');
+let results = {};
+
+function log(msg) {
+  const el = document.getElementById('log');
+  el.textContent += msg + '\n';
+  el.scrollTop = el.scrollHeight;
+}
+
+function sleep(ms) { return new Promise(r => setTimeout(r, ms)); }
+
+function loadIframe(url) {
+  return new Promise((resolve) => {
+    iframe.onload = resolve;
+    iframe.src = url;
+  });
+}
+
+async function searchAndGetUrl(key, term) {
+  const searchUrl = `https://www.flaticon.com/search?word=${encodeURIComponent(term)}&license=free&color=color`;
+  try {
+    await loadIframe(searchUrl);
+    await sleep(1500); // wait for JS to render
+
+    // Try to get first icon CDN URL from iframe
+    const imgs = iframe.contentDocument
+      ? Array.from(iframe.contentDocument.querySelectorAll('img[src*="cdn-icons-png"]'))
+      : [];
+
+    for (const img of imgs) {
+      const src = img.src;
+      if (src.includes('/128/')) {
+        // Convert 128 to 512
+        const url512 = src.replace('/128/', '/512/');
+        return url512;
+      }
+    }
+  } catch(e) {
+    log(`  iframe error: ${e.message}`);
+  }
+  return null;
+}
+
+async function downloadAsPng(url, name) {
+  const img = new Image();
+  img.crossOrigin = 'anonymous';
+  await new Promise((resolve, reject) => {
+    img.onload = resolve;
+    img.onerror = reject;
+    img.src = url;
+  });
+  const canvas = document.createElement('canvas');
+  canvas.width = 512; canvas.height = 512;
+  const ctx = canvas.getContext('2d');
+  ctx.drawImage(img, 0, 0, 512, 512);
+  return canvas.toDataURL('image/png');
+}
+
+async function main() {
+  const entries = Object.entries(SEARCH_MAP);
+  let ok = 0, fail = 0;
+
+  for (let i = 0; i < entries.length; i++) {
+    const [key, term] = entries[i];
+    document.getElementById('status').textContent = `${i+1}/${entries.length}: ${key}`;
+
+    const cdnUrl = await searchAndGetUrl(key, term);
+    if (!cdnUrl) {
+      log(`✗ ${key}: nie znaleziono`);
+      fail++;
+      continue;
+    }
+
+    try {
+      const dataUrl = await downloadAsPng(cdnUrl, key);
+      await fetch(`${RECEIVER}/icon`, {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({ name: key, data: dataUrl }),
+      });
+      ok++;
+      log(`✓ ${key} → ${cdnUrl.split('/').slice(-2).join('/')}`);
+      results[key] = cdnUrl;
+    } catch(e) {
+      log(`✗ ${key}: ${e.message}`);
+      fail++;
+    }
+
+    await sleep(500);
+  }
+
+  window._results = results;
+  try { await fetch(`${RECEIVER}/done`, { method: 'POST' }); } catch(e) {}
+  document.getElementById('status').textContent = `DONE — ${ok} ok, ${fail} failed`;
+}
+
+main();
+</script>
+</body>
+</html>

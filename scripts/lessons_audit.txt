@@ -1,0 +1,1647 @@
+
+=== LESSON id=3 ch=1 part=1A ===
+  [0] IDENTIFY w="Usta" ok="Narząd gdzie mechanicznie rozdrabniasz jedzenie i zaczyna się trawienie enzymatyczne" no=["Rura łącząca gardło z żołądkiem"]
+  [1] ELIM p="Wskaż narząd, gdzie mechanicznie rozdrabniasz jedzenie" ok="Usta" no=["Przełyk","Ślinianki"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja ust w trawieniu?" ok="Rozdrabnianie i mieszanie z śliną" no=["Rozkład chemiczny białek","Absorpcja składników pokarmowych"]
+  [3] IDENTIFY w="Przełyk" ok="Rura łącząca gardło z żołądkiem, transport jedzenia" no=["Narząd gdzie odbywają się główne procesy trawienia"]
+  [4] ELIM p="Wskaż rurę łączącą gardło z żołądkiem" ok="Przełyk" no=["Usta","Ślinianki"] why=""
+  [5] FUNC1 p="Co by się stało gdyby przełyk nie działał prawidłowo?" ok="Jedzenie nie dotarłoby do żołądka" no=["Żołądek nie produkowałby soków trawiennych","Wątroba nie wytwarzałaby żółci"]
+  [6] IDENTIFY w="Ślinianki" ok="Gruczoły wytwarzające ślinę zawierającą enzymy i śluz trawienne" no=["Gruczoł wytwarzający insulinę"]
+  [7] FUNC1 p="Jaką rolę pełnią ślinianki?" ok="Produkcja śluzu i enzymów trawiennych" no=["Wytwarzanie insuliny","Neutralizowanie kwasu żołądkowego"]
+  [8] WRITE p="Wpisz nazwę pierwszego etapu trawienia, który rozpoczyna się już w ustach." answer="rozkład chemiczny"
+
+=== LESSON id=4 ch=1 part=1B ===
+  [0] IDENTIFY w="Wątroba" ok="Narząd wydzielający żółć, odpowiedzialny za rozpuszczanie tłuszczów" no=["Narząd wydzielający enzymy trawienne i regulujący poziom glukozy"]
+  [1] IDENTIFY w="Trzustka" ok="Narząd wydzielający enzymy trawienne i regulujący poziom glukozy" no=["Narząd wydzielający ślinę zawierającą enzym amylazę"]
+  [2] ELIM p="Wskaż wątrobę na sylwetce" ok="Wątroba" no=["Trzustka","Usta"] why=""
+  [3] ELIM p="Wskaż trzustkę na sylwetce" ok="Trzustka" no=["Wątroba","Usta"] why=""
+  [4] FUNC1 p="Jaka jest główna funkcja wątroby?" ok="Wydzielanie żółci do rozpuszczania tłuszczów" no=["Produkcja kwasu żołądkowego","Wydzielanie śluzu"]
+  [5] FUNC1 p="Jaką rolę pełni trzustka?" ok="Wydzielanie enzymów trawiennych i regulacja glukozy" no=["Magazynowanie energii","Produkcja hemoglobiny"]
+  [6] FUNC1 p="Co by się stało, gdyby wątroba nie wydzielała żółci?" ok="Tłuszcze nie byłyby rozpuszczone, a ich wchłanianie byłoby utrudnione" no=["Żołądek nie działałby prawidłowo","Jelito cienkie straciłoby zdolność do absorpcji wody"]
+  [7] WRITE p="Wpisz nazwę narządu, który wydziela enzymy trawienne i reguluje poziom cukru we krwi." answer="Trzustka"
+
+=== LESSON id=5 ch=1 part=2A ===
+  [0] IDENTIFY w="Przełyk" ok="rurkowaty kanał transportujący pokarm z ust do żołądka" no=["przeszczep tkaninowy","rozszerzenie przewodu pokarmowego"]
+  [1] ELIM p="Wskaż lokalizację żołądka na sylwetce ciała" ok="Żołądek" no=["Przełyk","Jelito grube"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja przełyka?" ok="Transport pokarmów z przełyka do żołądka" no=["Trawienie białek","Wchłanianie wody"]
+  [3] FUNC1 p="Co by się stało, gdyby żołądek nie produkował kwasu?" ok="Białka nie byłyby rozkładane, pokarmy pozostałyby stałe" no=["Jedzenie natychmiast trafiłoby do jelit","Ślinianki przejmęłyby funkcję trawienia"]
+  [4] ELIM p="Który organ NIE należy do górnego przewodu pokarmowego?" ok="Jelito grube" no=["Usta","Przełyk","Żołądek"] why="Jelito grube to część dolnego przewodu pokarmowego"
+  [5] IDENTIFY w="Żołądek" ok="workkowate rozszerzenie przewodu pokarmowego produkujące kwas żołądkowy" no=["dwunastnica","część jelit cienkiego"]
+  [6] WRITE p="Wpisz nazwę organu rurkowatego, który transportuje pokarm z ust do żołądka" answer="Przełyk"
+
+=== LESSON id=6 ch=1 part=2B ===
+  [0] IDENTIFY w="Trzustka" ok="Organ produkujący insulinę i enzymy trawienne, regulujący poziom cukru we krwi" no=["Gruczoł ślinowy produkujący ślinę do początkowego trawienia"]
+  [1] ELIM p="Wskaż trzustkę na sylwetce ciała" ok="Trzustka" no=["Usta","Przełyk"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja trzustki?" ok="Produkcja enzymów trawiennych i regulacja cukru" no=["Magazynowanie żółci","Absorpcja wody"]
+  [3] FUNC1 p="Co by się stało, gdyby trzustka nie produkowała enzymów trawiennych?" ok="Białka nie byłyby trawione w jelicie cienkim" no=["Żołądek byłby uszkodzony","Wątroba przejęłaby jej funkcję"]
+  [4] WRITE p="Wpisz nazwę organu, który produkuje insulinę" answer="Trzustka"
+
+=== LESSON id=7 ch=1 part=3A ===
+  [0] IDENTIFY w="Przełyk" ok="Rurkowaty organ transportujący pokarm z ust do żołądka" no=["Organ produkujący enzymy trawienne","Miejsce gdzie zachodzi główny rozkład pokarmu"]
+  [1] ELIM p="Wskaż żołądek na sylwetce ciała" ok="Żołądek" no=["Przełyk","Ślinianki"] why=""
+  [2] FUNC1 p="Jaką funkcję pełnią ślinianki?" ok="Rozmawiają enzymem amylazę, która rozkłada węglowodany" no=["Transportują pokarm do jelita cienkiego","Wytwarzają żółć do trawienia tłuszczy"]
+  [3] FUNC1 p="Co by się stało, gdyby przełyk nie działał prawidłowo?" ok="Pokarm nie dotarłby do żołądka" no=["Wzrosła by produkcja śliny","Żołądek nie mógłby wytwarzać kwasu"]
+  [4] ELIM p="Które NIE należy do pierwszego etapu trawienia?" ok="Żołądek" no=["Usta","Ślinianki"] why="Żołądek to drugi etap — pierwsze trawienie zachodzi w ustach dzięki śliniankom"
+  [5] IDENTIFY w="Ślinianki" ok="Gruczoły wytwarzające ślinę zawierającą enzymy trawienne" no=["Organ neutralizujący kwas żołądkowy","Narząd transportujący pokarm"]
+  [6] WRITE p="Wpisz nazwę organu, który transportuje pokarm z ust do żołądka" answer="przełyk"
+
+=== LESSON id=8 ch=1 part=3B ===
+  [0] IDENTIFY w="Ślinianki" ok="Struktury wydzielające ślinę do jamy ustnej" no=["Wątroba"]
+  [1] ELIM p="Wskaż przełyk na sylwetce ciała." ok="Przełyk" no=["Ślinianki","Usta"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja żołądka?" ok="Mieszanie pokarmu i wydzielanie kwasu żołądkowego" no=["Pochłanianie składników odżywczych","Produkcja insuliny"]
+  [3] FUNC1 p="Co by się stało, gdyby ślinianki nie wydzielały śliny?" ok="Pokarm byłby trudny do połknięcia" no=["Żołądek nie mógłby pracować","Jelito grube by się zabiło"]
+  [4] ELIM p="Który organ NIE wydzieli kwasu?" ok="Przełyk" no=["Żołądek","Usta"] why="Przełyk to tylko droga transportu, bez wydzielania substancji. Usta mają ślinę, żołądek — kwas."
+  [5] IDENTIFY w="Ślinianki" ok="Znajdują się pod żuchwą i pod językiem" no=["W żołądku"]
+  [6] WRITE p="Główny organ trawienia mechanicznego to..." answer="Żołądek"
+
+=== LESSON id=9 ch=1 part=4A ===
+  [0] IDENTIFY w="Wątroba" ok="Narząd wydzielniczy produkujący żółć do emulsji tłuszczy" no=["Narząd produkujący insulinę","Gruczoł wydzielniczy zaangażowany w trawianie węglowodanów"]
+  [1] ELIM p="Znajdź wątrobę na sylwetce ciała" ok="Żebra" no=["Wątroba","Trzustka"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja wątroby?" ok="Wytwarzanie żółci do trawienia tłuszczy" no=["Wytwarzanie insuliny","Neutralizowanie kwasu żołądkowego"]
+  [3] IDENTIFY w="Trzustka" ok="Gruczoł wydzielniczy produkujący enzymy trawienne i hormon insulinę" no=["Narząd produkujący ślinę","Gruczoł magnący żółć"]
+  [4] ELIM p="Znajdź trzustkę na sylwetce ciała" ok="Żołądek" no=["Wątroba","Trzustka"] why=""
+  [5] FUNC1 p="Jaką rolę pełni trzustka w trawieniu?" ok="Wytwarzanie enzymów trawiennych i insuliny" no=["Magazynowanie żółci","Absorpcja wody z resztek pokarmu"]
+  [6] FUNC1 p="Co by się stało, gdyby trzustka przestała wytwarzać insulinę?" ok="Wzrost poziomu cukru we krwi i cukrzyca" no=["Spadek poziomu glukozy we krwi","Upośledzenie trawienia białek"]
+  [7] WRITE p="Wpisz nazwę narządu, który wytwarzającego enzym amylazę rozkładającą węglowodany." answer="Ślinianki"
+
+=== LESSON id=10 ch=1 part=4B ===
+  [0] IDENTIFY w="Trzustka" ok="Organ wydzielający enzymy trawiące i hormony regulujące cukier we krwi" no=["Organ wydzielający żeć i magazynujący cukry","Największy organ wewnętrzny wydzielający żeć"]
+  [1] ELIM p="Wskaż trzustkę na sylwetce ciała" ok="Trzustka" no=["Przełyk","Usta"] why=""
+  [2] FUNC1 p="Jaką funkcję pełni trzustka w trawieniu?" ok="Wydziela enzymy trawiące białka i tłuszcze" no=["Magazynuje żeć","Rozkłada błonnik"]
+  [3] FUNC1 p="Co by się stało, gdyby trzustka nie produkowała enzymów?" ok="Białka i tłuszcze byłyby słabo trawione, a stąd słaba absorpcja" no=["Żołądek przyjąłby całą funkcję trawienia","Jelito cienkie nie mogłoby się skurczać"]
+  [4] ELIM p="Który z tych organów NIE wydziela substancji bezpośrednio do jelita cienkiego?" ok="Przełyk" no=["Żołądek","Trzustka"] why="Przełyk to tylko kanał transportu, nie wydziela enzymów ani soków trawiennych"
+  [5] WRITE p="Wpisz nazwę: Organ, który wydziela enzymy trawiące zarówno białka, jak i tłuszcze." answer="Trzustka"
+
+=== LESSON id=11 ch=1 part=5A ===
+  [0] IDENTIFY w="Trzustka" ok="Narząd produkujący enzymy trawiące, które rozkładają białka, tłuszcze i węglowodany" no=["Narząd produkujący żółć do rozkładu tłuszczy"]
+  [1] ELIM p="Gdzie znajduje się trzustka?" ok="Wątroba" no=["Trzustka","Usta"] why=""
+  [2] FUNC1 p="Jaką główną funkcję pełni trzustka w trawieniu?" ok="Produkuje enzymy trawiące białka, tłuszcze i węglowodany" no=["Magazynuje żółć do rozkładu tłuszczy","Absorbuje wodę i sole mineralne"]
+  [3] FUNC1 p="Co by się stało, gdyby trzustka nie produkowała enzymów?" ok="Białka, tłuszcze i węglowodany nie byłyby prawidłowo rozkładane" no=["Żółć nie mogłaby być wydzielana","Jelito grube nie mogłoby absorbować wody"]
+  [4] IDENTIFY w="Wątroba" ok="Narząd produkujący żółć, która emulguje tłuszcze" no=["Narząd produkujący enzymy trzustkowe"]
+  [5] ELIM p="Gdzie znajduje się wątroba?" ok="Wątroba" no=["Trzustka","Usta"] why=""
+  [6] FUNC1 p="Jaką funkcję pełni wątroba w trawieniu tłuszczy?" ok="Produkuje żółć, która emulguje tłuszcze" no=["Produkuje enzymy proteolityczne","Absorbuje aminokwasy"]
+  [7] WRITE p="Wpisz nazwę narządu, który produkuje enzymy trzustkowe." answer="Trzustka"
+
+=== LESSON id=12 ch=1 part=5B ===
+  [0] IDENTIFY w="Trzustka" ok="Mały narząd w jamie brzusznej pod żołądkiem" no=["Gruby narząd za żołądkiem"]
+  [1] ELIM p="Dotknij trzustki na sylwetce ciała." ok="Żołądek" no=["Trzustka","Jelito grube"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja trzustki w trawieniu?" ok="Produkcja enzymów trawiennych i regulacja cukru" no=["Magazynowanie glukozы","Absorpcja składników odżywczych"]
+  [3] FUNC1 p="Co by się stało bez trzustki?" ok="Cukry nie byłyby regulowane, a jedzenie gorzej trawiące" no=["Trawienie węglowodanów byłoby niemożliwe","Żołądek by się powiększył"]
+  [4] ELIM p="Które NIE produkuje soki trawienne?" ok="Jelito grube" no=["Trzustka","Ślinianki","Wątroba"] why="Jelito grube absorbuje wodę i elektrolity, nie produkuje enzymów trawiennych"
+  [5] WRITE p="Wpisz nazwę narządu produkującego insulinę i enzymy trawienne." answer="Trzustka"
+
+=== LESSON id=13 ch=1 part=6A ===
+  [0] IDENTIFY w="Przełyk" ok="Tunel łączący gardło ze żołądkiem, transportujący pokarm przez ruchy peristaltyczne" no=["Część jelita cienkiego odpowiedzialna za wchłanianie składników odżywczych"]
+  [1] ELIM p="Gdzie znajduje się żołądek?" ok="Żebra" no=["Przełyk","Jelito grube"] why=""
+  [2] FUNC1 p="Jaką funkcję pełnią ślinianki?" ok="Wydzielają ślinę zawierającą enzymy trawienne" no=["Wchłaniają składniki odżywcze","Neutralizują kwasy żołądkowe"]
+  [3] FUNC1 p="Co by się stało, gdyby przełyk nie pracował prawidłowo?" ok="Pokarm nie dotarłby do żołądka" no=["Żołądek nie wydzielałby soku żołądkowego","Wątroba nie produkowała żółci"]
+  [4] ELIM p="Które z poniższych nie wydzielają enzymów trawiennych?" ok="Jelito grube" no=["Ślinianki","Żołądek","Trzustka"] why="Jelito grube wchłania wodę i elektrolity, zamiast wydzielać enzymy"
+  [5] IDENTIFY w="Jelito grube" ok="Narząd końcowy przewodu pokarmowego odpowiedzialny za wchłanianie wody i elektolitów" no=["Narząd wydzielający żółć do jelita cienkiego"]
+  [6] WRITE p="Wpisz nazwę: Narząd, który wydziela żółć do jelita cienkiego." answer="Wątroba"
+
+=== LESSON id=14 ch=1 part=6B ===
+  [0] IDENTIFY w="Trzustka" ok="Gruczoła wydzielająca enzymy rozkładające białka w jelicie cienkim" no=["Ślinianki wydzielają amilazę rozkładającą skrobię"]
+  [1] ELIM p="Wskaż narząd, który oczyszcza krew i magazynuje glikogen" ok="Wątroba" no=["Trzustka","Usta"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja jelita grubego?" ok="Absorpcja wody i formowanie kału" no=["Rozkład białek za pomocą trypsyny","Produkcja insuliny i glukagonu"]
+  [3] FUNC1 p="Co by się stało, gdyby żołądek nie wydzielał soku żołądkowego?" ok="Białka nie byłyby trawione, a jedzenie nie byłoby zmieniane w papkę" no=["Węglowodany nie mogłyby być wchłaniane w jelicie cienkim","Wątroba nie mogłaby wydzielać żółci"]
+  [4] ELIM p="Które z tych nie ma zdolności absorpcji składników odżywczych?" ok="Wątroba" no=["Jelito cienkie","Jelito grube"] why="Wątroba jest gruczoła, nie absorbuję składników — natomiast jelito cienkie i grube mają specjalne komórki do wchłaniania"
+  [5] WRITE p="Wpisz nazwę gruczoły, która wydziela zarówno enzymy trawienne, jak i hormony (insulinę, glukagon)" answer="Trzustka"
+
+=== LESSON id=15 ch=1 part=7A ===
+  [0] IDENTIFY w="Wątroba" ok="Narząd produkujący żółć, która rozpuszcza tłuszcze w jelitach" no=["Narząd filtrujący krew i wytwarzający limfę"]
+  [1] ELIM p="Znajdź wątrobę na sylwetce ciała" ok="Żebra" no=["Wątroba","Trzustka"] why=""
+  [2] IDENTIFY w="Trzustka" ok="Narząd produkujący enzymy trawienne i hormony regulujące poziom glukozy" no=["Narząd filtrujący krew i wytwarzający mocz"]
+  [3] FUNC1 p="Jaka jest główna funkcja trzustki?" ok="Produkcja enzymów trawiennych i regulacja glukozy" no=["Wytwarzanie moczu","Rozkład czerwonych krwinek"]
+  [4] ELIM p="Znajdź ślinianki na sylwetce ciała" ok="Oko" no=["Wątroba","Trzustka"] why=""
+  [5] FUNC1 p="Co by się stało, gdyby wątroba nie wytwarzała żółci?" ok="Tłuszcze nie byłyby rozpuszczone w jelitach" no=["Pacjent miałby nadmiar enzymów","Żołądek pracowałby szybciej"]
+  [6] ELIM p="Który z narządów NIE produkuje enzymów trawiennych?" ok="Wątroba" no=["Ślinianki","Trzustka"] why="Wątroba produkuje żółć, a ślinianki i trzustka produkują enzymy trawienne"
+  [7] WRITE p="Wpisz nazwę narządu, który reguluje poziom glukozy we krwi." answer="Trzustka"
+
+=== LESSON id=16 ch=1 part=7B ===
+  [0] IDENTIFY w="Ślinianki" ok="Gruczoły produkujące ślinę" no=["Mięśnie żuchwy"]
+  [1] ELIM p="Wskaż ślinianki na sylwetce ciała" ok="Ślinianki" no=["Żołądek","Oko"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja ślin?" ok="Rozkład skrobi i zwilżenie pokarmu" no=["Produkcja insuliny","Absorpcja lipidów"]
+  [3] FUNC1 p="Co by się stało, gdyby wątroba nie wytwarzała żółci?" ok="Tłuszcze nie byłyby emulgowane" no=["Glucose nie mogłaby być metabolizowana","Proteiny nie mogłyby być trawione"]
+  [4] ELIM p="Która struktura NIE jest gruczołem trawiennym?" ok="Żołądek" no=["Wątroba","Trzustka","Ślinianki"] why="Żołądek to organ mieszający, nie gruczoł wydzielający substancje."
+  [5] WRITE p="Wpisz nazwę gruczoła, który wydziela enzym amylazę w jamie ustnej." answer="Ślinianki"
+
+=== LESSON id=17 ch=1 part=8 ===
+  [0] IDENTIFY w="Usta" ok="Usta" no=["Przełyk"]
+  [1] IDENTIFY w="Przełyk" ok="Przełyk" no=["Żołądek"]
+  [2] IDENTIFY w="Żołądek" ok="Żołądek" no=["Jelito cienkie"]
+  [3] IDENTIFY w="Jelito cienkie" ok="Jelito cienkie" no=["Jelito grube"]
+  [4] IDENTIFY w="Jelito grube" ok="Jelito grube" no=["Wątroba"]
+  [5] IDENTIFY w="Wątroba" ok="Wątroba" no=["Trzustka"]
+  [6] IDENTIFY w="Trzustka" ok="Trzustka" no=["Ślinianki"]
+  [7] FUNC1 p="Co by się stało, gdyby wątroba nie produkowała żółci?" ok="Tłuszcze nie byłyby prawidłowo emulgowane" no=["Żołądek nie mógłby się kurczyć","Przełyk nie mógłby przepychać pokarmu"]
+  [8] WRITE p="Wpisz nazwę: Organ, w którym następuje większość wchłaniania składników odżywczych" answer="Jelito cienkie"
+
+=== LESSON id=18 ch=2 part=1A ===
+  [0] IDENTIFY w="Czaszka" ok="Czaszka chroni mózg" no=["Kręgosłup chroni mózg"]
+  [1] ELIM p="Wskaż czaszką na sylwetce ciała." ok="Czaszka" no=["Kręgosłup","Żebra"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja czaszki?" ok="Ochrona mózgu i narządów zmysłów" no=["Transport tlenu","Produkcja hormonów"]
+  [3] IDENTIFY w="Kręgosłup" ok="Kręgosłup tworzy oś szkieletu" no=["Żebra tworzą oś szkieletu"]
+  [4] ELIM p="Wskaż kręgosłup na sylwetce ciała." ok="Kręgosłup" no=["Czaszka","Żebra"] why=""
+  [5] FUNC1 p="Co by się stało bez czaszki?" ok="Mózg byłby narażony na uszkodzenia" no=["Nie moglibyśmy żuć","Straciłybyśmy słuch"]
+  [6] IDENTIFY w="Żebra" ok="Żebra chronią serce i płuca" no=["Miednica chroni serce i płuca"]
+  [7] ELIM p="Wskaż żebra na sylwetce ciała." ok="Żebra" no=["Czaszka","Kręgosłup"] why=""
+  [8] WRITE p="Wpisz nazwę kości tworzących klatkę piersiową:" answer="żebra"
+
+=== LESSON id=19 ch=2 part=1B ===
+  [0] IDENTIFY w="Kręgosłup" ok="Struktura zbudowana z kręgów, która stanowi oś szkieletu, wspiera ciało i chroni rdzeń kręgowy" no=["Długa kość w ramieniu odpowiadająca za poruszanie przedramienia","Płaska kość w klatce piersiowej chroniąca płuca","Mały staw łączący kości przedramienia"]
+  [1] ELIM p="Wskaż kręgosłup na sylwetce ciała" ok="Kręgosłup" no=["Żebra","Czaszka"] why=""
+  [2] FUNC1 p="Jaką funkcję pełni czaszka?" ok="Chroni mózg i zmysły" no=["Transportuje tlen w krwi","Wspiera pracę mięśni"]
+  [3] FUNC1 p="Co by się stało, gdyby chrząstka w stawach się zniszczyła?" ok="Kości by się ocierały, powodując ból i trudności w ruchu" no=["Kości by się wygięły","Doszłoby do natychmiastowego złamania"]
+  [4] IDENTIFY w="Żebra" ok="Kości tworzące klatkę piersiową, które chronią serce i płuca oraz wspierają oddychanie" no=["Kości tworzące szkielet kończyn górnych","Małe kości znajdujące się w słuchawce ucha","Kości krążące krwią przez całe ciało"]
+  [5] ELIM p="Gdzie znajdują się żebra?" ok="Żebra" no=["Kręgosłup","Czaszka"] why=""
+  [6] WRITE p="Wpisz nazwę: Płaska kość w kolanie, która chroni staw kolanowy:" answer="rzepka"
+
+=== LESSON id=20 ch=2 part=2A ===
+  [0] IDENTIFY w="Kręgosłup" ok="Struktura kostna złożona z 33 kości, z których 24 są ruchliwe, chroniąca rdzeń kręgowy" no=["Miednica to struktura u podstawy miednicy, nie kręgosłup"]
+  [1] ELIM p="Wskaż kręgosłup na sylwetce" ok="Kręgosłup" no=["Żebra","Czaszka"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja kręgosłupa?" ok="Ochrona rdzenia kręgowego" no=["Transport tlenu","Produkcja hormonów"]
+  [3] IDENTIFY w="Żebra" ok="Kości tworzące klatkę piersiową, chroniące płuca i serce" no=["Kości śródstopia to kości stopy, nie żebra"]
+  [4] ELIM p="Wskaż żebra na sylwetce" ok="Żebra" no=["Kręgosłup","Czaszka"] why=""
+  [5] FUNC1 p="Która jest główna funkcja żeber?" ok="Ochrona narządów wewnętrznych" no=["Magazynowanie wapnia","Połączenie z miednicą"]
+  [6] FUNC1 p="Co by się stało, gdyby kręgosłup uległ złamaniu?" ok="Możliwość uszkodzenia rdzenia kręgowego" no=["Zwiększona elastyczność","Wzrost wzrostu"]
+  [7] WRITE p="Wpisz nazwę: Najbardziej ruchliwy odcinek kręgosłupa to kręgosłup" answer="szyjny"
+
+=== LESSON id=21 ch=2 part=2B ===
+  [0] IDENTIFY w="Miednica" ok="Miednica" no=["Mostek"]
+  [1] ELIM p="Wskaż kość udową na sylwetce człowieka." ok="Kość udowa" no=["Miednica","Czaszka"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja żeber?" ok="Chronią narządy wewnętrzne i wspierają oddychanie" no=["Transportują tlen w całym organizmie","Produkują białe krwinki"]
+  [3] FUNC1 p="Co by było, gdyby miednica nie istniała?" ok="Narządy wewnętrzne byłyby narażone na urazy" no=["Człowiek nie mógłby chodzić prawidłowo","Żebra przejęłyby jej funkcję ochronną"]
+  [4] FUNC1 p="Co by było, gdyby żebra były sztywne jak stal?" ok="Oddychanie byłoby niemożliwe" no=["Serce byłoby lepiej chronione","Człowiek byłby bardziej wytrzymały na upadki"]
+  [5] ELIM p="Które z tych pojęć NIE jest kością głównie ochronną?" ok="Kość udowa" no=["Czaszka","Miednica","Żebra"] why="Kość udowa jest przede wszystkim nośna — jej główną rolą jest wsparcie masy ciała, nie ochrona."
+  [6] IDENTIFY w="Kość udowa" ok="Kość udowa" no=["Goleniowa"]
+  [7] WRITE p="Wpisz nazwę największej kości w ludzkim ciele:" answer="Kość udowa"
+
+=== LESSON id=22 ch=2 part=3A ===
+  [0] IDENTIFY w="Czaszka" ok="Czaszka" no=["Miednica"]
+  [1] ELIM p="Gdzie znajduje się kręgosłup?" ok="Kręgosłup" no=["Czaszka","Żebra"] why=""
+  [2] IDENTIFY w="Żebra" ok="Żebra" no=["Stawy"]
+  [3] FUNC1 p="Jaka jest główna funkcja czaszki?" ok="Ochrona mózgu" no=["Transport tlenu","Podparcie ciała"]
+  [4] FUNC1 p="Co by się stało, gdyby żebra nie istniały?" ok="Płuca byłyby bez ochrony przed urazami" no=["Kość udowa by się złamała","Kręgosłup by się zawalił"]
+  [5] ELIM p="Który z tych organów NIE chroni narządów wewnętrznych?" ok="Kość udowa" no=["Czaszka","Żebra"] why="Kość udowa wspiera masę ciała, ale nie chroni narządów. Czaszka chroni mózg, żebra chronią płuca i serce."
+  [6] WRITE p="Wpisz nazwę: Struktura kostna chroniąca mózg to _______" answer="czaszka"
+
+=== LESSON id=23 ch=2 part=3B ===
+  [0] IDENTIFY w="Kręgosłup" ok="struktura kostna chroniąca rdzeń kręgowy i zapewniająca oparcie ciału" no=["kość płaska znajdująca się w klatce piersiowej","element czaszki chroniący mózg"]
+  [1] ELIM p="Wskaż żebra na sylwetce ciała" ok="Żebra" no=["Kręgosłup","Kość udowa"] why=""
+  [2] FUNC1 p="Co by się stało, gdyby żebra straciły elastyczność?" ok="Oddychanie byłoby płytkie i bolesne" no=["Serce przestałoby pracować","Kość udowa by się złamała"]
+  [3] ELIM p="Która kość NIE należy do szkieletu osiowego?" ok="Kość udowa" no=["Czaszka","Żebra"] why="Kość udowa to kostka kończyny dolnej, a nie część osi ciała. Szkielet osiowy obejmuje czaszę, kręgosłup i klatkę piersiową."
+  [4] IDENTIFY w="Chrząstka" ok="elastyczna tkanka łączna zapewniająca amortyzację w stawach i elastyczność" no=["tkanina mięśniowa odpowiadająca za ruchy","włókno łączące mięśnie do kości"]
+  [5] FUNC1 p="Jaka jest główna funkcja chrząstki?" ok="Amortyzacja w stawach" no=["Produkcja czerwonych krwinek","Transport tlenu"]
+  [6] WRITE p="Wpisz nazwę: elastyczne spojrzenie między kośćmi w kręgosłupie" answer="chrząstka"
+
+=== LESSON id=24 ch=2 part=4A ===
+  [0] IDENTIFY w="Stawy" ok="Struktury łączące kości i umożliwiające ruch" no=["Włókna łączące mięśnie","Tkanki nerwowe przesyłające impulsy"]
+  [1] ELIM p="Wskaż, gdzie znajduje się największy staw w ciele." ok="Rzepka" no=["Czaszka","Kość udowa"] why=""
+  [2] FUNC1 p="Jaka jest funkcja chrząstki w stawach?" ok="Amortyzacja i zmniejszenie tarcia między kościami" no=["Transport tlenu przez krew","Produkcja białych krwinek"]
+  [3] FUNC1 p="Co gdyby chrząstka uległa zużyciu? Jakie byłyby konsekwencje?" ok="Kości by się ocierały, powodując ból i zapalenie" no=["Serce by powoli się zatrzymywało","Układ nerwowy całkowicie by zapaść"]
+  [4] ELIM p="Który element NIE jest typowo stałą częścią stawu?" ok="Nerw wzrokowy" no=["Chrząstka","Torebka stawowa"] why="Nerw wzrokowy znajduje się w oku, nie w stawach."
+  [5] IDENTIFY w="Rzepka" ok="Mała kość znajdująca się w kolanie chroniąca staw" no=["Kość łopatkowa w ramieniu","Część chrząstki uszu"]
+  [6] ELIM p="Wskaż położenie rzepki na ciele." ok="Rzepka" no=["Czaszka","Kość udowa"] why=""
+  [7] WRITE p="Wpisz nazwę struktury łączącej kości i umożliwiającej ruch." answer="Stawy"
+
+=== LESSON id=25 ch=2 part=4B ===
+  [0] IDENTIFY w="Rzepka" ok="Rzepka" no=["Kość piętowa"]
+  [1] ELIM p="Wskaż kość udową na sylwetce ciała" ok="Kość udowa" no=["Rzepka","Czaszka"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja kości udowej?" ok="Wspieranie ciężaru ciała i umożliwienie chodu" no=["Ochrona narządów brzusznych","Połączenie głowy z tułowiem"]
+  [3] FUNC1 p="Co by się stało, gdyby rzepka nie istniała?" ok="Staw kolanowy byłby mniej stabilny i bardziej podatny na urazy" no=["Nie bylibyśmy w stanie chodzić","Kość udowa nie mogłaby się łączyć ze stopą"]
+  [4] IDENTIFY w="Stawy" ok="Stawy" no=["Więzadła"]
+  [5] ELIM p="Wskaż staw kolanowy na sylwetce" ok="Rzepka" no=["Czaszka","Kość udowa"] why=""
+  [6] FUNC1 p="Jaka jest funkcja stawów?" ok="Umożliwianie ruchu między kościami" no=["Produkcja krwi","Magazynowanie wapnia"]
+  [7] WRITE p="Wpisz nazwę kości znajdującej się w przedniej części kolana." answer="rzepka"
+
+=== LESSON id=26 ch=2 part=5A ===
+  [0] IDENTIFY w="Stawy" ok="Miejsca, gdzie łączą się kości" no=["Więzadła"]
+  [1] ELIM p="Dotknij przykład stawu kolanowego na sylwetce." ok="Rzepka" no=["Czaszka","Kość udowa"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja stawów?" ok="Umożliwiać ruch między kościami" no=["Produkować czerwone krwinki","Magazynować wapń"]
+  [3] IDENTIFY w="Chrząstka" ok="Błyszczący materiał pokrywający końce kości w stawie" no=["Kość gąbczasta"]
+  [4] FUNC1 p="Co by się stało, gdyby chrząstka w stawie się zużyła?" ok="Kości by się otarły, powodując ból" no=["Zmieniłaby się grupa krwi","Würzałyby się refleksy"]
+  [5] ELIM p="Który nie jest typem chrząstki?" ok="Chrząstka szpiczasta" no=["Chrząstka elastyczna","Chrząstka włóknista"] why="Chrząstka szpiczasta nie istnieje — są tylko elastyczna, włóknista i szklistowata"
+  [6] FUNC1 p="Jaka dodatkowa funkcja chrząstki, poza stawami?" ok="Wzmacniać struktury ucha i nosa" no=["Zmiękczać kości","Przenosić impulsy nerwowe"]
+  [7] WRITE p="Wpisz nazwę miejsc łączenia się kości." answer="Stawy"
+
+=== LESSON id=27 ch=2 part=5B ===
+  [0] IDENTIFY w="Rzepka" ok="Kość chroniąca przednią część kolana" no=["Mała kość w stopie"]
+  [1] ELIM p="Wskaż położenie kości udowej na sylwetce ciała" ok="Kość udowa" no=["Rzepka","Czaszka"] why=""
+  [2] FUNC1 p="Jaką funkcję pełnią stawy?" ok="Umożliwiają ruch między kostami" no=["Produkują czerwone krwinki","Magazynują wapń i fosfor"]
+  [3] FUNC1 p="Co by się stało, gdyby chrząstka w stawach się zniszczyła?" ok="Kości byłyby ostrzejsze i boleśniejsze" no=["Kości byłyby bardziej elastyczne","Zwiększyłaby się siła mięśni"]
+  [4] ELIM p="Które pojęcie NIE jest kością długą?" ok="Czaszka" no=["Kość udowa","Kość piszczelowa"] why="Czaszka to kość płaska, a nie długa. Kość udowa i piszczelowa to kości długie."
+  [5] IDENTIFY w="Chrząstka" ok="Tkanina elastyczna chroniąca końce kości" no=["Martwą tkanką kostną wewnątrz kości"]
+  [6] WRITE p="Wpisz nazwę: Elastyczna tkanka, która amortyzuje ruchy w stawach to __________." answer="chrząstka"
+
+=== LESSON id=28 ch=2 part=6A ===
+  [0] IDENTIFY w="Kręgosłup" ok="Struktura chroniąca rdzeń kręgowy" no=["Żebra chroniące rdzeń kręgowy"]
+  [1] ELIM p="Wskaż czaszę na sylwetce ciała" ok="Czaszka" no=["Kręgosłup","Miednica"] why=""
+  [2] FUNC1 p="Co by się stało, gdyby chrząstka w stawach się zniszczyła?" ok="Doszłoby do bólu i degeneracji stawu" no=["Kości by się ruszały normalnie","Nic by się nie zmieniło"]
+  [3] ELIM p="Która kość NIE należy do klatki piersiowej?" ok="Miednica" no=["Żebra","Kręgosłup"] why="Miednica jest częścią miednicy mniejszej, a nie klatki piersiowej"
+  [4] IDENTIFY w="Rzepka" ok="Mała kość przyczepiona do ścięgna przed kolanem" no=["Staw między kośćmi"]
+  [5] FUNC1 p="Jaka jest główna funkcja stawów?" ok="Umożliwienie ruchu między kościami" no=["Wytwarzanie krwi","Magazynowanie wapnia"]
+  [6] WRITE p="Wpisz nazwę: Struktura łącząca kości i umożliwiająca amortyzację w stawach." answer="Chrząstka"
+
+=== LESSON id=29 ch=2 part=6B ===
+  [0] IDENTIFY w="Stawy" ok="Połączenia między kościami umożliwiające ruch" no=["Twardne warstwy zewnętrzne kości"]
+  [1] ELIM p="Wskaż największy staw w ciele" ok="Rzepka" no=["Czaszka","Kość udowa"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja chrząstki w stawie?" ok="Zmniejszać tarcie między kościami" no=["Wytwarzać nowe komórki krwi","Połączenia między żebrami i kręgosłupem"]
+  [3] FUNC1 p="Co by się stało, gdyby stawy nie miały chrząstki?" ok="Kości by się szybko zużywały i bolałyby przy każdym ruchu" no=["Pojawiliby się dodatkowe kości zamiast stawów","Człowiek byłby bardziej elastyczny"]
+  [4] ELIM p="Który z tych elementów NIE jest częścią stawu?" ok="Czaszka" no=["Chrząstka","Więzadła"] why="Czaszka to struktura ochronna, nie ruchowy staw — jej kości są zrosłe, a nie połączone ruchomymi stawami."
+  [5] IDENTIFY w="Chrząstka" ok="Tkaninę elastyczna, łagodniejsza niż kość, chronią stawy" no=["Ostre fragmenty kości pojawiające się po złamaniu"]
+  [6] WRITE p="Wpisz nazwę tkanki, która chroni stawy przed otarciem:" answer="chrząstka"
+
+=== LESSON id=30 ch=2 part=7A ===
+  [0] IDENTIFY w="Stawy" ok="Połączenia między kościami umożliwiające ruch" no=["Twardsze odcinki kości"]
+  [1] ELIM p="Wskaż staw kolanowy na sylwetce" ok="Rzepka" no=["Kość udowa","Czaszka"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja stawów?" ok="Umożliwienie ruchu i elastyczności" no=["Magazynowanie wapnia","Produkcja czerwonych krwinek"]
+  [3] FUNC1 p="Co by się stało, gdyby chrząstka w stawie uległa zniszczeniu?" ok="Kości by się ocierały, powodując ból" no=["Kość by szybciej rosła","Krwiotwórstwo by się wzmocniło"]
+  [4] ELIM p="Która z wymienionych struktur NIE jest łącznością kości?" ok="Kość udowa" no=["Staw","Więzadło"] why="Kość udowa to samodzielna kość, a staw i więzadło łączą kości ze sobą"
+  [5] WRITE p="Wpisz nazwę struktury tkaninowej, która łagodzi i amortyzuje ruchy w stawie" answer="Chrząstka"
+
+=== LESSON id=31 ch=2 part=7B ===
+  [0] IDENTIFY w="Stawy" ok="Połączenia między kościami, umożliwiające ruch" no=["Chrząstka"]
+  [1] ELIM p="Wskaż miejsce w ciele, gdzie znajduje się największy staw" ok="Rzepka" no=["Czaszka","Kość udowa"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja stawów?" ok="Łączenie kości i umożliwianie ruchu" no=["Magazynowanie wapnia","Wytwarzanie czerwonych krwinek"]
+  [3] FUNC1 p="Co by się stało, gdyby stawy uległy zużyciu?" ok="Kości by się nie mogły poruszać" no=["Chrząstka by się odnowiła","Żebra by się wzmocniły"]
+  [4] ELIM p="Które NIE jest częścią systemu stawowego?" ok="Czaszka" no=["Kość udowa","Miednica"] why="Czaszka prawie nie ma ruchomych stawów, w przeciwieństwie do kości długich"
+  [5] IDENTIFY w="Chrząstka" ok="Gumowata struktura, która amortyzuje uderzenia w stawach" no=["Kość"]
+  [6] FUNC1 p="Jaka jest funkcja chrząstki w stawach?" ok="Amortyzacja i ochrona kości" no=["Wytwarzanie krwi","Magazynowanie energii"]
+  [7] WRITE p="Wpisz nazwę kości znajdujące się przed kolanem, chroniącej staw" answer="Rzepka"
+
+=== LESSON id=32 ch=2 part=8 ===
+  [0] IDENTIFY w="Czaszka" ok="Czaszka" no=["Kręgosłup"]
+  [1] IDENTIFY w="Kręgosłup" ok="Kręgosłup" no=["Żebra"]
+  [2] ELIM p="Wskaż żebra na sylwetce ciała" ok="Żebra" no=["Czaszka","Kręgosłup"] why=""
+  [3] ELIM p="Wskaż miednicę na sylwetce ciała" ok="Miednica" no=["Czaszka","Kręgosłup"] why=""
+  [4] ELIM p="Wskaż kość udową na sylwetce ciała" ok="Kość udowa" no=["Czaszka","Kręgosłup"] why=""
+  [5] FUNC1 p="Jaka jest główna funkcja chrząstki w stawach?" ok="Zmniejszenie tarcia między kościami" no=["Produkcja czerwonych krwinek","Magazynowanie wapnia"]
+  [6] ELIM p="Który element NIE jest funkcją stawów?" ok="Magazynowanie tłuszczu" no=["Elastyczność","Ruchomość"] why="Stawy umożliwiają ruch, a nie magazynują substancje."
+  [7] WRITE p="Wpisz nazwę kości zlokalizowanej w przedniej części kolana" answer="Rzepka"
+
+=== LESSON id=33 ch=3 part=1A ===
+  [0] IDENTIFY w="Nos" ok="Nos" no=["Usta"]
+  [1] ELIM p="Wskaż nos na sylwetce ciała." ok="Nos" no=["Krtań","Płuca"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja nosa?" ok="Oczyszczanie i ogrzewanie powietrza" no=["Produkcja śluzu","Filtracja światła"]
+  [3] IDENTIFY w="Krtań" ok="Krtań" no=["Tchawica"]
+  [4] ELIM p="Wskaż krtań na sylwetce ciała." ok="Krtań" no=["Nos","Płuca"] why=""
+  [5] FUNC1 p="Co robi krtań podczas mówienia?" ok="Produkuje dźwięk za pomocą strun głosowych" no=["Rozcieńcza powietrze","Przechowuje tlen"]
+  [6] FUNC1 p="Co by się stało, gdyby nos nie oczyszczał powietrza?" ok="Bakterie wchodziłyby bezpośrednio do płuc" no=["Nie moglibyśmy oddychać przez usta","Powietrze byłoby zbyt zimne"]
+  [7] WRITE p="Wpisz nazwę organu, który zawiera struny głosowe:" answer="Krtań"
+
+=== LESSON id=34 ch=3 part=1B ===
+  [0] IDENTIFY w="Krtań" ok="Struktura zawierająca struny głosowe" no=["Tchawica","Oskrzela","Pęcherzyki płucne"]
+  [1] ELIM p="Wskaż tchawicę na sylwetce" ok="Tchawica" no=["Krtań","Płuca"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja nosa?" ok="Filtrowanie i ogrzewanie powietrza" no=["Produkcja śluzu","Transport powietrza do żołądka"]
+  [3] FUNC1 p="Co by się stało, gdyby przepona przestała się kurczyć?" ok="Nie moglibyśmy wdychać" no=["Powietrze nie dotarłoby do nosa","Głos by się zmienił"]
+  [4] WRITE p="Wpisz nazwę małych pęcherzyków w płucach, gdzie zachodzi wymiana gazów" answer="Pęcherzyki płucne"
+
+=== LESSON id=35 ch=3 part=2A ===
+  [0] IDENTIFY w="Krtań" ok="Organ głosowy położony w górnych drogach oddechowych, gdzie znajdują się struny głosowe" no=["Tubus mięśniowy łączący gardło z żołądkiem","Główny przewód oddechowy prowadzący do płuc"]
+  [1] ELIM p="Wskaż tchawicę na sylwetce" ok="Tchawica" no=["Krtań","Pęcherzyki płucne"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja oskrzeli?" ok="Rozgałęzianie powietrza do płuc" no=["Produkcja śluzu w drogach oddechowych","Wymiana gazów z krwią"]
+  [3] FUNC1 p="Co by się stało, gdyby krtań była całkowicie niedrożna?" ok="Nie mógłbyś oddychać" no=["Jedzenie wpadłoby do dróg oddechowych","Tylko przełyk by funkcjonował"]
+  [4] IDENTIFY w="Pęcherzyki płucne" ok="Najmniejsze struktury płuc, gdzie dochodzi do wymiany gazów między powietrzem a krwią" no=["Główne rozgałęzienia tchawicy prowadzące do obu płuc","Mięsień odpowiedzialny za ruchy oddechowe"]
+  [5] FUNC1 p="Jaka jest funkcja przepony?" ok="Stworzenie ruchu oddechowego" no=["Filtracja powietrza wchodzącego","Produkcja śluzu ochronnego"]
+  [6] WRITE p="Wpisz nazwę: Mięsień położony pod płucami, odpowiedzialny za wdech i wydech." answer="Przepona"
+
+=== LESSON id=36 ch=3 part=2B ===
+  [0] IDENTIFY w="Oskrzela" ok="Małe gałęzki tchawicy" no=["Mięsień oddechowy"]
+  [1] ELIM p="Gdzie znajduje się krtań?" ok="Krtań" no=["Oskrzela","Pęcherzyki płucne"] why=""
+  [2] FUNC1 p="Jaką funkcję pełni przepona?" ok="Opuszcza się, zwiększając objętość klatki piersiowej — powietrze wchodzi" no=["Wędruje przez płuca wraz z powietrzem","Filtruje zanieczyszczenia z powietrza"]
+  [3] FUNC1 p="Co by się stało, gdyby oskrzela były zablokowane?" ok="Nie byłby możliwy transport powietrza do płuc" no=["Gaz bym się nie mógł wymieniać na poziomie krwi","Nos byłby niedrożny"]
+  [4] IDENTIFY w="Pęcherzyki płucne" ok="Woreczki na końcu oskrzeli, gdzie następuje wymiana gazów" no=["Przewody łączące nos z gardłem"]
+  [5] ELIM p="Który z nich NIE jest strukturą w drogach oddechowych?" ok="Przepona" no=["Krtań","Tchawica"] why="Przepona to mięsień oddechowy położony poniżej płuc, a nie strukturalna część drogi oddechowej. Krtań i tchawica to bezpośrednie przewody dla powietrza."
+  [6] WRITE p="Wpisz nazwę: Mięsień, który opuszcza się podczas wdechu i zwiększa objętość klatki piersiowej." answer="przepona"
+
+=== LESSON id=37 ch=3 part=3A ===
+  [0] IDENTIFY w="Nos" ok="Nos" no=["Sitko"]
+  [1] IDENTIFY w="Krtań" ok="Krtań" no=["Gardło"]
+  [2] ELIM p="Wskaż na sylwetce, gdzie znajduje się tchawica" ok="Tchawica" no=["Nos","Krtań"] why=""
+  [3] ELIM p="Wskaż na sylwetce, gdzie rozdzielają się oskrzela" ok="Tchawica" no=["Nos","Krtań"] why=""
+  [4] FUNC1 p="Jaka jest główna funkcja przepony?" ok="Pompowanie powietrza do płuc" no=["Filtrowanie powietrza","Produkcja śluzu"]
+  [5] FUNC1 p="Co by się stało, gdyby przepona nie działała?" ok="Nie moglibyśmy oddychać" no=["Powietrze nie wchodziłoby do nosa","Głos byłby słaby"]
+  [6] ELIM p="Który organ NIE filtruje powietrza?" ok="Krtań" no=["Nos","Tchawica"] why="Krtań produkuje głos, nie filtruje powietrza."
+  [7] WRITE p="Jak nazywają się małe pęcherzykowate struktury, gdzie zachodzi wymiana gazów?" answer="Pęcherzyki płucne"
+
+=== LESSON id=38 ch=3 part=3B ===
+  [0] IDENTIFY w="Krtań" ok="Krtań" no=["Tchawica"]
+  [1] ELIM p="Wskaż przeponę na sylwetce ciała" ok="Przepona" no=["Krtań","Pęcherzyki płucne"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja pęcherzyków płucnych?" ok="Transport gazów między powietrzem a krwią" no=["Filtrowanie bakterii z powietrza","Produkcja śluzu ochronnego"]
+  [3] FUNC1 p="Co by się stało, gdyby przepona nie działała prawidłowo?" ok="Nie bylibyśmy w stanie wdychać powietrza" no=["Powietrze nie mogłoby wejść do jąder płuc","Wymiana gazowa byłaby niemożliwa"]
+  [4] ELIM p="Który organ NIE bierze bezpośredniego udziału w filtracji powietrza?" ok="Pęcherzyki płucne" no=["Nos","Krtań"] why="Pęcherzyki zajmują się wymianą gazową, nie filtracją — ta odbywa się w górnych drogach oddechowych."
+  [5] IDENTIFY w="Tchawica" ok="Tchawica" no=["Oskrzela"]
+  [6] WRITE p="Wpisz nazwę mięśnia, który rozszerza się podczas wdechu i zmniejsza podczas wydechu" answer="przepona"
+
+=== LESSON id=39 ch=3 part=4A ===
+  [0] IDENTIFY w="Krtań" ok="Pudełko głosowe znajdujące się poniżej gardła" no=["Przepona"]
+  [1] ELIM p="Wskaż rurę, która łączy krtań z płucami" ok="Tchawica" no=["Krtań","Płuca"] why=""
+  [2] FUNC1 p="Główna funkcja krtani to:" ok="Produkcja głosu" no=["Filtrowanie powietrza","Wymiana gazów"]
+  [3] ELIM p="Znajdź gałęzie oddechowe, które rozdzielają się w piersiach" ok="Oskrzela" no=["Krtań","Płuca"] why=""
+  [4] FUNC1 p="Co by się stało, gdyby tchawica była zablokowana?" ok="Powietrze nie dostałoby się do płuc; ruch oddechowy byłby niemożliwy" no=["Głos stałby się bardziej czysty","Przepona byłaby niepotrzebna"]
+  [5] FUNC1 p="Rola oskrzeli w oddychaniu to:" ok="Transportowanie powietrza do coraz mniejszych oddziałów płuc" no=["Produkcja śliny","Filtrowanie bakterii"]
+  [6] WRITE p="Rura oddechowa łącząca krtań z płucami to ________." answer="tchawica"
+
+=== LESSON id=40 ch=3 part=4B ===
+  [0] IDENTIFY w="Krtań" ok="Struktura zawierająca połowy głosowe" no=["Tchawica zawiera połowy głosowe","Oskrzela zawierają połowy głosowe"]
+  [1] ELIM p="Wskaż tchawicę na sylwetce ciała." ok="Tchawica" no=["Krtań","Przepona"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja oskrzeli?" ok="Rozgałęzienie i transport powietrza do płuc" no=["Produkcja śluzu ochronnego","Wymiana gazów z krwią"]
+  [3] FUNC1 p="Co by się stało, gdyby oskrzela nie mogły się rozgałęziać prawidłowo?" ok="Powietrze nie dotarłoby do płuc" no=["Głos stałby się szorstki","Nos nie byłby w stanie oczyszczać powietrza"]
+  [4] ELIM p="Który organ NIE bierze udziału w transporcie powietrza?" ok="Przepona" no=["Nos","Krtań"] why="Przepona kontroluje proces oddychania, a nie transportuje powietrze"
+  [5] IDENTIFY w="Pęcherzyki płucne" ok="Struktura, gdzie dokładnie dochodzi do wymiany gazów" no=["Oskrzela są miejscem wymiany gazów","Krtań jest miejscem wymiany gazów"]
+  [6] FUNC1 p="Jaką funkcję pełni przepona?" ok="Kontroluje ruch oddechowy (wdech-wydech)" no=["Oczyszcza powietrze z kurzu","Filtruje tlen z powietrza"]
+  [7] WRITE p="Wpisz nazwę: struktura zawierająca połowy głosowe." answer="Krtań"
+
+=== LESSON id=41 ch=3 part=5A ===
+  [0] IDENTIFY w="Krtań" ok="Głośnia z głosowymi strunami" no=["Rurka chroniąca przepuszczające powietrze"]
+  [1] ELIM p="Gdzie znajduje się krtań?" ok="Krtań" no=["Oskrzela","Przepona"] why=""
+  [2] FUNC1 p="Co robi tchawica?" ok="Przewodzi powietrze z krtani do oskrzeli" no=["Filtruje bakterie z powietrza","Wydziela śluź ochronny"]
+  [3] FUNC1 p="Co by się stało, gdyby krtań się zapaliła?" ok="Chrypka i trudności w mowieniu" no=["Zatrzymanie całkowite oddychania","Zwiększone wydzielanie śluzu"]
+  [4] IDENTIFY w="Oskrzela" ok="Drugie rozgałęzienie tchawicy prowadzące do płuc" no=["Małe pęcherzyki wchłaniające tlen"]
+  [5] ELIM p="Który organ NIE jest częścią drogi prowadzenia powietrza?" ok="Przepona" no=["Nos","Tchawica"] why="Przepona to mięsień oddechowy, nie przewód"
+  [6] WRITE p="Wpisz nazwę rurki łączącej krtań z oskrzeelami:" answer="tchawica"
+
+=== LESSON id=42 ch=3 part=5B ===
+  [0] IDENTIFY w="Pęcherzyki płucne" ok="Gdzie odbywają się wymiana gazów" no=["Oskrzela przesyłają powietrze","Nos filtruje powietrze"]
+  [1] ELIM p="Zaznacz przeponę na sylwetce ciała" ok="Przepona" no=["Pęcherzyki płucne","Krtań"] why=""
+  [2] FUNC1 p="Jaka jest funkcja oskrzeli?" ok="Przesyłanie powietrza do płuc" no=["Wytwarzanie śluzu ochronnego","Absorpcja tlenu"]
+  [3] FUNC1 p="Co by się stało bez przepony?" ok="Nie moglibyśmy oddychać głębokim oddechem" no=["Powietrze nie mogłoby wejść do nosa","Krtań by się zapalała"]
+  [4] ELIM p="Który organ nie uczestniczy w wymianie gazowej?" ok="Krtań" no=["Pęcherzyki płucne","Płuca","Nos"] why="Krtań pełni funkcję ochronną i głosową, nie wymianę gazów"
+  [5] IDENTIFY w="Tchawica" ok="Struktura łącząca krtań z oskrzlami" no=["Nosek gardła","Oskrzela"]
+  [6] FUNC1 p="Jaką rolę pełni nos w oddychaniu?" ok="Filtruje, ogrzewa i nawilża powietrze" no=["Wytwarza surfaktant","Kontroluje ciśnienie w płucach"]
+  [7] WRITE p="Wpisz nazwę części płuc, gdzie odbywają się wymiana gazów" answer="pęcherzyki"
+
+=== LESSON id=43 ch=3 part=6A ===
+  [0] IDENTIFY w="Tchawica" ok="Rurka w klatce piersiowej doprowadzająca powietrze do oskrzeli" no=["Rurka łącząca jamę ustną z żołądkiem","Organ filtrujący powietrze w nosie"]
+  [1] ELIM p="Gdzie znajduje się przepona?" ok="Płuca" no=["Tchawica","Nos"] why=""
+  [2] FUNC1 p="Główna rola oskrzeli" ok="Doprowadzenie powietrza do pęcherzyków" no=["Filtrowanie pyłu w nosie","Wymiana gazów z krwią"]
+  [3] FUNC1 p="Co by się stało, gdyby przepona nie pracowała?" ok="Niemożliwość wdechu i wydechu" no=["Tylko zmniejszona pojemność płuc","Wyłącznie problemy z mówieniem"]
+  [4] ELIM p="Który organ NIE jest bezpośrednio zaangażowany w wymianę gazów?" ok="Nos" no=["Pęcherzyki płucne","Płuca"] why="Nos filtruje powietrze, ale wymiana gazów zachodzi wyłącznie w pęcherzykach płucnych"
+  [5] WRITE p="Wpisz nazwę: Mięsień, który umożliwia oddychanie, znajdujący się poniżej płuc" answer="Przepona"
+
+=== LESSON id=44 ch=3 part=6B ===
+  [0] IDENTIFY w="Pęcherzyki płucne" ok="Małe woreczki w płucach, gdzie zachodzi wymiana gazów" no=["Kanały łączące tchawicę z płucami"]
+  [1] ELIM p="Wskaż przeponę na sylwetce ciała" ok="Przepona" no=["Pęcherzyki płucne","Krtań"] why=""
+  [2] FUNC1 p="Jaką funkcję pełni krtań?" ok="Chroni drogę oddechową i produkuje głos" no=["Filtruje powietrze z drobnoustrojów","Transportuje tlenu do krwi"]
+  [3] FUNC1 p="Co by się stało, gdyby przepona się nie skurczyła?" ok="Powietrze nie weszłoby do płuc" no=["Nie bylibyśmy w stanie wdychać","Pochłoniętego tlenu byłoby za mało"]
+  [4] ELIM p="Który organ NIE biorący bezpośredniego udziału w wymianie gazowej?" ok="Krtań" no=["Pęcherzyki płucne","Nos"] why="Krtań chroni drogę oddechową i produkuje głos, ale wymiana gazów zachodzi w pęcherzykach płucnych"
+  [5] WRITE p="Wpisz nazwę najmniejszych woreczków w płucach, gdzie dochodzi do wymiany gazów" answer="Pęcherzyki płucne"
+
+=== LESSON id=45 ch=3 part=7A ===
+  [0] IDENTIFY w="Pęcherzyki płucne" ok="Małe woreczki w płucach, gdzie dochodzi do wymiany gazów" no=["Naczynia krwionośne w sercu"]
+  [1] ELIM p="Wskaż, gdzie znajdują się pęcherzyki płucne" ok="Płuca" no=["Pęcherzyki płucne","Nos"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja pęcherzków płucnych?" ok="Wymiana tlenu i dwutlenku węgla między powietrzem a krwią" no=["Filtrowanie pyłu z powietrza","Produkcja śluzu"]
+  [3] FUNC1 p="Co by się stało, gdyby pęcherzyki płucne uległy uszkodzeniu?" ok="Tlen nie byłby pobierany z powietrza do krwi" no=["Przepona nie mogłaby się kurczyć","Nos nie mógłby filtrować powietrza"]
+  [4] ELIM p="Który z narządów NIE uczestniczy bezpośrednio w wymianie gazów?" ok="Nos" no=["Pęcherzyki płucne","Oskrzela"] why="Nos filtruje powietrze, ale wymiana gazów zachodzi dopiero w pęcherzykach"
+  [5] WRITE p="Wpisz nazwę najmniejszych struktur płuc, gdzie dochodzi do wymiany gazów" answer="pęcherzyki płucne"
+
+=== LESSON id=46 ch=3 part=7B ===
+  [0] IDENTIFY w="Przepona" ok="Główny mięsień odpowiedzialny za oddychanie" no=["Międzyżebrowe zewnętrzne","Mięsień piersiowy"]
+  [1] ELIM p="Wskaż przeponę na sylwetce ciała" ok="Przepona" no=["Krtań","Płuca"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja przepony?" ok="Zmiana objętości klatki piersiowej podczas wdechu" no=["Pomieszanie krwi w sercu","Neutralizacja kwasu z żołądka"]
+  [3] FUNC1 p="Co by się stało bez przepony?" ok="Oddychanie byłoby możliwe tylko przy użyciu mięśni międzyżebrowych" no=["Nie moglibyśmy oddychać wcale","Tlen nie dostałby się do krwi"]
+  [4] ELIM p="Który z organów NIE uczestniczy w wymianie gazowej?" ok="Krtań" no=["Pęcherzyki płucne","Płuca"] why="Krtań to struktura ochronna, nie miejsce wymiany gazów — ta zachodzi w pęcherzykach płucnych"
+  [5] WRITE p="Jak się nazywa mięsień, który się kurczy i rozkurczuje, aby zmienić objętość klatki piersiowej?" answer="Przepona"
+
+=== LESSON id=47 ch=3 part=8 ===
+  [0] IDENTIFY w="Nos" ok="Organ filtrujący i ogrzewający powietrze" no=["Organ produkujący dźwięki"]
+  [1] IDENTIFY w="Tchawica" ok="Rurka przewodząca powietrze do płuc" no=["Organ wymieniający gazy"]
+  [2] IDENTIFY w="Pęcherzyki płucne" ok="Struktury gdzie zachodzi wymiana gazowa" no=["Mięsień odpowiedzialny za wdech"]
+  [3] ELIM p="Wskaż przeponę na sylwetce ciała" ok="Przepona" no=["Nos","Tchawica"] why=""
+  [4] FUNC1 p="Jaka jest funkcja krtani?" ok="Ochrona dróg oddechowych i tworzenie głosu" no=["Transport krwi","Produkcja hormonów"]
+  [5] FUNC1 p="Co by się stało, gdyby przepona nie działała?" ok="Człowiek nie mógłby oddychać" no=["Dygocze każdy dzień","Serce nie biłoby"]
+  [6] ELIM p="Który organ NIE uczestniczy bezpośrednio w wymianie gazowej?" ok="Nos" no=["Pęcherzyki płucne","Płuca"] why="Nos tylko filtruje powietrze, nie wymieniając gazów."
+  [7] WRITE p="Wpisz nazwę głównego mięśnia odpowiedzialnego za oddychanie" answer="Przepona"
+
+=== LESSON id=48 ch=4 part=1A ===
+  [0] IDENTIFY w="Mózg" ok="Główny organ układu nerwowego" no=["Największy mięśień ciała"]
+  [1] ELIM p="Gdzie znajduje się mózg?" ok="Mózg" no=["Rdzeń kręgowy","Móżdżek"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja mózgu?" ok="Kontrolowanie myśli i odruchów" no=["Pompa krwi","Magazynowanie tłuszczu"]
+  [3] IDENTIFY w="Rdzeń kręgowy" ok="Struktura biegnąca przez kręgosłup" no=["Mięsień w nodze"]
+  [4] ELIM p="Gdzie biegnie rdzeń kręgowy?" ok="Kręgosłup" no=["Mózg","Rdzeń kręgowy"] why=""
+  [5] FUNC1 p="Co by się stało, gdyby rdzeń kręgowy nie działał?" ok="Niemożność poruszania się" no=["Utrata smaku","Zmiana koloru oczu"]
+  [6] IDENTIFY w="Nerwy" ok="Włókna przekazujące sygnały" no=["Naczynia krwionośne"]
+  [7] WRITE p="Wpisz nazwę: Struktury biegnące przez całe ciało, które przenoszą informacje" answer="Nerwy"
+
+=== LESSON id=49 ch=4 part=1B ===
+  [0] IDENTIFY w="Móżdżek" ok="Część mózgu odpowiadająca za równowagę" no=["Organ produkujący hormony"]
+  [1] ELIM p="Wskaż mózg na sylwetce ciała" ok="Mózg" no=["Móżdżek","Rdzeń kręgowy"] why=""
+  [2] FUNC1 p="Jaką funkcję pełni mózg?" ok="Przetwarzanie informacji i kontrola ciała" no=["Pompowanie krwi do całego organizmu","Produkcja enzymów trawiennych"]
+  [3] FUNC1 p="Co by się stało, gdyby móżdżek nie działał?" ok="Utraciłbyś równowagę i koordynację" no=["Straciłbyś pamięć","Nie mogłbyś oddychać"]
+  [4] IDENTIFY w="Rdzeń kręgowy" ok="Główny kabel nerwowy w kręgosłupie" no=["Gałąź nerwu ramiennego"]
+  [5] ELIM p="Wskaż rdzeń kręgowy na sylwetce ciała" ok="Kręgosłup" no=["Móżdżek","Rdzeń kręgowy"] why=""
+  [6] WRITE p="Wpisz: Organ znajdujący się w czaszce odpowiedzialny za myślenie" answer="Mózg"
+
+=== LESSON id=50 ch=4 part=2A ===
+  [0] IDENTIFY w="Rdzeń kręgowy" ok="Struktura w obrębie kręgosłupa przesyłająca sygnały między mózgiem a ciałem" no=["Nerw obwodowy przechodzący przez ramiona i nogi"]
+  [1] ELIM p="Wskaż rdzeń kręgowy na sylwetce ciała" ok="Rdzeń kręgowy" no=["Mózg","Móżdżek"] why=""
+  [2] FUNC1 p="Jaką funkcję pełni rdzeń kręgowy?" ok="Przesyła sygnały między mózgiem a ciałem" no=["Produkuje hormony","Kontroluje tętno"]
+  [3] IDENTIFY w="Nerwy" ok="Struktury przesyłające sygnały nerwowe między ośrodkowym układem nerwowym a resztą ciała" no=["Mięsień odpowiedzialny za skurcze i ruch"]
+  [4] FUNC1 p="Co by się stało, gdyby nerwy nie przesyłały sygnałów?" ok="Nie mógłbyś się ruszać ani czuć dotyku" no=["Zwiększyłaby się siła mięśni","Serce biłoby szybciej"]
+  [5] ELIM p="Która struktura NIE należy do ośrodkowego układu nerwowego?" ok="Nerw obwodowy" no=["Mózg","Rdzeń kręgowy"] why="Nerwy obwodowe są częścią układu obwodowego, a nie ośrodkowego"
+  [6] WRITE p="Wpisz nazwę struktur, które przesyłają sygnały między neuronami" answer="synapsą"
+
+=== LESSON id=51 ch=4 part=2B ===
+  [0] IDENTIFY w="Nerwy" ok="Przewody przesyłające sygnały między mózgiem a resztą ciała" no=["Grupy komórek przechowujące wspomnienia"]
+  [1] ELIM p="Wskaż nerwy na sylwetce ciała." ok="Nerwy" no=["Hormony","Mózg"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja nerwów?" ok="Przesyłanie impulsów elektrycznych i chemicznych" no=["Produkcja hormonów","Filtrowanie krwi"]
+  [3] FUNC1 p="Co by się stało, gdyby nerwy nie działały prawidłowo?" ok="Utrata czucia i kontroli mięśni w dotykanych obszarach" no=["Zwiększona produkcja śliny","Szybsze trawienie"]
+  [4] ELIM p="Które pojęcie NIE jest częścią nervu?" ok="Hormony" no=["Neurony","Synapsy"] why="Hormony należą do układu endokrynnego, nie nerwowego."
+  [5] IDENTIFY w="Synapsy" ok="Przestrzenie między neuronami, gdzie przesyłane są sygnały chemiczne" no=["Twardy oś kręgownika"]
+  [6] WRITE p="Główne drogi nerwowe łączące mózg z całym ciałem to _______." answer="rdzeń kręgowy"
+
+=== LESSON id=52 ch=4 part=3A ===
+  [0] IDENTIFY w="Mózg" ok="Organ sterujący całym ciałem, przetwarzający informacje" no=["Nerw"]
+  [1] IDENTIFY w="Rdzeń kręgowy" ok="Struktura w kręgosłupie łącząca mózg z nerwami obwodowymi" no=["Móżdżek"]
+  [2] ELIM p="Wskaż mózg na sylwetce ciała" ok="Mózg" no=["Rdzeń kręgowy","Móżdżek"] why=""
+  [3] ELIM p="Wskaż rdzeń kręgowy na sylwetce ciała" ok="Kręgosłup" no=["Mózg","Rdzeń kręgowy"] why=""
+  [4] FUNC1 p="Jaka jest główna funkcja mózgu?" ok="Przetwarzanie informacji i sterowanie ciałem" no=["Kontrola tętna","Wytwarzanie hormonów"]
+  [5] FUNC1 p="Jaka jest główna funkcja rdzenia kręgowego?" ok="Połączenie mózgu z nerwami obwodowymi" no=["Przechowywanie pamięci","Produkcja czerwonych krwinek"]
+  [6] FUNC1 p="Co by się stało, gdyby rdzeń kręgowy został uszkodzony?" ok="Utrata czucia i ruchu poniżej miejsca uszkodzenia" no=["Całkowita utrata zmysłu węchu","Niemożność przełykania"]
+  [7] ELIM p="Który z tych organów NIE jest częścią mózgu?" ok="Rdzeń kręgowy" no=["Móżdżek","Półkule mózgowe"] why="Rdzeń kręgowy to oddzielna struktura w kręgosłupie, choć współpracuje z mózgiem"
+  [8] WRITE p="Wpisz nazwę: struktura w kręgosłupie, która łączy mózg z nerwami obwodowymi" answer="Rdzeń kręgowy"
+  [PARSE ERROR] Unexpected token 'L', "LEKCJA 3B "... is not valid JSON
+  RAW: LEKCJA 3B — Powtórka: Mózg, Rdzeń kręgowy, Nerwy
+
+INTRO: Twój mózg przetwarza informacje szybciej niż najnowocześniejszy komputer — wszystko dzieje się w milisekundach.
+
+1. IDENTIFY — Rdzeń kręgowy
+Op
+
+=== LESSON id=54 ch=4 part=4A ===
+  [0] IDENTIFY w="Móżdżek" ok="Struktura mózgu odpowiadająca za koordynację ruchu i równowagę" no=["Region mózgu odpowiadający za tworzenie nowych wspomnień","Część mózgu kontrolująca emocje i zachowanie"]
+  [1] ELIM p="Wskaż móżdżek na sylwetce" ok="Czaszka" no=["Móżdżek","Rdzeń kręgowy"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja móżdżku?" ok="Koordynacja ruchu i równowaga" no=["Pamięć długotrwała","Regulacja temperatury ciała"]
+  [3] FUNC1 p="Co by się stało, gdyby móżdżek nie działał prawidłowo?" ok="Utrata równowagi i koordynacji" no=["Zatrata smaku","Brak oddychania"]
+  [4] ELIM p="Który z organów NIE jest bezpośrednią częścią mózgu?" ok="Rdzeń kręgowy" no=["Móżdżek","Hipokamp"] why="Rdzeń kręgowy należy do mózgu i rdzenia — razem tworzą ośrodkowy system nerwowy"
+  [5] WRITE p="Wpisz nazwę: Struktura mózgu odpowiadająca za równowagę i koordynację ruchu." answer="Móżdżek"
+
+=== LESSON id=55 ch=4 part=4B ===
+  [0] IDENTIFY w="Móżdżek" ok="Struktura mózgu odpowiadająca za koordynację ruchu i równowagę" no=["Część pnia mózgu kontrolująca funkcje wegetatywne","Organ odpowiadający za produkcję hormonów"]
+  [1] ELIM p="Wskaż móżdżek na sylwetce mózgu" ok="Móżdżek" no=["Mózg","Rdzeń kręgowy"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja móżdżku?" ok="Koordynacja ruchu i równowaga" no=["Produkcja hormonów","Kontrola temperatury ciała"]
+  [3] FUNC1 p="Co by się stało, gdyby móżdżek nie działał prawidłowo?" ok="Utrata równowagi i drżenie rąk" no=["Natychmiastowa utrata świadomości","Paraliż całego ciała"]
+  [4] ELIM p="Który z poniższych NIE odpowiada za ruchy?" ok="Synapsy" no=["Móżdżek","Nerwy"] why="Synapsy przenosią sygnały, ale nie generują samodzielnie rozkazów ruchowych"
+  [5] WRITE p="Wpisz nazwę: Struktura kontrolująca równowagę i precyzję ruchu." answer="Móżdżek"
+
+=== LESSON id=56 ch=4 part=5A ===
+  [0] IDENTIFY w="Synapsy" ok="Miejsca połączenia między neuronami, gdzie dochodzi do przekaźnictwa sygnałów" no=["Komórki nerwowe przekazujące impulsy","Struktury ochronne rdzenia kręgowego"]
+  [1] ELIM p="Gdzie znajdują się synapsy?" ok="Neurony" no=["Mózg","Móżdżek"] why=""
+  [2] FUNC1 p="Jaka jest funkcja synaps?" ok="Transmisja sygnałów między neuronami" no=["Produkcja energii dla mózgu","Ochrona rdzenia kręgowego"]
+  [3] FUNC1 p="Co by się stało, gdyby synapsy nie działały prawidłowo?" ok="Niemożliwość przekazywania sygnałów między neuronami" no=["Uraz rdzenia kręgowego","Utrata równowagi"]
+  [4] IDENTIFY w="Neurony" ok="Komórki nerwowe odpowiadające za generowanie i przekazywanie sygnałów elektrycznych" no=["Miejsca połączenia między komórkami nervowymi","Struktury ochronne mózgu"]
+  [5] ELIM p="Gdzie znajdują się neurony?" ok="Mózg" no=["Móżdżek","Rdzeń kręgowy"] why=""
+  [6] FUNC1 p="Jaka jest główna funkcja neuronów?" ok="Generowanie i przekazywanie sygnałów elektrycznych" no=["Wytwarzanie kostí","Transport tlenu do mózgu"]
+  [7] WRITE p="Wpisz nazwę: Podstawowa jednostka funkcjonalna układu nerwowego to __________." answer="neuron"
+
+=== LESSON id=57 ch=4 part=5B ===
+  [0] IDENTIFY w="Synapsa" ok="Połączenie między dwoma neuronami" no=["Warstwa ochronna neuronu"]
+  [1] ELIM p="Gdzie znajduje się synapsa?" ok="Neurony" no=["Mózg","Móżdżek"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja synaps?" ok="Przekazywanie sygnałów między neuronami" no=["Wytwarzanie energii dla mózgu","Ochrona rdzenia kręgowego"]
+  [3] FUNC1 p="Co by się stało, gdyby synapsy nie pracowały prawidłowo?" ok="Niemożność przekazywania sygnałów między neuronami" no=["Bóle mięśni","Zbyt szybki wzrost komórek mózgu"]
+  [4] ELIM p="Który z tych elementów NIE jest częścią neuronu?" ok="Synapsa" no=["Dendryty","Akson"] why="Synapsa łączy neurony, ale nie jest strukturą zaawansowaną jednej komórki"
+  [5] IDENTIFY w="Neurotransmiter" ok="Cząsteczka chemiczna przekazująca sygnał w synapie" no=["Błona otaczająca mózg"]
+  [6] WRITE p="Wpisz nazwę: Szczelina między dwoma neuronami, przez którą przechodzą neurotransmitery." answer="szczelina synaptyczna"
+
+=== LESSON id=58 ch=4 part=6A ===
+  [0] IDENTIFY w="Mózg" ok="Centrum kontroli ciała" no=["Rezerwuar krwi"]
+  [1] ELIM p="Wskaż rdzeń kręgowy w kręgosłupie" ok="Rdzeń kręgowy" no=["Mózg","Móżdżek"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja nerwów?" ok="Przewodzą sygnały między mózgiem a ciałem" no=["Produkują hormony","Filtrują krew"]
+  [3] FUNC1 p="Co by się stało, gdyby nerwy nie przewodziły sygnałów?" ok="Nie czułbyś bólu i nie mógł się poruszać" no=["Serce przestałoby bić","Zęby by wypadały"]
+  [4] ELIM p="Który organ NIE jest częścią mózgu?" ok="Rdzeń kręgowy" no=["Mózgowie","Móżdżek"] why="Rdzeń kręgowy to osobna struktura rozciągająca się przez kręgosłup, nie stanowiąca część mózgu"
+  [5] WRITE p="Wpisz organ odpowiedzialny za równowagę:" answer="Móżdżek"
+
+=== LESSON id=59 ch=4 part=6B ===
+  [0] IDENTIFY w="Móżdżek" ok="organ koordynujący równowagę i płynność ruchów" no=["organ odpowiedzialny za szybkie odruchy bez udziału mózgu","główna struktura rdzenia kręgowego"]
+  [1] ELIM p="Wskaż lokalizację rdzenia kręgowego na sylwetce." ok="Rdzeń kręgowy" no=["Móżdżek","Mózg"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja odruchu?" ok="Szybka odpowiedź bez udziału mózgu" no=["Myślenie o bodźcu przez 5 sekund","Wysłanie sygnału do wszystkich mięśni naraz"]
+  [3] FUNC1 p="Co by się stało, gdyby synapsy nie działały prawidłowo?" ok="Neurony nie mogłyby przekazywać sygnałów między sobą" no=["Mózg byłby większy","Rdzeń kręgowy przejąłby kontrolę nad całym ciałem"]
+  [4] ELIM p="Który z nich NIE jest częścią ścieżki odruchu?" ok="Móżdżek" no=["Rdzeń kręgowy","Nerwy czuciowe","Neurony"] why="Móżdżek koordynuje ruchy, ale odruch obchodzi go, pracując bezpośrednio między receptorem a rdzeniem."
+  [5] IDENTIFY w="Neurony" ok="komórki przesyłające impulsy w całym układzie nerwowym" no=["struktura tkanki mięśniowej","część kregosłupa"]
+  [6] WRITE p="Jak się nazywa połączenie między dwoma neuronami, przez które przechodzą sygnały chemiczne?" answer="Synaps"
+
+=== LESSON id=60 ch=4 part=7A ===
+  [0] IDENTIFY w="Móżdżek" ok="Struktura odpowiadająca za równowagę i koordynację ruchu" no=["Hipokamp","Struktura regulująca pracę serca i oddychanie","Struktura przechowująca wspomnienia długotrwałe"]
+  [1] ELIM p="Wskaż położenie móżdżku na sylwetce mózgu." ok="Móżdżek" no=["Nerki","Mózg"] why=""
+  [2] FUNC1 p="Jaką funkcję pełni móżdżek?" ok="Koordynuje ruchy i utrzymuje równowagę" no=["Reguluje pracę serca i oddychanie","Przechowuje wspomnienia długotrwałe"]
+  [3] FUNC1 p="Co by się stało, gdyby móżdżek został uszkodzony?" ok="Utrata równowagi i niezdolność do precyzyjnych ruchów" no=["Zatrzymanie bicia serca","Utrata przytomności"]
+  [4] ELIM p="Który z organów NIE bierze udziału w koordynacji ruchu?" ok="Nerki" no=["Móżdżek","Nerwy spinalne"] why="Nerki filtrują krew, nie uczestniczą w kontroli ruchu."
+  [5] WRITE p="Wpisz nazwę struktury odpowiedzialnej za równowagę ciała." answer="Móżdżek"
+
+=== LESSON id=61 ch=4 part=7B ===
+  [0] IDENTIFY w="Móżdżek" ok="Część mózgu odpowiedzialna za koordynację ruchu i równowagę" no=["Struktura w limbicznym systemie mózgu odpowiedzialna za pamięć"]
+  [1] ELIM p="Gdzie znajduje się rdzeń kręgowy?" ok="Kręgosłup" no=["Móżdżek","Czaszka"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja synaps?" ok="Przesyłanie sygnałów między neuronami" no=["Wytwarzanie insuliny","Regulowanie temperatury ciała"]
+  [3] FUNC1 p="Co by było, gdyby synapsy nie działały prawidłowo?" ok="Niemożliwość komunikacji między neuronami" no=["Zwiększona produkcja myelin","Rozrost rdzenia kręgowego"]
+  [4] ELIM p="Który z nich nie jest częścią drogi odruchu?" ok="Móżdżek" no=["Neuron czuciowy","Neuron ruchowy"] why="Odruch nie wymaga udziału mózgu, a móżdżek to część mózgu"
+  [5] WRITE p="Wpisz nazwę: Miejsce połączenia dwóch neuronów" answer="Synapsa"
+
+=== LESSON id=62 ch=4 part=8 ===
+  [0] IDENTIFY w="Mózg" ok="Organ odpowiedzialny za przetwarzanie myśli, emocji i kontrolę funkcji ciała" no=["Struktura odpowiedzialna za koordynację ruchów","Część rdzenia kręgowego"]
+  [1] IDENTIFY w="Rdzeń kręgowy" ok="Struktura przenoszące sygnały między mózgiem a resztą ciała, odpowiedzialna za odruchy" no=["Organ koordynujący równowagę i ruchy","Główne centrum przetwarzania informacji"]
+  [2] ELIM p="Wskaż Móżdżek na sylwetce" ok="Móżdżek" no=["Mózg","Rdzeń kręgowy"] why=""
+  [3] FUNC1 p="Jaka jest główna funkcja Neuronów?" ok="Przenoszenie impulsów nerwowych" no=["Produkcja hormonów","Filtrowanie krwi"]
+  [4] FUNC1 p="Co by się stało, gdyby Synapsy nie działały prawidłowo?" ok="Impuls nerwowy nie przeszedłby między neuronami" no=["Byłbyś głuchy","Serce by się zatrzymało"]
+  [5] ELIM p="Który z nich NIE jest częścią ośrodkowego układu nerwowego?" ok="Nerwy" no=["Mózg","Rdzeń kręgowy","Móżdżek"] why="Nerwy należą do obwodowego układu nerwowego, nie do ośrodkowego"
+  [6] IDENTIFY w="Odruchy" ok="Nieświadoma, szybka reakcja na bodziec" no=["Połączenie między neuronami","Proces świadomego myślenia"]
+  [7] WRITE p="Wpisz nazwę: Nieświadoma reakcja na bodziec to..." answer="Odruch"
+
+=== LESSON id=63 ch=5 part=1A ===
+  [0] IDENTIFY w="Nerki" ok="Organ filtrujący krew i wytwarzający mocz" no=["Gruczoł wydzielający insulinę","Organ trawienia pokarmu"]
+  [1] ELIM p="Wskaż nerkę na sylwetce ciała" ok="Nerka" no=["Nerki","Moczowody"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja nerek?" ok="Filtracja krwi i wytwarzanie moczu" no=["Produkcja insuliny","Trawienie pokarmu"]
+  [3] IDENTIFY w="Moczowody" ok="Przewody transportujące mocz z nerek do pęcherza" no=["Sieci drobnych naczyń krwionośnych","Struktury filtrujące krew"]
+  [4] ELIM p="Wskaż moczowód prowadzący mocz" ok="Moczowody" no=["Nerki","Pęcherz moczowy"] why=""
+  [5] FUNC1 p="Co by się stało, gdyby moczowód był zablokowany?" ok="Mocz zalegałby w nerce, grożąc jej uszkodzeniem" no=["Nerka by się powiększyła, ale funkcja zostałaby niezmieniona","Krew nie mogłaby być filtrowana w ogóle"]
+  [6] IDENTIFY w="Tętnica nerkowa" ok="Naczynie dostarczające krew do nerki" no=["Naczynie odprowadzające krew z nerki","Struktura filtrująca mocz"]
+  [7] FUNC1 p="Jaka rola tętnicy nerkowej?" ok="Dostarczenie krwi do nerki" no=["Odprowadzenie krwi z nerki","Filtracja elektrolitu"]
+  [8] WRITE p="Wpisz nazwę najmniejszej funkcjonalnej jednostki nerki" answer="Nefron"
+
+=== LESSON id=64 ch=5 part=1B ===
+  [0] IDENTIFY w="Nefron" ok="Funkcjonalna jednostka nerki" no=["Komora pęcherza moczowego"]
+  [1] ELIM p="Gdzie znajduje się tętnica nerkowa?" ok="Nerki" no=["Nefron","Pęcherz moczowy"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja nefronu?" ok="Filtracja krwi i wytwarzanie moczu" no=["Magazynowanie moczu","Transport moczu do pęcherza"]
+  [3] FUNC1 p="Co się stanie, jeśli tętnica nerkowa będzie zablokowana?" ok="Nerka nie otrzyma krwi do filtracji" no=["Mocz nie będzie transportowany","Pęcherz się nie opróżni"]
+  [4] ELIM p="Który organ NIE należy do drogi filtracji krwi?" ok="Pęcherz moczowy" no=["Nefron","Tętnica nerkowa"] why="Pęcherz przechowuje mocz, nie uczestniczy w filtrowaniu krwi."
+  [5] IDENTIFY w="Tętnica nerkowa" ok="Naczynie doprowadzające krew do nerki" no=["Naczynie odprowadzające mocz z nerki"]
+  [6] ELIM p="Wskaż na sylwetce, gdzie znajduje się nefron." ok="Nerki" no=["Nefron","Pęcherz moczowy"] why=""
+  [7] WRITE p="Wpisz nazwę: Najmniejsza funkcjonalna jednostka nerki odpowiedzialna za filtrację." answer="Nefron"
+
+=== LESSON id=65 ch=5 part=2A ===
+  [0] IDENTIFY w="Moczowody" ok="Struktury transportujące mócz z nerek do pęcherza moczowego" no=["Struktury gromadzące mócz","Kanały wyprowadzające mócz z ciała"]
+  [1] ELIM p="Wskaż pęcherz moczowy na sylwetce." ok="Pęcherz moczowy" no=["Moczowody","Cewka moczowa"] why=""
+  [2] FUNC1 p="Jaką funkcję pełnią moczowody?" ok="Transport moczu z nerek do pęcherza" no=["Filtrowanie krwi","Magazynowanie moczu"]
+  [3] FUNC1 p="Co by się stało, gdyby moczowód został zatkaniony?" ok="Mócz cofnąłby się do nerki" no=["Pęcherz moczowy się nie napełniłby","Nerka nie filtrowałaby krwi"]
+  [4] IDENTIFY w="Cewka moczowa" ok="Kanał wyprowadzający mócz z pęcherza moczowego na zewnątrz ciała" no=["Przewód transportujący mócz do pęcherza","Struktura filtrująca krew"]
+  [5] ELIM p="Który organ NIE gromadzi moczu?" ok="Nerka" no=["Pęcherz moczowy","Moczowód"] why="Nerka filtruje krew, ale mócz natychmiast opuszcza ją przez moczowód. Pęcherz i moczowód gromadzą mócz przez określony czas."
+  [6] FUNC1 p="Jaką funkcję pełni cewka moczowa?" ok="Wydalanie moczu z ciała" no=["Filtrowanie moczu","Transport moczu z nerki"]
+  [7] WRITE p="Struktura łącząca nerkę z pęcherzem moczowym:" answer="moczowód"
+
+=== LESSON id=66 ch=5 part=2B ===
+  [0] IDENTIFY w="Moczowody" ok="Moczowody to przewody łączące nerki z pęcherzem moczowym" no=["Przewody żółciowe to kanały transportujące żółć z wątroby"]
+  [1] ELIM p="Dotknij moczowodu na sylwetce ciała" ok="Nerki" no=["Moczowody","Cewka moczowa"] why=""
+  [2] IDENTIFY w="Cewka moczowa" ok="Cewka moczowa to przewód umożliwiający wyprowadzenie moczu z pęcherza na zewnątrz ciała" no=["Przewód nasienia transportuje nasienie u mężczyzn"]
+  [3] FUNC1 p="Jaka jest funkcja pęcherza moczowego?" ok="Magazynowanie moczu" no=["Filtracja krwi","Wytwarzanie hormonów"]
+  [4] FUNC1 p="Co by się stało, gdyby cewka moczowa była zablokowana?" ok="Mocz nie mógłby opuścić ciała; uzbiera się w pęcherzu" no=["Nerki byłyby zablokowane","Cukier pojawił się w moczu"]
+  [5] ELIM p="Która struktura NIE jest częścią kanału moczowego?" ok="Nefron" no=["Moczowód","Pęcherz moczowy"] why="Nefron to jednostka filtracyjna w nerkach, a nie część kanału transportu moczu"
+  [6] WRITE p="Wpisz nazwę przewodu łączącego nerkę z pęcherzem" answer="Moczowód"
+
+=== LESSON id=67 ch=5 part=3A ===
+  [0] IDENTIFY w="Nerki" ok="parzyste organy odpowiadające za filtrację krwi" no=["organ odpowiadający za produkcję żółci i metabolizm"]
+  [1] ELIM p="Wskaż kanały, które transportują mocz z nerek do pęcherza moczowego." ok="Moczowody" no=["Nerki","Pęcherz moczowy"] why=""
+  [2] IDENTIFY w="Pęcherz moczowy" ok="organ magazynujący mocz" no=["organ wydzielający insulinę","organ produkujący enzymy trawienne"]
+  [3] FUNC1 p="Jaka jest główna funkcja nefronu?" ok="Filtracja krwi i wytwarzanie moczu" no=["Transport hormonów","Neutralizowanie toksyn"]
+  [4] FUNC1 p="Co by się stało, gdyby znaczna część nefonów uległa zniszczeniu?" ok="Krew nie byłaby filtrowana efektywnie" no=["Mocz nie byłby produkowany prawidłowo","Pęcherz moczowy powiększyłby się natychmiast"]
+  [5] ELIM p="Które NIE jest częścią nerki?" ok="Cewka moczowa" no=["Nefron","Tętnica nerkowa"] why="Cewka moczowa jest częścią dolnych dróg moczowych, nie wewnętrzną strukturą nerki."
+  [6] IDENTIFY w="Tętnica nerkowa" ok="naczynie dostarczające krew do nerki" no=["naczynie transportujące krew z płuc do serca"]
+  [7] WRITE p="Wpisz nazwę organu, który transportuje mocz z pęcherza moczowego na zewnątrz ciała:" answer="cewka moczowa"
+
+=== LESSON id=68 ch=5 part=3B ===
+  [0] IDENTIFY w="Nefron" ok="Najmniejsza funkcyjna jednostka nerki" no=["Kanał łączący nerkę z pęcherzem"]
+  [1] ELIM p="Wskaż, gdzie znajdują się moczowody na sylwetce" ok="Moczowody" no=["Nefron","Cewka moczowa"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja tętnicy nerkowej?" ok="Przenoszenie krwi do nerki" no=["Filtrowanie białek z krwi","Zbieranie moczu z nefronu"]
+  [3] FUNC1 p="Gdyby nerki nie działały, co by się stało?" ok="Kwasy nagromadzałyby się w krwi" no=["Wszystkie składniki pokarmowe by się utraciły","Pacjent nie miałby łez"]
+  [4] ELIM p="Który NIE jest częścią drogi moczowej?" ok="Tętnica nerkowa" no=["Nefron","Nerka"] why="Tętnica to naczynie krwionośne, nie część drogi moczowego transportu"
+  [5] IDENTIFY w="Cewka moczowa" ok="Ostatni kanał, przez który wydalany jest mocz" no=["Mały naczyn krwionośny w nerce"]
+  [6] WRITE p="Wpisz nazwę: Podwójny kanał łączący każdą nerkę z pęcherzem" answer="Moczowód"
+
+=== LESSON id=69 ch=5 part=4A ===
+  [0] IDENTIFY w="Nerki" ok="Struktura filtrująca krew i produkująca mocz" no=["Wątroba","Pancreas"]
+  [1] ELIM p="Wskaż lokalizację nerek na sylwetce." ok="Kręgosłup" no=["Nerki","Czaszka"] why=""
+  [2] IDENTIFY w="Tętnica Nerkowa" ok="Naczyn dostarcza krew do nerek" no=["Żyła nerkowa","Tętnica wrębiowa"]
+  [3] ELIM p="Wskaż początek tętnic nerkowych." ok="Tętnice" no=["Nerki","Serce"] why=""
+  [4] FUNC1 p="Jaka jest główna funkcja nerek?" ok="Filtracja krwi i produkcja moczu" no=["Synteza białek","Magazynowanie glikogenu"]
+  [5] FUNC1 p="Jaką rolę pełni tętnica nerkowa?" ok="Dostarcza krew bogatą w urea do filtracji" no=["Odprowadza krew z nerek","Transportuje tlen do serca"]
+  [6] FUNC1 p="Co się stanie, jeśli tętnica nerkowa będzie zablokowana?" ok="Niedokrwienie nerki i ubytek funkcji" no=["Zwiększona produkcja moczu","Wzmocnienie filtracji"]
+  [7] WRITE p="Wpisz nazwę naczynia, które dostarcza krew do nerek." answer="Tętnica nerkowa"
+
+=== LESSON id=70 ch=5 part=4B ===
+  [0] IDENTIFY w="Moczowody" ok="Struktury transportujące mocz z nerek do pęcherza" no=["Tętnice nerkowe dostarczające krew do nerek"]
+  [1] ELIM p="Wskaż pęcherz moczowy na sylwetce" ok="Miednica" no=["Moczowody","Jądra"] why=""
+  [2] FUNC1 p="Jaka jest funkcja cewki moczowej?" ok="Wyprowadzenie moczu z organizmu" no=["Magazynowanie moczu","Filtrowanie krwi"]
+  [3] FUNC1 p="Co się stanie, jeśli cewka moczowa jest zablokowana?" ok="Mocz gromadzi się w pęcherzu" no=["Nerki przestają pracować","Moczowody się rozszerzają"]
+  [4] ELIM p="Który organ nie jest częścią drogi moczu?" ok="Tętnica nerkowa" no=["Moczowód","Cewka moczowa"] why="Tętnica nerkowa dostarcza krew, ale nie należy do drogi transportu moczu"
+  [5] WRITE p="Wpisz organ, który łączy nerki z pęcherzem" answer="moczowód"
+
+=== LESSON id=71 ch=5 part=5A ===
+  [0] IDENTIFY w="Nefron" ok="najmniejsza jednostka funkcjonalna nerki odpowiedzialna za filtrację krwi i produkcję moczu" no=["duża struktura nerki widoczna gołym okiem","naczynie krwionośne dostarczające krew do nerki"]
+  [1] ELIM p="Dotknij naczynie prowadzące krew do nerki" ok="Nerki" no=["Nefron","Pęcherz moczowy"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja nefronu?" ok="Filtrowanie krwi i produkcja moczu" no=["Transport moczu do pęcherza","Magazynowanie moczu"]
+  [3] FUNC1 p="Co by się stało, gdyby tętnica nerkowa była zatkana?" ok="Nerka nie otrzymałaby krwi do filtracji" no=["Mocz nie byłby transportowany","Pęcherz by się powiększył"]
+  [4] ELIM p="Który z organów NIE jest częścią samej nerki?" ok="Moczowód" no=["Nefron","Tętnica nerkowa"] why="Moczowód łączy nerkę z pęcherzem, ale nie jest jej wewnętrzną strukturą"
+  [5] WRITE p="Wpisz nazwę najmniejszej jednostki filtracyjnej nerki" answer="Nefron"
+
+=== LESSON id=72 ch=5 part=5B ===
+  [0] IDENTIFY w="Nefron" ok="Najmniejsza funkcjonalna jednostka nerki" no=["Tętnica nerkowa"]
+  [1] ELIM p="Wskaż lokalizację nefronu na sylwetce." ok="Nerki" no=["Nefron","Pęcherz moczowy"] why=""
+  [2] FUNC1 p="Jaką funkcję pełni nefron?" ok="Filtruje krew i produkuje mocz" no=["Transportuje mocz do pęcherza","Przechowuje mocz przed wydaleniem"]
+  [3] FUNC1 p="Co by się stało, gdyby nefron nie filtrował krwi prawidłowo?" ok="Toksyny pozostałyby w krwi" no=["Mocz byłby zbyt rozcieńczony","Tętnica nerkowa by się rozszerzyła"]
+  [4] ELIM p="Który z organów NIE jest częścią drogi moczu?" ok="Tętnica nerkowa" no=["Moczowód","Cewka moczowa"] why="Tętnica nerkowa dostarcza krew do nerki, ale nie jest częścią drogi moczu."
+  [5] IDENTIFY w="Tętnica nerkowa" ok="Naczynie krwionośne dostarczające krew do nerki" no=["Żyła nerkowa"]
+  [6] FUNC1 p="Jaką funkcję pełni tętnica nerkowa?" ok="Dostarcza krew do filtracji w nefronach" no=["Dostarcza krew bogatą w tlenki węgla do nerki","Zbiera filtrowany mocz z nefronu"]
+  [7] WRITE p="Wpisz nazwę: Najdłuższe struktury w układzie moczowym, transportujące mocz z nerek do pęcherza." answer="Moczowody"
+
+=== LESSON id=73 ch=5 part=6A ===
+  [0] IDENTIFY w="Nerka" ok="Filtrujący organ wydzielniczy" no=["Kanał transportujący mocz"]
+  [1] ELIM p="Wskaż moczowód na sylwetce." ok="Moczowody" no=["Nerka","Pęcherz moczowy"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja nefronu?" ok="Filtracja krwi i wytwarzanie moczu" no=["Przechowywanie moczu","Regulacja ciśnienia krwi"]
+  [3] FUNC1 p="Co by się stało, gdyby tętnica nerkowa nie dostarczała krwi do nerki?" ok="Nerka nie mogłaby filtrować krwi" no=["Wzrosłoby ciśnienie krwi","Pęcherz moczowy by się powiększył"]
+  [4] ELIM p="Który organ NIE jest częścią drogi moczu?" ok="Tętnnica nerkowa" no=["Moczowód","Nefron"] why="Tętnica dostarcza krew, ale sama nie przenosi moczu."
+  [5] IDENTIFY w="Pęcherz moczowy" ok="Pęcherz moczowy" no=["Moczowód"]
+  [6] ELIM p="Wskaż cewkę moczową na sylwetce." ok="Cewka moczowa" no=["Nerka","Pęcherz moczowy"] why=""
+  [7] WRITE p="Kanał łączący nerę z pęcherzem:" answer="moczowód"
+
+=== LESSON id=74 ch=5 part=6B ===
+  [0] IDENTIFY w="Moczowody" ok="Struktury transportujące mocz z nerek do pęcherza" no=["Naczynia krwionośne dostarczające krew do nerek","Części nerki odpowiadające za filtrację"]
+  [1] ELIM p="Wskaż pęcherz moczowy na sylwetce." ok="Pęcherz moczowy" no=["Moczowody","Nerki"] why=""
+  [2] FUNC1 p="Jaką funkcję pełni nefron?" ok="Filtruje krew i produkuje mocz" no=["Transportuje mocz do pęcherza","Magazynuje mocz"]
+  [3] FUNC1 p="Co byłoby konsekwencją całkowitego zablokowania moczowodu?" ok="Mocz gromadzi się w nerce, rozciągając ją" no=["Mocz nie powstaje w ogóle","Pęcherz szybko się opróżnia"]
+  [4] ELIM p="Które z poniższych NIE należy do drogi moczowej?" ok="Tętnica nerkowa" no=["Moczowód","Cewka moczowa"] why="Tętnica to naczynie krwionośne, a pozostałe struktury to części drogi moczowej"
+  [5] WRITE p="Jak się nazywa mała jednostka filtracyjna nerki?" answer="Nefron"
+
+=== LESSON id=75 ch=5 part=7A ===
+  [0] IDENTIFY w="Moczowody" ok="Przewody transportujące mócz z nerek do pęcherza moczowego" no=["Tętnice dostarczające krew do nerek"]
+  [1] ELIM p="Gdzie znajduje się cewka moczowa?" ok="Cewka moczowa" no=["Moczowody","Nerki"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja moczowodów?" ok="Transport moczu z nerek do pęcherza" no=["Filtracja krwi i produkcja moczu","Przechowywanie moczu"]
+  [3] FUNC1 p="Co by się stało, gdyby moczowody były zatkane?" ok="Mócz wracałby do nerek, prowadząc do ich uszkodzenia" no=["Pęcherz moczowy by pękł","Nerki byłyby przepełnione krwią"]
+  [4] ELIM p="Która strukturę NIE znajduje się w ścieżce drogi moczu?" ok="Tętnica nerkowa" no=["Moczowody","Pęcherz moczowy","Cewka moczowa"] why="Tętnica nerkowa dostarcza krew do nerek, nie uczestniczy w transporcie gotowego moczu"
+  [5] IDENTIFY w="Tętnica nerkowa" ok="Naczynie krwionośne dostarczające bogatą w tlenki krew do nerek" no=["Przewód transportujący mócz z nerek do pęcherza"]
+  [6] FUNC1 p="Jaka jest rola tętnicy nerkowej?" ok="Dostarczanie bogatej w tlenki krwi do nerek" no=["Odbieranie moczu z nerek","Przechowywanie moczu"]
+  [7] WRITE p="Wpisz nazwę struktury, przez którą mócz opuszcza ciało:" answer="Cewka moczowa"
+
+=== LESSON id=76 ch=5 part=7B ===
+  [0] IDENTIFY w="Nefron" ok="jednostkowa komórka nerkowa" no=["mała arteria w wątrobie"]
+  [1] ELIM p="Wskaż tętnicę nerkową na sylwetce" ok="Nerki" no=["Nefron","Pęcherz moczowy"] why=""
+  [2] FUNC1 p="Jaka jest funkcja moczowodów?" ok="transport moczu z nerek do pęcherza" no=["filtrowanie odpadów metabolicznych","magazynowanie moczu"]
+  [3] WHATIF {"t":"WHATIF","p":"Co by się stało, gdyby moczowody były zablokowane?","ok":"mocz cofnąłby się do nerek","no":["nerki pracowałyby szybciej","pęcherz natychmiast by się opróżnił"]}
+  [4] ELIM p="Który element NIE należy do filtracji w nerkach?" ok="Pęcherz moczowy" no=["Nefron","Tętnica nerkowa"] why="Pęcherz jest organem magazynowania, nie filtracji."
+  [5] WRITE p="Wpisz nazwę kanału, którym mocz opuszcza organizm." answer="cewka moczowa"
+
+=== LESSON id=77 ch=5 part=8 ===
+  [0] IDENTIFY w="Nerki" ok="Narządy filtrujące" no=["Gruczoły trawiące"]
+  [1] IDENTIFY w="Moczowody" ok="Przewody transportujące mocz" no=["Naczynia krwionośne"]
+  [2] IDENTIFY w="Pęcherz moczowy" ok="Zbiornik moczu" no=["Gruczoł endokrynny"]
+  [3] IDENTIFY w="Cewka moczowa" ok="Przewód wyprowadzający mocz" no=["Komora serca"]
+  [4] IDENTIFY w="Nefron" ok="Funkcjonalna jednostka nerki" no=["Typ białego krwinka"]
+  [5] IDENTIFY w="Tętnica nerkowa" ok="Naczynie dostarczające krew do nerki" no=["Naczynie odprowadzające żylne"]
+  [6] ELIM p="Wskaż pęcherz moczowy na sylwetce" ok="Miednica" no=["Nerki","Moczowody"] why=""
+  [7] FUNC1 p="Jaką funkcję pełnią nerki?" ok="Filtracja krwi" no=["Transport moczu","Wydalanie moczu"]
+  [8] FUNC1 p="Jaką funkcję pełnią moczowody?" ok="Transport moczu" no=["Filtracja krwi","Wydalanie moczu"]
+  [9] FUNC1 p="Jaką funkcję pełni cewka moczowa?" ok="Wydalanie moczu" no=["Filtracja krwi","Transport moczu"]
+  [10] FUNC1 p="Co by się stało, gdyby tętnice nerkowe były zablokowane?" ok="Nerki nie otrzymałyby krwi do filtracji" no=["Mocz nie byłby transportowany","Pęcherz by pękł"]
+  [11] WRITE p="Wpisz nazwę: Funkcjonalna jednostka nerki odpowiedzialna za filtrację" answer="Nefron"
+
+=== LESSON id=78 ch=6 part=1A ===
+  [0] IDENTIFY w="Serce" ok="organ, który pompuje krew" no=["płuco","wątroba","nerka"]
+  [1] ELIM p="Wskaż serce na sylwetce ciała." ok="Serce" no=["Tętnice","Żyły"] why=""
+  [2] IDENTIFY w="Tętnice" ok="naczynia transportujące krew od serca" no=["naczynia zwracające krew do serca","naczynia filtrujące krew","włośniczki"]
+  [3] FUNC1 p="Jaka jest główna funkcja serca?" ok="Pompowanie krwi przez całe ciało" no=["Filtrowanie odpadów metabolicznych","Produkowanie hormonów"]
+  [4] ELIM p="Wskaż miejsce, gdzie czujesz puls (przykład: przegub ręki)." ok="Tętnice" no=["Serce","Żyły"] why=""
+  [5] FUNC1 p="Co by się stało, gdyby serce przestało pompować krew?" ok="Komórki nie dostawałyby tlenu i składników odżywczych" no=["Zwiększyłaby się produkcja mięśni","Wzrósłby poziom energii w ciele"]
+  [6] IDENTIFY w="Żyły" ok="naczynia zwracające krew do serca" no=["naczynia transportujące krew od serca","naczynia filtrujące krew","włośniczki"]
+  [7] WRITE p="Wpisz nazwę naczyń, które transportują krew od serca:" answer="tętnice"
+
+=== LESSON id=79 ch=6 part=1B ===
+  [0] IDENTIFY w="Erytrocyty" ok="Komórki krwi transportujące tlen" no=["Białe krwinki broniące organizm przed patogenami"]
+  [1] IDENTIFY w="Osocze" ok="Płynna część krwi zawierająca wodę, białka i substancje rozpuszczone" no=["Hemolimfa - płyn w otwartym układzie krwionośnym owadów"]
+  [2] ELIM p="Wskaż tętnicę na sylwetce człowieka" ok="Tętnice" no=["Erytrocyty","Osocze"] why=""
+  [3] FUNC1 p="Jaka jest główna funkcja kapilar?" ok="Wymiana substancji między krwią a tkankami" no=["Pompowanie krwi w całe ciało","Magazynowanie energii"]
+  [4] FUNC1 p="Co by się stało, gdyby erytrocyty nie transportowały tlenu?" ok="Komórki nie otrzymałyby energii" no=["Serce biłoby szybciej bez powodu","Osocze zmieni kolor"]
+  [5] ELIM p="Które z tych naczyń ma najmniejszą średnicę?" ok="Kapilary" no=["Tętnice","Żyły"] why="Kapilary to zaledwie jednowarstwowe naczynia, niezbędne do wymiany substancji"
+  [6] WRITE p="Wpisz nazwę białka w osoczu transportującego tlen." answer="Hemoglobina"
+
+=== LESSON id=80 ch=6 part=2A ===
+  [0] IDENTIFY w="Tętnice" ok="Naczynia krwionośne transportujące krew bogatą w tlen od serca" no=["Przełyk","Narząd przewodu pokarmowego"]
+  [1] ELIM p="Wskaż miejsce głównej tętnicy na sylwetce." ok="Aorta" no=["Tętnice","Żyły"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja tętnic?" ok="Transport krwi bogatej w tlen od serca" no=["Transport krwi biednej w tlen do serca","Magazynowanie krwi"]
+  [3] IDENTIFY w="Żyły" ok="Naczynia krwionośne transportujące krew biedną w tlen do serca" no=["Błona śluzowa","Nabłonek"]
+  [4] ELIM p="Wskaż miejsce głównej żyły na sylwetce." ok="Żyły" no=["Tętnice","Serce"] why=""
+  [5] FUNC1 p="Co transportują żyły?" ok="Krew biedną w tlen z narządów do serca" no=["Krew bogatą w tlen od płuc","Hormony do wszystkich komórek"]
+  [6] FUNC1 p="Co gdyby tętnice straciły elastyczność?" ok="Ciśnienie krwi by się zwiększyło, grożąc uszkodzeniem naczyń" no=["Krew natychmiast by się zatrzymała","Serce byłoby niepotrzebne"]
+  [7] WRITE p="Wpisz nazwę najcieńszych naczyń krwionośnych, które łączą tętnice z żyłami." answer="Kapilary"
+
+=== LESSON id=81 ch=6 part=2B ===
+  [0] IDENTIFY w="Żyły" ok="Naczynia przenoszące krew do serca" no=["Naczynia przenoszące krew od serca"]
+  [1] FUNC1 p="Jaka jest główna funkcja żył?" ok="Transport krwi ubogiej w tlen do serca" no=["Transport tlenu do mięśni","Wytwarzanie erytrocytów"]
+  [2] IDENTIFY w="Kapilary" ok="Małe naczynia łączące tętnice i żyły" no=["Duże naczynia transportujące krew"]
+  [3] FUNC1 p="Co by było, gdyby kapilary nie funkcjonowały prawidłowo?" ok="Komórki nie otrzymywałyby tlenu ani składników odżywczych" no=["Serce przestałoby bić","Tętnice by pękły"]
+  [4] ELIM p="Które z poniższych NIE jest naczyniem krwionośnym bezpośrednio uczestniczącym w wymianie gazów?" ok="Osocze" no=["Kapilary","Żyły"] why="Osocze to płyn, nie naczynie krwionośne. Wymiana gazów zachodzi w kapilarach."
+  [5] WRITE p="Wpisz nazwę najmniejszych naczyń krwionośnych, gdzie zachodzi wymiana gazów." answer="Kapilary"
+
+=== LESSON id=82 ch=6 part=3A ===
+  [0] IDENTIFY w="Serce" ok="Narząd mięśniowy pompujący krew przez cały organizm" no=["Organ oddechowy wymieniający gazy","Komora w klatce piersiowej"]
+  [1] ELIM p="Wskaż tętnicę płucną na sylwetce" ok="Płuca" no=["Serce","Tchawica"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja żył?" ok="Transport krwi do serca" no=["Tłoczenie krwi pod wysokim ciśnieniem","Wymiana gazów z komórkami"]
+  [3] FUNC1 p="Co by się stało, gdyby tętnice utraciły elastyczność?" ok="Ciśnienie krwi wzrosłoby nierównomiernie" no=["Krew nie byłaby transportowana","Serce pracowałoby wydajniej"]
+  [4] ELIM p="Która struktura NIE transportuje krwi przez serce?" ok="Płuco" no=["Tętnica płucna","Żyła główna górna"] why="Płuco jest organem docelowym, do którego krew jest transportowana, a nie naczynikiem transportującym krew przez serce"
+  [5] WRITE p="Wpisz nazwę małych naczyń, gdzie następuje wymiana substancji między krwią a komórkami" answer="Włosowniki"
+
+=== LESSON id=83 ch=6 part=3B ===
+  [0] IDENTIFY w="Żyły" ok="naczynia krwionośne transportujące krew DO serca" no=["naczynia krwionośne transportujące krew OD serca","najmniejsze naczynia krwionośne"]
+  [1] ELIM p="Wskaż na sylwetce gdzie przebiegają główne tętnice — od serca w stronę ciała" ok="Tętnice" no=["Żyły","Kapilary"] why=""
+  [2] FUNC1 p="Jaką główną funkcję pełnią kapilary?" ok="Wymiana tlenu i substancji między krwią a komórkami" no=["Pompowanie krwi","Filtracja odpadów w wątrobie"]
+  [3] ELIM p="Które z naczyń NIE posiada grubych ścian mięśniowych?" ok="Kapilary" no=["Żyły","Tętnice"] why="Kapilary są mikroskopijne i mają jedną warstwę komórek, aby umożliwić wymianę substancji"
+  [4] FUNC1 p="Co by się stało, gdyby w krwi nie było erytrocytów?" ok="Komórki nie otrzymałyby tlenu — tkanka się obumierałaby" no=["Serce przestałoby bić","Żyły się rozszerzyłyby"]
+  [5] IDENTIFY w="Osocze" ok="bezbarwna część krwi, w której rozpuszczone są białka i hormony" no=["czerwona część krwi zawierająca hemoglobinę","białe komórki odporne"]
+  [6] WRITE p="Wpisz nazwę: Płyn transportujący tlen, dwutlenek węgla i składniki odżywcze w całym organizmie" answer="Krew"
+
+=== LESSON id=84 ch=6 part=4A ===
+  [0] IDENTIFY w="Tętnice" ok="Naczynia krwionośne przewodzące krew od serca" no=["Naczynia krwionośne przewodzące krew do serca"]
+  [1] ELIM p="Wskaż główną tętnicę wychodzącą z serca" ok="Aorta" no=["Tętnice","Serce"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja tętnic?" ok="Transport tlenu i składników odżywczych od serca do tkanek" no=["Gromadzenie dwutlenku węgla z powrotem do serca","Wytwarzanie erytrocytów"]
+  [3] FUNC1 p="Co by się stało, gdyby tętnica się zatkała?" ok="Brak dopływu krwi do narządu – niski poziom tlenu, możliwe uszkodzenie tkanki" no=["Zwiększony przepływ krwi powrotnej przez żyły","Szybsze bicie serca"]
+  [4] WRITE p="Wpisz nazwę głównej tętnicy wychodzące z serca:" answer="Aorta"
+
+=== LESSON id=85 ch=6 part=4B ===
+  [0] IDENTIFY w="Serce" ok="Organ pompujący krew" no=["Organ filtrujący odpady","Organ magazynujący energię"]
+  [1] ELIM p="Wskaż serce na sylwetce ciała" ok="Serce" no=["Tętnice","Żyły"] why=""
+  [2] FUNC1 p="Jaką funkcję pełni serce?" ok="Pompowanie krwi" no=["Filtracja odpadów","Magazynowanie energii"]
+  [3] FUNC1 p="Co by się stało, gdyby serce nie pompowało krwi efektywnie?" ok="Krew nie dotarłaby do narządów, mogłoby dojść do omdlenia" no=["Zwiększyłoby się wydzielanie potu","Zmniejszyłaby się temperatura ciała"]
+  [4] ELIM p="Która NIE jest funkcją serca?" ok="Filtracja hormonów" no=["Pompowanie krwi","Regulacja przepływu"] why="Serce pompuje, ale nie filtruje — to zadanie nerek i wątroby"
+  [5] WRITE p="Wpisz nazwę: Główne naczynie wychodzące z serca do całego ciała" answer="Aorta"
+
+=== LESSON id=86 ch=6 part=5A ===
+  [0] IDENTIFY w="Erytrocyty" ok="Czerwone krwinki przenoszące tlen" no=["Białe krwinki niszczące patogeny"]
+  [1] ELIM p="Gdzie znajdują się erytrocyty?" ok="Erytrocyty" no=["Osocze","Serce"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja erytrocytów?" ok="Transport tlenu do tkanek" no=["Buforowanie pH krwi","Wytwarzanie przeciwciał"]
+  [3] IDENTIFY w="Osocze" ok="Płynny składnik krwi, matryca dla komórek" no=["Twardy osad na dnie naczynia"]
+  [4] FUNC1 p="Co by się stało, gdyby erytrocytów było za mało?" ok="Niedotlenienie tkanek i zmęczenie" no=["Nadmiar tlenu w mózgu","Natychmiastowy zawał serca"]
+  [5] FUNC1 p="Która funkcja należy do osocza?" ok="Transport składników odżywczych i leków" no=["Synteza hemoglobiny","Filtracja powietrza"]
+  [6] ELIM p="Wskaż miejsce produkcji erytrocytów" ok="Erytrocyty" no=["Osocze","Serce"] why=""
+  [7] WRITE p="Wpisz nazwę: Czerwone krwinki niosące tlen" answer="erytrocyty"
+
+=== LESSON id=87 ch=6 part=5B ===
+  [0] IDENTIFY w="Osocze" ok="Płynna część krwi bez komórek" no=["Białko transportujące tlen"]
+  [1] ELIM p="Gdzie znajdują się erytrocyty?" ok="Erytrocyty" no=["Osocze","Serce"] why=""
+  [2] FUNC1 p="Jaką funkcję pełni osocze?" ok="Transport składników odżywczych i hormonów" no=["Wytwarzanie białych krwinek","Rozkład hemoglobiny"]
+  [3] FUNC1 p="Co by się stało, gdyby było zbyt mało erytrocytów?" ok="Niedotlenienie tkanek" no=["Pęknięcie naczyń krwionośnych","Zatarcie obwodowych naczyń"]
+  [4] WRITE p="Wpisz nazwę: Najmniejsze naczynia krwionośne, gdzie dochodzi do wymiany substancji." answer="kapilary"
+
+=== LESSON id=88 ch=6 part=6A ===
+  [0] IDENTIFY w="Serce" ok="Serce" no=["Wątroba"]
+  [1] ELIM p="Wskaż tętnicę główną wychodzącą z serca" ok="Aorta" no=["Serce","Osocze"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja żył?" ok="Zwrot krwi ubogiej w tlen do serca" no=["Transport tlenu do tkanek","Wymiana gazów z powietrzem"]
+  [3] FUNC1 p="Co by się stało, gdyby kapilary nie mogły wymieniać substancji?" ok="Komórki nie otrzymałyby tlenu i składników odżywczych" no=["Serce biłoby szybciej","Osocze wyciekłoby z naczyń"]
+  [4] ELIM p="Który element NIE jest białkiem we krwi?" ok="Erytrocyt" no=["Hemoglobina","Białka osocza"] why="Erytrocyt to komórka, nie białko — zawiera hemoglobinę"
+  [5] IDENTIFY w="Osocze" ok="Osocze" no=["Plazma morska"]
+  [6] FUNC1 p="Co robi osocze?" ok="Transport składników odżywczych, hormonów i gazów" no=["Transport erytrocytów","Produkcja hemoglobiny"]
+  [7] WRITE p="Wpisz nazwę: czerwone krwinki transportujące tlen" answer="erytrocyty"
+
+=== LESSON id=89 ch=6 part=6B ===
+  [0] IDENTIFY w="Tętnice" ok="Naczynia krwionośne wynoszące krew z serca pod wysokim ciśnieniem" no=["Naczynia wynoszące krew do serca","Najmniejsze naczynia krwionośne umożliwiające wymianę substancji"]
+  [1] ELIM p="Wskaż żyły na sylwetce ciała" ok="Żyły" no=["Tętnice","Serce"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja kapilar?" ok="Wymiana substancji między krwią a tkankami" no=["Pompowanie krwi","Magazynowanie krwi"]
+  [3] FUNC1 p="Co by się stało, gdyby tętnice straciły elastyczność?" ok="Ciśnienie krwi by wzrosło" no=["Serce nie mogłoby pracować","Krew przepłynęłaby zbyt wolno"]
+  [4] ELIM p="Który element NIE jest naczynem krwionośnym?" ok="Serce" no=["Kapilara","Żyła","Tętnica"] why="Serce to mięsień pompujący, a nie naczynie"
+  [5] WRITE p="Płynna część krwi bez komórek to _____." answer="Osocze"
+
+=== LESSON id=90 ch=6 part=7A ===
+  [0] IDENTIFY w="Erytrocyty" ok="Czerwone krwinki transportujące tlen" no=["Białe krwinki atakujące bakterie"]
+  [1] ELIM p="Gdzie erytrocyty pobierają tlen?" ok="Płuca" no=["Erytrocyty","Osocze"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja osocza?" ok="Transport składników odżywczych i produktów przemiany materii" no=["Niszczenie patogenów","Kurczenie się i rozkurczanie serca"]
+  [3] FUNC1 p="Co by się stało, gdyby erytrocytów było za mało?" ok="Niski poziom tlenu w tkankach, zmęczenie" no=["Zbyt szybkie tętno","Rozszerzenie wszystkich żył"]
+  [4] ELIM p="Który z elementów nie jest bezpośrednio zaangażowany w transport tlenu?" ok="Osocze" no=["Erytrocyty","Płuca"] why="Osocze transportuje składniki, ale tlen to głównie zadanie erytrocytów."
+  [5] WRITE p="Wpisz nazwę elementu krwi odpowiedzialnego za transport tlenu." answer="Erytrocyty"
+
+=== LESSON id=91 ch=6 part=7B ===
+  [0] IDENTIFY w="Osocze" ok="Płynna część krwi bez komórek" no=["Białko transportujące tlen"]
+  [1] ELIM p="Gdzie znajdują się kapilary?" ok="Kapilary" no=["Osocze","Serce"] why=""
+  [2] FUNC1 p="Jaką funkcję pełnią erytrocyty?" ok="Transport tlenu do tkanek" no=["Niszczenie bakterii","Regulacja temperatury ciała"]
+  [3] FUNC1 p="Co by się stało, gdyby erytrocyty nie transportowały tlenu?" ok="Tkanki nie otrzymywałyby energii, organizm szybko by upadł" no=["Serce biłoby szybciej, ale bez efektu","Żyły rozszerzyłyby się kompensacyjnie"]
+  [4] WRITE p="Wpisz nazwę: Komórka krwi zawierająca hemoglobinę." answer="Erytrocyt"
+
+=== LESSON id=92 ch=6 part=8 ===
+  [0] IDENTIFY w="Serce" ok="Organ pompujący krew przez cały organizm" no=["Narząd wytwarzający żółć i metabolizujący substancje"]
+  [1] ELIM p="Znajdź tętnice na sylwetce ciała" ok="Serce" no=["Żyły","Osocze"] why=""
+  [2] IDENTIFY w="Żyły" ok="Naczynia krwionośne odprowadzające krew z powrotem do serca" no=["Struktury przenoszące impulsy nerwowe"]
+  [3] FUNC1 p="Jaką funkcję pełnią kapilary?" ok="Wymieniają substancje między krwią a tkankami" no=["Pompują krew do całego ciała","Filtrują wodę z krwi"]
+  [4] FUNC1 p="Co by się stało, gdyby tętnice były nieprężyste?" ok="Krew płynęłaby równomiernie, ale bez amortyzacji uderzeń serca" no=["Ciśnienie krwi byłoby zbyt wysokie","Krew nie dotarłaby do tkanek"]
+  [5] ELIM p="Który element NIE bierze bezpośredniego udziału w transporcie tlenu?" ok="Osocze" no=["Erytrocyty","Serce"] why="Osocze to płyn, który transportuje składniki odżywcze i odpady, ale tlen wiążą erytrocyty"
+  [6] WRITE p="Wpisz nazwę: Najdrobniejsze naczynia krwionośne, w których zachodzi wymiana substancji między krwią a tkankami." answer="Kapilary"
+
+=== LESSON id=93 ch=7 part=1A ===
+  [0] IDENTIFY w="Mięśnie poprzecznie prążkowane" ok="Mięśnie poprzecznie prążkowane" no=["Mięśnie gładkie"]
+  [1] FUNC1 p="Jaka jest główna funkcja mięśni poprzecznie prążkowanych?" ok="Umożliwienie świadomych ruchów ciała" no=["Regulacja pracy serca","Transport jedzenia w przełyku"]
+  [2] FUNC1 p="Co by się stało, gdyby nie było mięśni poprzecznie prążkowanych?" ok="Nie moglibyś poruszać rękami i nogami" no=["Serce przestałoby bić","Jedzenie nie byłoby trawione"]
+  [3] IDENTIFY w="Ścięgna" ok="Ścięgna" no=["Więzadła"]
+  [4] ELIM p="Wskaż, gdzie znajdują się ścięgna — na połączeniu mięśnia z kością." ok="Ścięgna" no=["Biceps","Triceps"] why=""
+  [5] FUNC1 p="Jaka jest funkcja ścięgien?" ok="Łączenie mięśni z kośćmi i przenoszenie siły skurczu" no=["Łączenie kości ze sobą","Izolowanie mięśni od innych tkanek"]
+  [6] WRITE p="Wpisz nazwę mięśni, którymi świadomie sterujemy:" answer="Mięśnie poprzecznie prążkowane"
+
+=== LESSON id=94 ch=7 part=1B ===
+  [0] IDENTIFY w="Mięśnie poprzecznie prążkowane" ok="Mięśnie kontrolowane świadomie, widoczne paski pod mikroskopem" no=["Mięśnie wywołujące mimikę twarzy, nie mają struktur"]
+  [1] ELIM p="Gdzie znajduje się biceps?" ok="Biceps" no=["Ścięgna","Triceps"] why=""
+  [2] IDENTIFY w="Mięśnie gładkie" ok="Mięśnie w ścianach naczyń krwionośnych, pracują automatycznie" no=["Mięśnie szkieletowe, które poruszają kostami"]
+  [3] FUNC1 p="Jaka jest funkcja ścięgien?" ok="Łączą mięśnie z kośćmi" no=["Tworzą impulsy elektryczne","Filtrują krew"]
+  [4] FUNC1 p="Co by się stało, gdyby mięśnie sercowe nie pracowały?" ok="Utrata świadomości, brak dostarczenia tlenu do mózgu" no=["Niemożność podnoszenia ciężarów","Wzmożony apetyt"]
+  [5] IDENTIFY w="Mięśień sercowy" ok="Nieświadomie kurczący się mięśień, zasilający krążenie" no=["Mięśień szkieletowy kontrolowany wola"]
+  [6] ELIM p="Które pojęcie NIE jest typem mięśnia?" ok="Ścięgna" no=["Mięśnie gładkie","Mięśnie poprzecznie prążkowane"] why="Ścięgna to struktury łączące mięśnie z kośćmi, nie tkanka mięśniowa."
+  [7] WRITE p="Wpisz nazwę mięśnia, który prostuje ramię." answer="Triceps"
+
+=== LESSON id=95 ch=7 part=2A ===
+  [0] IDENTIFY w="Mięśnie poprzecznie prążkowane" ok="Mięśnie kontrolowane świadomie" no=["Mięśnie pracujące bez Twojej kontroli"]
+  [1] ELIM p="Wskaż biceps na sylwetce ciała" ok="Biceps" no=["Triceps","Ścięgna"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja mięśni poprzecznie prążkowanych?" ok="Ruchy szkieletu i ciała" no=["Skurcz naczyń krwionośnych","Przepychanie pokarmu przez przełyk"]
+  [3] IDENTIFY w="Triceps" ok="Mięsień prostownik ramienia" no=["Mięsień zginacz ramienia"]
+  [4] FUNC1 p="Co by się stało, gdyby mięśnie poprzecznie prążkowane straciły zdolność do skurczów?" ok="Nie mógłbyś się poruszać" no=["Straciłbyś pamięć","Serce nie mogłoby się skurczać"]
+  [5] ELIM p="Wskaż triceps na sylwetce ciała" ok="Triceps" no=["Biceps","Ścięgna"] why=""
+  [6] FUNC1 p="Czym różnią się mięśnie poprzecznie prążkowane od mięśni gładkich?" ok="Są kontrolowane świadomie" no=["Pracują szybciej","Mają więcej włókien"]
+  [7] WRITE p="Wpisz nazwę mięśnia, który prostuje ramię" answer="Triceps"
+
+=== LESSON id=96 ch=7 part=2B ===
+  [0] IDENTIFY w="Mięśnie poprzecznie prążkowane" ok="Mięśnie z charakterystycznymi pręgami widocznymi pod mikroskopem, reagujące na polecenia mózgu" no=["Mięśnie gładkie bez poprzecznych prążków","Mięśnie kontrolujące procesy autonomiczne"]
+  [1] ELIM p="Wskaż na sylwetce ciała, gdzie znajduje się biceps." ok="Biceps" no=["Ścięgna","Triceps"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja mięśni poprzecznie prążkowanych?" ok="Świadome poruszanie kończyn i tułowia" no=["Kontrola ciśnienia krwi","Peristaltyka przewodu pokarmowego"]
+  [3] FUNC1 p="Co by się stało, gdyby mięśnie poprzecznie prążkowane uległy paraliżowi?" ok="Nie moglibyśmy się poruszać świadomie" no=["Serce przestałoby bić","Żołądek nie by się kurczył"]
+  [4] IDENTIFY w="Ścięgna" ok="Struktury łączące mięśnie z kośćmi, przenoszące siłę mięśniową" no=["Więzadła łączące kości ze sobą","Błony otaczające mięśnie"]
+  [5] ELIM p="Wskaż, gdzie przyczepiane są ścięgna bicepsa do kości przedramienia." ok="Biceps" no=["Ścięgna","Triceps"] why=""
+  [6] FUNC1 p="Jaka jest funkcja ścięgien?" ok="Przenoszenie siły mięśni na kości" no=["Tłumienie bólu","Wytwarzanie keratyny"]
+  [7] WRITE p="Wpisz nazwę struktury, która łączy mięsień z kością:" answer="ścięgno"
+
+=== LESSON id=97 ch=7 part=3A ===
+  [0] IDENTIFY w="Mięśnie poprzecznie prążkowane" ok="Mięśnie poprzecznie prążkowane" no=["Mięśnie gładkie"]
+  [1] ELIM p="Gdzie znajduje się biceps?" ok="Biceps" no=["Triceps","Ścięgna"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja ścięgien?" ok="Łączenie mięśni z kośćmi" no=["Przepompowywanie krwi","Produkcja hormonów"]
+  [3] FUNC1 p="Co by się stało, gdyby ścięgna uległy zerwaniu?" ok="Mięśnie nie mogłyby poruszać kośćmi" no=["Serce przestałoby bić","Mięśnie gładkie straciłyby czułość"]
+  [4] ELIM p="Który typ mięśni NIE jest sterowany świadomie?" ok="Mięśnie gładkie" no=["Mięśnie poprzecznie prążkowane","Biceps"] why="Mięśnie gładkie pracują autonomicznie w narządach wewnętrznych."
+  [5] IDENTIFY w="Mięśnie gładkie" ok="Mięśnie gładkie" no=["Mięśnie poprzecznie prążkowane"]
+  [6] WRITE p="Wpisz nazwę mięśnia, który wyprostowuje przedramię:" answer="Triceps"
+
+=== LESSON id=98 ch=7 part=3B ===
+  [0] IDENTIFY w="Mięśnie poprzecznie prążkowane" ok="Mięśnie poprzecznie prążkowane" no=["Mięśnie gładkie"]
+  [1] ELIM p="Gdzie znajduje się biceps?" ok="Biceps" no=["Triceps","Ścięgna"] why=""
+  [2] FUNC1 p="Jaką funkcję pełni mięsień sercowy?" ok="Pompowanie krwi przez całe ciało" no=["Kurczenie się świadomie","Perystaltyka trawienia"]
+  [3] FUNC1 p="Co by się stało, gdyby ścięgna uległy zerwaniu?" ok="Mięsień utraciłby połączenie z kością i nie mógłby jej poruszać" no=["Kość byłaby za słaba","Mięsień by się skrócił"]
+  [4] ELIM p="Który z nich NIE jest mięśniem poprzecznie prążkowanym?" ok="Mięsień sercowy" no=["Biceps","Triceps"] why="Mięsień sercowy ma własną budowę z dyskami Z, różniącą go od szkieletowych."
+  [5] IDENTIFY w="Mięśnie gładkie" ok="Mięśnie gładkie" no=["Mięśnie poprzecznie prążkowane"]
+  [6] WRITE p="Wpisz nazwę: Struktura łącząca mięsień z kością to __________." answer="ścięgno"
+
+=== LESSON id=99 ch=7 part=4A ===
+  [0] IDENTIFY w="Mięśnie gładkie" ok="Mięśnie pracujące bez naszej świadomości, kurczące się w ścianach jeżeli, przełyku i naczyń krwionośnych" no=["Mięśnie poprzecznie prążkowane kontrolowane świadomie"]
+  [1] FUNC1 p="Jaka jest główna funkcja mięśni gładkich?" ok="Niechętne kurczenia się narządów wewnętrznych" no=["Szybkie skurcze wolicjonalne","Regulacja uderzeń serca"]
+  [2] FUNC1 p="Co by było, gdyby mięśnie gładkie w naczyniach krwionośnych straciły zdolność do kurczenia się?" ok="Przepływ krwi byłby niekontrolowany" no=["Ciśnienie krwi byłoby stabilne","Mięsień sercowy pracowałby dwa razy szybciej"]
+  [3] FUNC1 p="Co by było, gdyby mięśnie gładkie w przełyku przestały pracować?" ok="Jedzenie nie przesuwałoby się do żołądka" no=["Żołądek pracowałby wolniej","Ślina lepiej rozkładałaby pokarmy"]
+  [4] IDENTIFY w="Mięśnie poprzecznie prążkowane" ok="Mięśnie kontrolowane świadomie, wykonujące każdy nasz ruch" no=["Mięśnie gładkie pracujące bez świadomości"]
+  [5] ELIM p="Wskaż biceps na ramieniu" ok="Biceps" no=["Triceps","Ścięgna"] why=""
+  [6] WRITE p="Wpisz nazwę mięśnia, który rozciąga ramię" answer="Triceps"
+
+=== LESSON id=100 ch=7 part=4B ===
+  [0] IDENTIFY w="Triceps" ok="Mięsień na tyłe ramienia" no=["Mięsień na przedzie ramienia"]
+  [1] ELIM p="Wskaż biceps na sylwetce ciała" ok="Biceps" no=["Triceps","Ścięgna"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja bicepsa?" ok="Zginanie przedramienia" no=["Wyprostowanie przedramienia","Rotacja ramienia"]
+  [3] FUNC1 p="Co by się stało, gdyby triceps nie działał?" ok="Nie moglibyśmy wyprostować ramienia w łokciu" no=["Nie moglibyśmy zgińać ramienia","Stracimy czucie w dłoni"]
+  [4] ELIM p="Który z tych mięśni NIE jest mięśniem poprzecznie prążkowanym?" ok="Mięsień sercowy" no=["Biceps","Triceps"] why="Mięsień sercowy to mięsień gładki o specjalnej budowie, pozostałe dwa to mięśnie szkieletowe poprzecznie prążkowane"
+  [5] ELIM p="Wskaż ścięgno łączące biceps z kością" ok="Biceps" no=["Triceps","Ścięgna"] why=""
+  [6] FUNC1 p="Jaka rola ścięgna w układzie mięśniowym?" ok="Przenoszenie siły mięśnia na kość" no=["Tłumienie bólu","Produkcja hormonów"]
+  [7] WRITE p="Wpisz nazwę mięśnia na tyłe ramienia" answer="Triceps"
+
+=== LESSON id=101 ch=7 part=5A ===
+  [0] IDENTIFY w="Mięsień sercowy" ok="Typ mięśnia, który pracuje automatycznie, bez kontroli świadomej" no=["Mięsień poprzecznie prążkowany, który pracuje pod kontrolą świadomą"]
+  [1] ELIM p="Wskaż na sylwetce, gdzie znajduje się mięsień sercowy." ok="Serce" no=["Ścięgna","Tętnice"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja mięśnia sercowego?" ok="Pompowanie krwi przez ciało" no=["Poruszanie kości ramienia","Trawienie pokarmu"]
+  [3] FUNC1 p="Co by się stało, gdyby nie było ścięgien?" ok="Mięśnie nie mogłyby poruszać kości" no=["Serce nie biłoby prawidłowo","Żołądek by się zatrzymał"]
+  [4] ELIM p="Który z tych mięśni NIE pracuje pod twoją kontrolą?" ok="Mięsień sercowy" no=["Biceps","Triceps"] why="Mięsień sercowy to mięsień gładki pracujący automatycznie, pozostałe to mięśnie poprzecznie prążkowane, kontrolowane świadomie."
+  [5] IDENTIFY w="Ścięgna" ok="Struktury łączące mięśnie z kośćmi" no=["Połączenia między kośćmi"]
+  [6] ELIM p="Wskaż miejsce, gdzie ścięgna bicepsa przyczepiają się do kości." ok="Ścięgna" no=["Biceps","Triceps"] why=""
+  [7] WRITE p="Wpisz nazwę mięśnia, który bije bez przerwy przez całe życie." answer="Mięsień sercowy"
+
+=== LESSON id=102 ch=7 part=5B ===
+  [0] IDENTIFY w="Ścięgna" ok="Struktura łącząca mięśnie z kościami, przenosząca siłę mięśniową" no=["Związki krzyżowe łączące kości ze sobą"]
+  [1] ELIM p="Wskaż, gdzie znajdują się ścięgna łączące mięśnie z kością." ok="Ścięgna" no=["Biceps","Triceps"] why=""
+  [2] FUNC1 p="Jaką rolę pełnią ścięgna?" ok="Przenoszą siłę mięśni na kości" no=["Magazynują tlen w tkankach","Wytwarzają impuls elektryczny"]
+  [3] FUNC1 p="Co się stanie, jeśli zerwiesz ścięgno bicepsa?" ok="Nie będziesz mógł zgiąć przedramienie" no=["Biceps przestanie się kurczyć całkowicie","Stracisz czucie w dłoni"]
+  [4] ELIM p="Który z organów NIE jest połączony ścięgnem?" ok="Mięsień sercowy" no=["Biceps","Triceps"] why="Mięsień sercowy pracuje automatycznie i nie wymaga sterowania przez ścięgna."
+  [5] IDENTIFY w="Mięsień sercowy" ok="Typ mięśnia biegący w ścianach serca, pracujący automatycznie" no=["Mięśnie poprzecznie prążkowane kontrolowane świadomie"]
+  [6] FUNC1 p="Co robi mięsień sercowy?" ok="Pompuje krew przez ciało" no=["Tworzy strukturę kości","Kontroluje oddychanie"]
+  [7] WRITE p="Wpisz nazwę mięśnia, który kurczy się bez twojej świadomości i pompuje krew." answer="mięsień sercowy"
+
+=== LESSON id=103 ch=7 part=6A ===
+  [0] IDENTIFY w="Mięśnie poprzecznie prążkowane" ok="Widoczne paski pod mikroskopem" no=["Znajdują się tylko w ścianach naczyń"]
+  [1] ELIM p="Wskaż biceps na sylwetce ciała." ok="Biceps" no=["Triceps","Ścięgna"] why=""
+  [2] FUNC1 p="Jaką funkcję pełnią mięśnie gładkie w jelitach?" ok="Perystaltyka — transport pokarmu" no=["Stabilizacja kości","Szybkie skurcze przy wysiłku"]
+  [3] FUNC1 p="Gdyby ścięgna bicepsa pękły, to:" ok="Nie mógłbyś zgiąć przedramienia" no=["Twoje serce by stanęło","Pokarm nie przechodzilby przez przełyk"]
+  [4] ELIM p="Który organ NIE jest mięśniem poprzecznie prążkowanym?" ok="Mięsień sercowy" no=["Biceps","Triceps"] why="Mięsień sercowy to specjalny typ — pracuje bez kontroli świadomej, nie ma charakterystycznych pasków poprzecznych jak mięśnie szkieletowe"
+  [5] WRITE p="Wpisz nazwę: Mięśnie, które mają widoczne paski i pracują świadomie." answer="Mięśnie poprzecznie prążkowane"
+
+=== LESSON id=104 ch=7 part=6B ===
+  [0] IDENTIFY w="Mięśnie poprzecznie prążkowane" ok="Mięśnie szkieletowe pod kontrolą świadomą" no=["Mięśnie kontrolowane bezwolnie"]
+  [1] ELIM p="Gdzie znajduje się biceps?" ok="Biceps" no=["Triceps","Ścięgna"] why=""
+  [2] FUNC1 p="Jaką funkcję pełnią ścięgna?" ok="Łączą mięśnie z kostями" no=["Przeprowadzają impulsy nerwowe","Wytwarzają kwas mlekowy"]
+  [3] FUNC1 p="Co by się stało, gdyby triceps nie działał prawidłowo?" ok="Nie potrafilibyśmy wyprostować ramienia" no=["Serce zatrzymałoby się","Żołądek nie trawił pokarmu"]
+  [4] ELIM p="Który typ mięśnia NIE jest kontrolowany świadomie?" ok="Mięśnie gładkie" no=["Biceps","Mięśnie przedramienia"] why="Mięśnie gładkie pracują autonomicznie w narządach wewnętrznych."
+  [5] IDENTIFY w="Mięsień sercowy" ok="Involuntary cardiac muscle" no=["Mięsień szkieletowy pod mikroskopem"]
+  [6] WRITE p="Wpisz nazwę mięśnia, który wyprostowuje ramię:" answer="Triceps"
+
+=== LESSON id=105 ch=7 part=7A ===
+  [0] IDENTIFY w="Mięsień sercowy" ok="Mięsień sercowy" no=["Mięśnie gładkie"]
+  [1] ELIM p="Wskaż mięsień sercowy na sylwetce ciała." ok="Serce" no=["Ścięgna","Tętnice"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja mięśnia sercowego?" ok="Pompowanie krwi przez całe ciało" no=["Kontrola trawienia","Ruch kości"]
+  [3] FUNC1 p="Co by się stało, gdyby mięsień sercowy stracił zdolność do skurczu?" ok="Zatrzymanie krążenia krwi" no=["Zwiększenie wysiłku fizycznego","Wzmocnienie mięśni ramion"]
+  [4] ELIM p="Która z poniższych cech NIE należy do mięśnia sercowego?" ok="Wysiłek świadomy" no=["Działanie niepodświadome","Rytmiczne skurcze"] why="Mięsień sercowy działa automatycznie niezależnie od naszej woli."
+  [5] IDENTIFY w="Ścięgna" ok="Ścięgna" no=["Mięśnie gładkie"]
+  [6] WRITE p="Wpisz nazwę struktury, która łączy mięśnie z kośćmi." answer="Ścięgna"
+
+=== LESSON id=106 ch=7 part=7B ===
+  [0] IDENTIFY w="Mięśnie poprzecznie prążkowane" ok="Mięśnie szkieletowe z widocznymi paskami" no=["Mięśnie otaczające narządy wewnętrzne"]
+  [1] ELIM p="Gdzie znajduje się biceps?" ok="Biceps" no=["Triceps","Ścięgna"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja ścięgien?" ok="Łączą mięśnie z kośćmi" no=["Tworzą rytmiczne skurcze w przełyku","Regulują przepływ krwi w arteriach"]
+  [3] FUNC1 p="Co by się stało, gdyby mięsień sercowy przestał pracować?" ok="Zatrzymanie krążenia krwi i śmierć" no=["Tylko czasowe zawroty głowy","Utrata czucia w rękach"]
+  [4] ELIM p="Który z tych mięśni NIE jest poprzecznie prążkowany?" ok="Mięśnie gładkie" no=["Biceps","Mięśnie żucia"] why="Mięśnie gładkie działają bez naszej kontroli, dlatego mają inną budowę."
+  [5] IDENTIFY w="Mięśnie gładkie" ok="Mięśnie działające odruchowo w narządach wewnętrznych" no=["Mięśnie działające świadomie w kościach"]
+  [6] WRITE p="Wpisz nazwę mięśnia rozciągającego przedramię:" answer="triceps"
+
+=== LESSON id=107 ch=7 part=8 ===
+  [0] IDENTIFY w="Mięśnie poprzecznie prążkowane" ok="Mięśnie szkieletowe pod świadomą kontrolą" no=["Mięśnie wewnętrznych narządów"]
+  [1] ELIM p="Wskaż biceps na sylwetce" ok="Biceps" no=["Serce","Triceps"] why=""
+  [2] IDENTIFY w="Mięśnie gładkie" ok="Mięśnie ścian naczyń krwionośnych i jelit" no=["Mięśnie przyczepione do kości"]
+  [3] ELIM p="Wskaż triceps na sylwetce" ok="Triceps" no=["Serce","Biceps"] why=""
+  [4] FUNC1 p="Jaką funkcję pełni mięsień sercowy?" ok="Pompuje krew przez całe ciało" no=["Unosi przedmiot","Perystaltyka jelit"]
+  [5] FUNC1 p="Co by było, gdyby nie było ścięgien?" ok="Mięśnie nie mogłyby działać na kości" no=["Serce przestałoby bić","Nie byłoby potu"]
+  [6] ELIM p="Który organ NIE ma mięśni poprzecznie prążkowanych?" ok="Serce" no=["Język","Ramię"] why="Mięsień sercowy ma inną budowę niż mięśnie szkieletowe — zawiera dyski Z."
+  [7] WRITE p="Wpisz nazwę: Włókna łączące mięśnie z kościami" answer="Ścięgna"
+  [8] WRITE p="Wpisz nazwę: Mięsień, który kurczy się automatycznie, niezależnie od naszej woli" answer="Mięsień sercowy"
+
+=== LESSON id=108 ch=8 part=1A ===
+  [0] IDENTIFY w="Oko" ok="Narząd widzenia położony w oczodołach, przetwarzający światło w sygnały nerwowe" no=["Organ centralny układu nerwowego odpowiedzialny za przetwarzanie informacji"]
+  [1] ELIM p="Znajdź oko na sylwetce ciała" ok="Oko" no=["Ucho","Język"] why=""
+  [2] IDENTIFY w="Ucho" ok="Narząd słuchu i równowagi zlokalizowany po bokach głowy" no=["Rurka oddechowa łącząca krtań z płucami"]
+  [3] ELIM p="Gdzie zlokalizowane jest ucho?" ok="Ucho" no=["Oko","Język"] why=""
+  [4] IDENTIFY w="Język" ok="Narząd smaku zawierający receptory smakowe" no=["Część gardła pomiędzy jamą ustną a przełykiem"]
+  [5] FUNC1 p="Jaka jest główna funkcja oka?" ok="Przetwarzanie światła w sygnały nerwowe" no=["Regulacja temperatury ciała","Produkcja śluzu"]
+  [6] FUNC1 p="Co by się stało, gdyby receptory na języku nie działały?" ok="Nie odczuwalibyśmy smaku" no=["Straciłyśmy wzrok","Nie słyszelibyśmy"]
+  [7] WRITE p="Wpisz nazwę zmysłu odbieranego przez skórę:" answer="Dotyk"
+
+=== LESSON id=109 ch=8 part=1B ===
+  [0] IDENTIFY w="Siatkówka" ok="Struktura przekształcająca światło w sygnały elektryczne" no=["Kolorowa część oka regulująca ilość światła"]
+  [1] ELIM p="Wskaż na sylwetce, gdzie znajduje się organ zmysłu smaku." ok="Język" no=["Siatkówka","Oko"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja ucha?" ok="Zbieranie i transmisja dźwięków do mózgu" no=["Utrzymanie równowagi ciała","Ochrona przed infekcjami"]
+  [3] FUNC1 p="Co by się stało, gdyby receptory zapachowe nie działały?" ok="Nie bylibyśmy w stanie rozpoznać zapachów ani wiele smaków" no=["Utracilibyśmy słuch","Wzrok by się pogorszył"]
+  [4] ELIM p="Który z poniższych NIE jest zmysłem?" ok="Koncentracja" no=["Dotyk","Równowaga","Wzrok"] why="Zmysły przetwarzają bodźce ze świata — koncentracja to proces umysłowy, nie zmysł."
+  [5] WRITE p="Wpisz nazwę organu odpowiedzialnego za węszenie." answer="Nos"
+
+=== LESSON id=110 ch=8 part=2A ===
+  [0] IDENTIFY w="Ucho" ok="Organ zmysłu słuchu i równowagi odpowiedzialny za przetwarzanie dźwięków i utrzymanie równowagi" no=["Nerw transmitujący sygnały słuchowe do mózgu"]
+  [1] ELIM p="Wskaż położenie ucha na sylwetce ciała" ok="Ucho" no=["Receptory","Oko"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja ucha?" ok="Przetwarzanie dźwięków na sygnały nerwowe" no=["Regulacja równowagi ciała","Wydzielanie potu"]
+  [3] FUNC1 p="Co by się stało, gdyby ucho wewnętrzne nie działało prawidłowo?" ok="Utracimy słuch i poczucie równowagi" no=["Nie będziemy w stanie rozpoznawać zapachów","Skóra straci czułość na dotyk"]
+  [4] IDENTIFY w="Receptory" ok="Struktury biologiczne przekształcające bodźce fizyczne w sygnały nerwowe" no=["Substancje chemiczne pośredniczące w przekazywaniu sygnałów nerwowych"]
+  [5] ELIM p="Wskaż receptory słuchowe znajdujące się w uchu wewnętrznym" ok="Ucho" no=["Receptory","Oko"] why=""
+  [6] FUNC1 p="Jaka jest funkcja receptorów?" ok="Przekształcać bodźce fizyczne w sygnały nerwowe" no=["Wytwarzać hormony","Chronić narządy wewnętrzne"]
+  [7] WRITE p="Wpisz nazwę narządu odpowiedzialnego za słuch i równowagę." answer="Ucho"
+
+=== LESSON id=111 ch=8 part=2B ===
+  [0] IDENTIFY w="Ucho" ok="Ucho" no=["Uszna muszla"]
+  [1] ELIM p="Wskaż język na sylwetce głowy." ok="Język" no=["Ucho","Receptory"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja ucha?" ok="Odbieranie fal dźwiękowych i wysyłanie sygnałów do mózgu" no=["Produkcja śliny","Filtrowanie powietrza"]
+  [3] FUNC1 p="Co gdyby receptor słuchowy uległ uszkodzeniu?" ok="Utrata słuchu na jedno ucho" no=["Niemożność rozpoznania smaku","Bóle głowy"]
+  [4] ELIM p="Który narząd NIE bierze udziału w smakowianiu?" ok="Ucho" no=["Język","Nos"] why="Ucho odbiera dźwięki, a nie uczestniczy w procesie smakowania, choć nos wspomaga percepcję smaku."
+  [5] IDENTIFY w="Receptory" ok="Receptory" no=["Odbiorniki zmysłowe"]
+  [6] FUNC1 p="Jaka jest funkcja receptorów?" ok="Przekształcanie bodźców w sygnały nerwowe" no=["Produkcja hormonów","Transport tlenu"]
+  [7] WRITE p="Wpisz nazwę narządu, który odbiera smaki:" answer="Język"
+
+=== LESSON id=112 ch=8 part=3A ===
+  [0] IDENTIFY w="Oko" ok="Narząd widzenia" no=["Narząd słuchu"]
+  [1] IDENTIFY w="Ucho" ok="Narząd równowagi i słuchu" no=["Narząd węchu"]
+  [2] IDENTIFY w="Receptory" ok="Komórki czułe na bodźce" no=["Komórki transportujące tlen"]
+  [3] ELIM p="Znajdź Siatkówkę" ok="Siatkówka" no=["Oko","Ucho"] why=""
+  [4] FUNC1 p="Co by się stało, gdyby receptory w skórze nie działały?" ok="Nie czułbyś bólu i temperatury" no=["Nie widział byś w ciemności","Nie słyszał byś szeptów"]
+  [5] ELIM p="Który z nich NIE jest narządem zmysłu?" ok="Serce" no=["Oko","Ucho","Nos"] why="Serce to narząd krwionośny, nie zmysłowy."
+  [6] FUNC1 p="Jaka jest główna funkcja Oka?" ok="Konwersja światła na impulsy nerwowe" no=["Filtrowanie powietrza","Regulacja temperatury ciała"]
+  [7] WRITE p="Wpisz nazwę: Komórki w oku czułe na światło to _______." answer="Siatkówka"
+
+=== LESSON id=113 ch=8 part=3B ===
+  [0] IDENTIFY w="Siatkówka" ok="Warstwa światłoczuła w oku zawierająca fotoreceptory, przekształcająca światło w impulsy nerwowe" no=["Część oka regulująca przepływ światła przez źrenicę"]
+  [1] ELIM p="Gdzie znajduje się ucho wewnętrzne?" ok="Czaszka" no=["Siatkówka","Receptory"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja oka?" ok="Odbieranie światła i tworzenie obrazu" no=["Regulacja temperatury ciała","Produkcja hormonów"]
+  [3] FUNC1 p="Co by było, gdyby siatkówka nie działała?" ok="Ubyłaby zdolność do widzenia" no=["Straciłbyś słuch","Twoja skóra byłaby mniej czuła"]
+  [4] ELIM p="Które NIE są częścią ucha?" ok="Powierzchnia czuciowa" no=["Ślimak","Młotek"] why="Powierzchnia czuciowa to element skóry, nie ucha. Ślimak i młotek znajdują się w uchu."
+  [5] IDENTIFY w="Receptory" ok="Specjalistyczne komórki zmysłowe przekształcające bodźce fizyczne w sygnały nerwowe" no=["Komórki nerwowe transmitujące sygnały w mózgu"]
+  [6] FUNC1 p="Co robią receptory zmysłowe?" ok="Przetwarzają bodźce na sygnały nerwowe" no=["Wydzielają insulinę","Transportują tlen"]
+  [7] WRITE p="Wpisz nazwę narządu zmysłu odpowiedzialnego za widzenie:" answer="Oko"
+
+=== LESSON id=114 ch=8 part=4A ===
+  [0] IDENTIFY w="Receptory" ok="Specjalistyczne komórki, które odbierają bodźce ze środowiska" no=["Białka, które transportują tlen we krwi"]
+  [1] ELIM p="Wskaż na rękę, gdzie znajdują się receptory temperatury i bólu." ok="Skóra" no=["Receptory","Naskórek"] why=""
+  [2] FUNC1 p="Receptory służą do:" ok="Przetwarzania bodźców na impulsy nerwowe" no=["Wydzielania hormonów odpowiedzialnych za wzrost","Transportu substancji odżywczych"]
+  [3] FUNC1 p="Co byłoby, gdyby receptory na skórze nie działały?" ok="Nie czułbyś bólu i temperatury, co mogłoby prowadzić do oparzeń" no=["Straciłbyś zdolność do chodzenia","Twoje mięśnie by się skurczyły"]
+  [4] WRITE p="Specjalizowane komórki, które odbierają bodźce zmysłowe to:" answer="receptory"
+
+=== LESSON id=115 ch=8 part=4B ===
+  [0] IDENTIFY w="Receptory" ok="Specjalne komórki wykrywające bodźce" no=["Białe krwinki broniące organizmu"]
+  [1] ELIM p="Gdzie znajdują się receptory dotyku?" ok="Skóra" no=["Receptory","Nos"] why=""
+  [2] FUNC1 p="Jaka jest funkcja receptorów słuchowych w uchu?" ok="Przetwarzanie drgań powietrza na impulsy nerwowe" no=["Produkcja śluzu ochronnego","Regulacja ciśnienia wewnątrzocznego"]
+  [3] FUNC1 p="Co by się stało, gdyby receptory w języku nie działały prawidłowo?" ok="Nie odróżnilibyśmy smaków, co grozi błędnym spożywaniem pokarmów" no=["Stracimy zdolność mowy","Nie będziemy czuć bólu w ustach"]
+  [4] ELIM p="Który z narządów zmysłów NIE zawiera receptorów światła?" ok="Nos" no=["Oko","Siatkówka"] why="Nos zawiera receptory zapachowe, nie światła."
+  [5] WRITE p="Wpisz nazwę najwrażliwszej warstwy oka na światło." answer="Siatkówka"
+
+=== LESSON id=116 ch=8 part=5A ===
+  [0] IDENTIFY w="Język" ok="Narząd zmysłu smaku" no=["Mięsień do żucia"]
+  [1] IDENTIFY w="Nos" ok="Narząd zmysłu węchu" no=["Narząd równowagi"]
+  [2] ELIM p="Znajdź język na sylwetce" ok="Usta" no=["Język","Nos"] why=""
+  [3] ELIM p="Znajdź nos na sylwetce" ok="Nos" no=["Język","Płuca"] why=""
+  [4] FUNC1 p="Główna funkcja języka:" ok="Odbieranie sygnałów smakowych" no=["Wydzielanie kwasu żołądkowego","Transport tlenu"]
+  [5] FUNC1 p="Główna funkcja nosa:" ok="Analiza zapachów" no=["Pompa krwi","Przetwarzanie światła"]
+  [6] FUNC1 p="Co by się stało, gdyby receptory na języku nie działały?" ok="Nie czulibyśmy smaku jedzenia" no=["Uracilibyśmy słuch","Nie moglibyśmy oddychać"]
+  [7] WRITE p="Wpisz nazwę: Zmysł polegający na odbieraniu zapachów to..." answer="Węch"
+
+=== LESSON id=117 ch=8 part=5B ===
+  [0] IDENTIFY w="Receptory" ok="komórki odbierające bodźce zmysłowe" no=["narządy wydzielające hormony"]
+  [1] ELIM p="Gdzie znajdują się receptory dotykowe?" ok="Skóra" no=["Receptory","Siatkówka"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja receptorów?" ok="przekazywać sygnały do mózgu" no=["produkować słuz ochronny","regulować temperaturę ciała"]
+  [3] FUNC1 p="Co byłoby, gdyby receptory dotykowe nie działały?" ok="nie czułbyś temperatury ani bólu" no=["nie widziałbyś w ciemności","nie smakował byś jedzenia"]
+  [4] ELIM p="Który nie jest receptorem?" ok="nerwy wzrokowe" no=["receptory bólowe","receptory temperaturowe"] why="Nerw wzrokowy to przewód, nie receptor"
+  [5] IDENTIFY w="Siatkówka" ok="warstwa oka zawierająca receptory światła" no=["błona chroniąca jądro komórki"]
+  [6] WRITE p="Wpisz nazwę: komórki odbierające bodźce zmysłowe to __________" answer="receptory"
+
+=== LESSON id=118 ch=8 part=6A ===
+  [0] IDENTIFY w="Siatkówka" ok="Siatkówka" no=["Tęczówka"]
+  [1] ELIM p="Gdzie znajduje się receptory bólowe?" ok="Skóra" no=["Siatkówka","Ucho"] why=""
+  [2] FUNC1 p="Jaką funkcję pełni język?" ok="Smakowanie i mowa" no=["Produkcja śluzu","Regulacja temperatury"]
+  [3] FUNC1 p="Co by się stało, gdyby receptory w skórze przestały działać?" ok="Nie poczułbyś bólu ani temperatury — możliwe poważne obrażenia" no=["Straciłbyś węch","Utraciłbyś równowagę"]
+  [4] ELIM p="Który z organów NIE jest chemoreceptorem?" ok="Ucho" no=["Nos","Język"] why="Ucho odbiera drgania (mechanocepty), a nos i język odbierają substancje chemiczne."
+  [5] IDENTIFY w="Receptory" ok="Receptory" no=["Neurony"]
+  [6] FUNC1 p="Jaka jest rola receptorów?" ok="Zamieniać bodźce fizyczne na sygnały nerwowe" no=["Wytwarzać hormony","Transportować tlen"]
+  [7] WRITE p="Wpisz nazwę struktury światłoczułej w oku:" answer="Siatkówka"
+
+=== LESSON id=119 ch=8 part=6B ===
+  [0] IDENTIFY w="Receptory" ok="komórki czułe na bodźce" no=["narządy wydzielające hormony"]
+  [1] ELIM p="Gdzie znajduje się siatkówka?" ok="Oko" no=["Receptory","Serce"] why=""
+  [2] FUNC1 p="Jaka jest funkcja receptorów słuchowych w uchu?" ok="wykrywanie drgań powietrza i przekazywanie sygnału do mózgu" no=["wytwarzanie śliny","regulacja ciśnienia krwi"]
+  [3] FUNC1 p="Co by się stało, gdyby receptory w oku przestały działać?" ok="straciłbyś zdolność do widzenia" no=["straciłbyś poczucie równowagi","straciłbyś smak"]
+  [4] ELIM p="Która z tych struktur NIE jest narządem zmysłu?" ok="Serce" no=["Oko","Ucho","Nos"] why="Serce to narząd krążenia, nie zmysłu — nie ma receptorów czułych na bodźce zewnętrzne"
+  [5] IDENTIFY w="Siatkówka" ok="warstwa czuła na światło w oku" no=["błona ochronna oka"]
+  [6] WRITE p="Wpisz nazwę: komórki nervowe które przechwytują bodźce zewnętrzne to __________." answer="receptory"
+
+=== LESSON id=120 ch=8 part=7A ===
+  [0] IDENTIFY w="Receptory" ok="Struktury odbierające bodźce" no=["Neurony przesyłające impulsy do mięśni"]
+  [1] ELIM p="Gdzie zlokalizowane są receptory czucia temperatury?" ok="Skóra" no=["Receptory","Naskórek"] why=""
+  [2] FUNC1 p="Jaka jest funkcja receptorów słuchowych w uchu?" ok="Zamiana fal dźwiękowych na impulsy nerwowe" no=["Produkcja śluzu ochronnego","Regulacja równowagi pH"]
+  [3] FUNC1 p="Co by się stało, gdyby receptory boleści nie działały prawidłowo?" ok="Nie czułbyś ran i urazów, grożąc zdrowiu" no=["Straciłbyś równowagę ciała","Nie percepcjowałbyś kolorów"]
+  [4] ELIM p="Który z narządów NIE pełni funkcji receptor sensorycznej?" ok="Ślina na języku" no=["Siatkówka oka","Błonka bębenkowa ucha"] why="Ślina ułatwia smakowanie, ale nie jest receptorem — receptorami są smakowe receptory gustu."
+  [5] WRITE p="Wpisz nazwę struktury oka, która przechwytuje światło i wysyła sygnały do mózgu." answer="Siatkówka"
+
+=== LESSON id=121 ch=8 part=7B ===
+  [0] IDENTIFY w="Receptory" ok="Komórki, które przetwarzają sygnały ze świata zewnętrznego" no=["Mięśnie, które kontrolują okulary"]
+  [1] ELIM p="Wskaż na oku, gdzie znajduje się siatkówka, czyli warstwa odbierająca światło." ok="Siatkówka" no=["Receptory","Oko"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja receptorów?" ok="Przetwarzanie bodźców na sygnały nerwowe" no=["Produkcja hormonów","Wspieranie struktury narządu"]
+  [3] FUNC1 p="Co by się stało, gdyby skóra straciła receptory do temperatury?" ok="Nie czułbyś bólu ani ciepła" no=["Nie widziałbyś kolorów","Nie słyszałbyś dźwięków"]
+  [4] ELIM p="Które NIE jest receptorem zmysłowym?" ok="Hemoglobina w krwi" no=["Receptory światła w siatkówce","Receptory dotyku w skórze"] why="Hemoglobina transportuje tlen, nie odbiera bodźców zmysłowych."
+  [5] IDENTIFY w="Siatkówka" ok="Na tylnej części oka" no=["Na przedniej części oka"]
+  [6] WRITE p="Wpisz nazwę komórek, które odbierają bodźce ze środowiska." answer="Receptory"
+
+=== LESSON id=122 ch=8 part=8 ===
+  [0] IDENTIFY w="Oko" ok="organ odpowiedzialny za widzenie" no=["organ odpowiedzialny za słuch"]
+  [1] IDENTIFY w="Ucho" ok="organ odpowiedzialny za słuch i odbieranie dźwięków" no=["organ odpowiedzialny za węchanie"]
+  [2] IDENTIFY w="Język" ok="narząd pozwalający smakować" no=["narząd odpowiedzialny za czucie"]
+  [3] IDENTIFY w="Nos" ok="organ umożliwiający węchanie" no=["struktura odpowiadająca za przetwarzanie bodźców"]
+  [4] IDENTIFY w="Skóra" ok="narząd czucia znajdujący się na całym ciele" no=["część oka odpowiadająca za widzenie"]
+  [5] ELIM p="Zlokalizuj oko, ucho i nos na sylwetce głowy" ok="Nos" no=["Oko","Ucho"] why=""
+  [6] FUNC1 p="Jak przebiegają procesy zmysłowe w naszym ciele?" ok="Receptory przetwarzają bodźce, a mózg odbiera sygnał" no=["Receptory ignorują bodźce","Mózg wysyła sygnały do organów"]
+  [7] FUNC1 p="Co by się stało, gdyby siatkówka przestała pracować?" ok="Utraciłbyś widzenie — siatkówka przechwytuje światło" no=["Straciłbyś równowagę — to funkcja ucha","Przestałbyś czuć ból — to funkcja skóry"]
+  [8] WRITE p="Wpisz nazwę narządu, który umożliwia nam słyszenie dźwięków" answer="Ucho"
+
+=== LESSON id=123 ch=9 part=1A ===
+  [0] IDENTIFY w="Przysadka" ok="Gruczołka zwana kierownikiem orkiestry hormonów" no=["Gruczołka znajdująca się w szyi i regulująca metabolizm"]
+  [1] ELIM p="Wskaż, gdzie znajduje się przysadka w ciele." ok="Mózg" no=["Przysadka","Tarczyca"] why=""
+  [2] IDENTIFY w="Tarczyca" ok="Gruczołka znajdująca się w szyi i regulująca metabolizm" no=["Gruczołka produkująca adrenalinę w sytuacji stresu"]
+  [3] ELIM p="Wskaż, gdzie znajduje się tarczyca." ok="Tarczyca" no=["Przysadka","Nadnercza"] why=""
+  [4] FUNC1 p="Jaka jest główna rola hormonów w organizmie?" ok="Przekazywanie informacji chemicznych między narządami" no=["Tworzenie komórek krwi","Neutralizowanie bakterii"]
+  [5] IDENTIFY w="Nadnercza" ok="Gruczołki produkujące adrenalinę w sytuacji stresu" no=["Gruczołka znajdująca się w podstawie mózgu i kierująca innymi gruczołami"]
+  [6] ELIM p="Wskaż, gdzie znajdują się nadnercza." ok="Nerki" no=["Przysadka","Tarczyca"] why=""
+  [7] WRITE p="Wpisz nazwę chemicznych posłańców, które regulują procesy w ciele." answer="Hormony"
+
+=== LESSON id=124 ch=9 part=1B ===
+  [0] IDENTIFY w="Hormony" ok="messagerowie chemiczni wydzielane przez gruczoły" no=["neurony transmitujące sygnały elektryczne"]
+  [1] ELIM p="Znajdź tarczycę na sylwetce ciała." ok="Tarczyca" no=["Hormony","Glukagon"] why=""
+  [2] FUNC1 p="Insulina służy do:" ok="obniżania poziomu cukru we krwi" no=["zwiększania siły mięśni","przyspieszania bicia serca"]
+  [3] IDENTIFY w="Glukagon" ok="hormon wydzielany przez trzustkę" no=["hormon wydzielany przez tarczycę"]
+  [4] FUNC1 p="Jeśli trzustka nie wydzielałaby insuliny:" ok="cukier z krwi nie byłby wchłaniany przez komórki — poziom glukozy rosłby niebezpiecznie" no=["mięśnie byłyby silniejsze","serce biłoby szybciej"]
+  [5] FUNC1 p="Glukagon służy do:" ok="podwyższania poziomu cukru we krwi" no=["magazynowania energii","wydzielania potu"]
+  [6] IDENTIFY w="Nadnercza" ok="gruczoły położone na górze nerek" no=["gruczoły położone na górze trzustki"]
+  [7] WRITE p="Wpisz nazwę gruczoła, który wydziela adrenalinę." answer="Nadnercza"
+
+=== LESSON id=125 ch=9 part=2A ===
+  [0] IDENTIFY w="Hormony" ok="Chemiczne substancje regulujące procesy w organizmie" no=["Enzymy trawiące pokarm w żołądku"]
+  [1] ELIM p="Wskaż na sylwetce, gdzie produkowane są hormony" ok="Hormony" no=["Wątroba","Insulina"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja hormonów?" ok="Regulacja metabolizmu i homeostazy" no=["Produkcja czerwonych krwinek","Synteza białek mięśniowych"]
+  [3] FUNC1 p="Co by się stało, gdyby organizm nie produkował hormonów?" ok="Brak regulacji metabolizmu i wzrostu" no=["Wzmożona praca mózgu","Zwiększona produkcja enzymów"]
+  [4] FUNC1 p="Jaką rolę pełnią hormony w odpowiedzi na stres?" ok="Zwiększenie poziomu adrenaliny" no=["Hamowanie trawienia","Rozszerzenie naczyń krwionośnych"]
+  [5] ELIM p="Który organ NIE jest gruczołem endokrynnym?" ok="Wątroba" no=["Tarczyca","Przysadka"] why="Wątroba jest gruczołem mieszanym i ma głównie funkcje metaboliczne"
+  [6] IDENTIFY w="Insulina" ok="Hormon regulujący poziom glukozy we krwi" no=["Enzym rozkładający tłuszcze"]
+  [7] WRITE p="Wpisz nazwę hormonu produkowanego przez tarczycę:" answer="tyroksyna"
+
+=== LESSON id=126 ch=9 part=2B ===
+  [0] IDENTIFY w="Insulina" ok="Hormon obniżający poziom glukozy we krwi" no=["Enzym trawienia tłuszczy"]
+  [1] ELIM p="Gdzie znajduje się trzustka?" ok="Trzustka" no=["Insulina","Glukagon"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja insuliny?" ok="Obniżanie poziomu glukozy we krwi" no=["Zwiększanie trawienia tłuszczy","Regulacja ciśnienia krwi"]
+  [3] IDENTIFY w="Glukagon" ok="Hormon podwyższający poziom glukozy we krwi" no=["Enzym rozkładający białka"]
+  [4] FUNC1 p="Jaka jest rola glukagonu?" ok="Mobilizacja energii przez podwyższenie glukozy" no=["Magazynowanie glukozy w mięśniach","Wydalanie nadmiaru cukru"]
+  [5] FUNC1 p="Co by się stało, gdyby trzustka nie produkowała insuliny?" ok="Cukier gromadził by się we krwi, prowadząc do cukrzycy" no=["Mięśnie nie mogły by się kurczyć","Wzrost wzrostu kostnego"]
+  [6] ELIM p="Który z tych hormonów NIE pochodzi z trzustki?" ok="Kortyzol" no=["Insulina","Glukagon"] why="Kortyzol jest produkowany przez nadnercza, nie przez trzustkę."
+  [7] WRITE p="Wpisz nazwę hormonu trzustki, który obniża glukozę:" answer="Insulina"
+
+=== LESSON id=127 ch=9 part=3A ===
+  [0] IDENTIFY w="Przysadka" ok="Gruczoł w mózgu" no=["Organ trawienia"]
+  [1] ELIM p="Wskaż przysadkę na sylwetce" ok="Mózg" no=["Przysadka","Tarczyca"] why=""
+  [2] FUNC1 p="Główna funkcja tarczycy?" ok="Wytwarzanie hormonów metabolizmu" no=["Kontrola poziomu cukru","Regulacja ciśnienia krwi"]
+  [3] IDENTIFY w="Tarczyca" ok="Gruczoł na szyi" no=["Gruczoł w mózgu"]
+  [4] FUNC1 p="Co gdyby tarczyca nie działała?" ok="Spowolnienie metabolizmu i zmęczenie" no=["Wysokie ciśnienie krwi","Niski poziom cukru"]
+  [5] ELIM p="Wskaż tarczycę na sylwetce" ok="Tarczyca" no=["Przysadka","Trzustka"] why=""
+  [6] WRITE p="Wpisz nazwę gruczoła w mózgu, który kontroluje metabolizm:" answer="Przysadka"
+
+=== LESSON id=128 ch=9 part=3B ===
+  [0] IDENTIFY w="Tarczyca" ok="Gruczoł dokrewny położony w szyi, produkujący hormony regulujące metabolizm i wzrost" no=["Mały gruczoł położony u podstawy mózgu","Para gruczołów położonych nad nerkami"]
+  [1] ELIM p="Gdzie znajduje się przysadka?" ok="Mózg" no=["Tarczyca","Przysadka"] why=""
+  [2] FUNC1 p="Jaką funkcję pełni tarczyca?" ok="Reguluje metabolizm i temperatury ciała" no=["Kontroluje poziom glukozy we krwi","Produkuje hormony stresowe"]
+  [3] FUNC1 p="Co by się stało, gdyby przysadka nie pracowała prawidłowo?" ok="Zaburzenia wzrostu i dojrzewania" no=["Podwyższony poziom cukru we krwi","Zmniejszona produkcja czerwonych krwinek"]
+  [4] ELIM p="Który organ NIE produkuje hormonów wpływających bezpośrednio na metabolizm?" ok="Przysadka" no=["Tarczyca","Trzustka"] why="Przysadka działa głównie na inne gruczły, a nie bezpośrednio na metabolizm"
+  [5] WRITE p="Wpisz nazwę hormonu, który zwiększa szybkość metabolizmu." answer="tyroksyna"
+
+=== LESSON id=129 ch=9 part=4A ===
+  [0] IDENTIFY w="Trzustka" ok="Gruczoł trawienno-hormonalny za żołądkiem" no=["Duża grupa mięśni brzusznych"]
+  [1] ELIM p="Wskaż trzustkę na sylwetce" ok="Żołądek" no=["Trzustka","Insulina"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja trzustki w regulacji cukru?" ok="Produkcja insuliny i glukagonu" no=["Magazynowanie glukozy w mięśniach","Filtrowanie cukru z krwi"]
+  [3] IDENTIFY w="Insulina" ok="Hormon obniżający poziom glukozy we krwi" no=["Hormon podwyższający ciśnienie krwi"]
+  [4] IDENTIFY w="Glukagon" ok="Hormon podnoszący poziom cukru we krwi" no=["Enzym trawienczy"]
+  [5] FUNC1 p="Co by się stało, gdyby trzustka nie wytwarzała insuliny?" ok="Cukier we krwi byłby zbyt wysoki" no=["Cukier we krwi byłby zbyt niski","Cukier nie miałby wpływu na organizm"]
+  [6] WRITE p="Wpisz nazwę hormonu, który podnosi cukier we krwi." answer="glukagon"
+
+=== LESSON id=130 ch=9 part=4B ===
+  [0] IDENTIFY w="Insulina" ok="Hormon obniżający glukozę we krwi" no=["Hormon podnoszący temperaturę ciała"]
+  [1] ELIM p="Gdzie produkowana jest insulina?" ok="Trzustka" no=["Insulina","Usta"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja glukagonu?" ok="Podnoszenie poziomu glukozy we krwi" no=["Magazynowanie energii","Regulacja ciśnienia krwi"]
+  [3] FUNC1 p="Co by się stało, gdyby trzustka nie produkowała insuliny?" ok="Wszystkie odpowiedzi są poprawne" no=["Cukier byłby zbyt wysoki we krwi","Komórki nie mogłyby pobierać glukozy"]
+  [4] ELIM p="Który z tych hormonów NIE pochodzi z trzustki?" ok="Kortyzol" no=["Insulina","Glukagon","Adrenalina"] why="Kortyzol i adrenalina pochodzą z nadnerczy, a trzustka produkuje insulinę i glukagon"
+  [5] WRITE p="Wpisz nazwę hormonu, który obniża cukier we krwi:" answer="Insulina"
+
+=== LESSON id=131 ch=9 part=5A ===
+  [0] IDENTIFY w="Trzustka" ok="Gruczoł wydzielający hormony regulujące metabolizm glukozy" no=["Gruczoł wydzielający tyroksynę","Organ filtrujący krew"]
+  [1] ELIM p="Znajdź trzustkę na sylwetce ciała" ok="Trzustka" no=["Insulina","Glukagon"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja trzustki w regulacji metabolizmu?" ok="Produkcja insuliny i glukagonu" no=["Produkcja tyroksyny","Regulacja ciśnienia krwi"]
+  [3] IDENTIFY w="Insulina" ok="Hormon obniżający poziom glukozy we krwi" no=["Hormon podwyższający poziom glukozy we krwi"]
+  [4] FUNC1 p="Insulina obniża poziom glukozy we krwi poprzez:" ok="Ułatwienie wchłaniania glukozy do komórek" no=["Zwiększenie rozkładu glikogenu","Hamowanie syntezy białek"]
+  [5] IDENTIFY w="Glukagon" ok="Hormon podwyższający poziom glukozy we krwi" no=["Hormon obniżający poziom glukozy we krwi"]
+  [6] FUNC1 p="Co by się stało, gdyby trzustka nie produkowała insuliny?" ok="Wszystkie odpowiedzi powyżej" no=["Cukier gromadził by się we krwi, grożąc hiperglikemią","Komórki nie mogłyby zużywać glukozy"]
+  [7] WRITE p="Wpisz nazwę hormonu, który podnosi poziom glukozy we krwi." answer="Glukagon"
+
+=== LESSON id=132 ch=9 part=5B ===
+  [0] IDENTIFY w="Insulina" ok="obniża poziom glukozy we krwi" no=["podnosi poziom glukozy we krwi","magazynuje energię w mięśniach","wydziela enzymy trawienne"]
+  [1] ELIM p="Wskaż na sylwetce, gdzie produkowane są hormony kontrolujące poziom cukru." ok="Trzustka" no=["Insulina","Usta"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja glukagonu?" ok="Podniesienie poziomu glukozy we krwi" no=["Magazynowanie energii w mięśniach","Wydzielanie enzymów trawiennych"]
+  [3] FUNC1 p="Co by się stało, gdyby trzustka nie wydzielała insuliny?" ok="Hiperglukemia i cukrzyca" no=["Hipoglikemia i zapaść","Nadmierna przemiany materii"]
+  [4] ELIM p="Która substancja NIE pochodzi z trzustki?" ok="Kortyzol" no=["Insulina","Glukagon"] why="Kortyzol produkują nadnercza, a insulina i glukagon są hormonami trzustki"
+  [5] FUNC1 p="Która struktura steruje całym układem endokrynnym?" ok="Przysadka" no=["Tarczyca","Trzustka"]
+  [6] WRITE p="Wpisz nazwę hormonu, który PODNOSI poziom cukru we krwi." answer="Glukagon"
+
+=== LESSON id=133 ch=9 part=6A ===
+  [0] IDENTIFY w="Insulina" ok="Hormon obniżający glikemię" no=["Enzym trawienia węglowodanów"]
+  [1] ELIM p="Gdzie produkowana jest insulina?" ok="Trzustka" no=["Insulina","Glukagon"] why=""
+  [2] FUNC1 p="Jaką funkcję pełni glukagon?" ok="Podnosi poziom glukozy w krwi" no=["Obniża poziom glukozy w krwi","Magazynuje glukozę w mięśniach"]
+  [3] FUNC1 p="Co by się stało, gdyby trzustka nie produkowała insuliny?" ok="Poziom cukru we krwi stale by rósł" no=["Glukoza nie byłaby wchłaniana z jelit","Metabolizm białek by się zatrzymał"]
+  [4] ELIM p="Który HORMON nie reguluje poziomu glukozy?" ok="Hormon tarczycy (T3/T4)" no=["Insulina","Glukagon"] why="Hormony tarczycy regulują metabolizm energii, ale nie bezpośrednio poziom glukozy we krwi"
+  [5] IDENTIFY w="Glukagon" ok="Hormon podnoszący glikemię" no=["Hormon obniżający glikemię"]
+  [6] WRITE p="Wpisz nazwę hormonu produkowanego przez trzustkę, który podnosi poziom glukozy:" answer="Glukagon"
+
+=== LESSON id=134 ch=9 part=6B ===
+  [0] IDENTIFY w="Insulina" ok="Hormon obniżający poziom glukozy we krwi" no=["Hormon podwyższający poziom glukozy we krwi"]
+  [1] ELIM p="Gdzie znajduje się trzustka?" ok="Trzustka" no=["Insulina","Usta"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja przysadki?" ok="Regulacja działania innych gruczołów hormonalnych" no=["Wytwarzanie insuliny","Wytwarzanie hormonu tarczycowego"]
+  [3] FUNC1 p="Co by się stało, gdyby trzustka nie wytwarzała insuliny?" ok="Poziom glukozy we krwi by wzrósł, ponieważ komórki nie mogłyby jej pobierać" no=["Organizm zaczął by wytwarzać więcej hormonu tarczycowego","Przysadka uległaby zapaleniu"]
+  [4] ELIM p="Który hormon NIE pochodzi z trzustki?" ok="Hormon tarczycowy" no=["Insulina","Glukagon"] why="Hormon tarczycowy jest wytwarzany przez tarczycę, a nie trzustkę"
+  [5] WRITE p="Wpisz nazwę gruczoła produkującego adrenalinę" answer="Nadnercza"
+
+=== LESSON id=135 ch=9 part=7A ===
+  [0] IDENTIFY w="Trzustka" ok="Organ produkujący hormony insulinę i glukagon, regulujące poziom cukru we krwi" no=["Wątroba produkuje żółć i magazynuje glikogen"]
+  [1] ELIM p="Wskaż trzustkę na sylwetce ciała" ok="Trzustka" no=["Insulina","Usta"] why=""
+  [2] FUNC1 p="Jaką funkcję pełni trzustka w regulacji cukru?" ok="Produkuje hormony insulinę i glukagon" no=["Magazynuje glikogen","Wchłania glukozę z jelit"]
+  [3] FUNC1 p="Co by się stało, gdyby trzustka nie produkowała insuliny?" ok="Cukier gromadziłby się we krwi, prowadząc do hipergllikemii" no=["Poziom glukozy by się stabilizował","Hormony tarczycy by się zwiększyły"]
+  [4] ELIM p="Która struktura NIE należy do trzustki?" ok="Pęcherzyk żółciowy" no=["Wysepki Langerhansa","Acini"] why="Pęcherzyk żółciowy należy do wątroby, trzustka ma acini i wysepki Langerhansa"
+  [5] IDENTIFY w="Insulina" ok="Hormon trzustki obniżający poziom glukozy we krwi" no=["Glukagon podwyższa poziom cukru we krwi"]
+  [6] WRITE p="Wpisz nazwę hormonu trzustki, który obniża cukier krwi." answer="Insulina"
+
+=== LESSON id=136 ch=9 part=7B ===
+  [0] IDENTIFY w="Insulina" ok="Hormon obniżający poziom glukozy we krwi" no=["Hormon podwyższający poziom glukozy we krwi"]
+  [1] ELIM p="Wskaż trzustkę na sylwetce ciała" ok="Trzustka" no=["Insulina","Usta"] why=""
+  [2] FUNC1 p="Jaką funkcję pełni glukagon?" ok="Podwyższa poziom glukozy we krwi" no=["Obniża poziom cukru we krwi","Reguluje pracę tarczycy"]
+  [3] FUNC1 p="Co by się stało, gdyby trzustka nie wytwarzała insuliny?" ok="Cukier we krwi byłby zbyt wysoki, co groziłoby cukrzycą" no=["Cukier we krwi byłby zbyt niski, grożąc hipoglukemią","Metabolizm tłuszczów uległby całkowitemu zahamowaniu"]
+  [4] ELIM p="Który z tych hormonów NIE pochodzi z trzustki?" ok="Kortyzol" no=["Insulina","Glukagon"] why="Kortyzol produkuje nadnercze, nie trzustka."
+  [5] WRITE p="Wpisz nazwę hormonu obniżającego cukier we krwi" answer="insulina"
+
+=== LESSON id=137 ch=9 part=8 ===
+  [0] IDENTIFY w="Przysadka" ok="gruczoła sterująca pracą innych gruczołów endokrynnych" no=["narząd motylkowaty zwiększający tempo metabolizmu","gruczoła wydzielająca adrenaliną"]
+  [1] IDENTIFY w="Tarczyca" ok="narząd motylkowaty zwiększający tempo metabolizmu" no=["gruczoła sterująca innymi gruczołami","gruczoła wydzielająca hormony stresu"]
+  [2] ELIM p="Wskaż trzustkę na sylwetce" ok="Trzustka" no=["Przysadka","Tarczyca"] why=""
+  [3] FUNC1 p="Jaka jest główna funkcja insuliny?" ok="Obniża stężenie glukozy we krwi" no=["Zwiększa uczucie strachu","Reguluje metamorfozę komórek"]
+  [4] FUNC1 p="Co gdyby tarczyca nie wydzielała hormonów?" ok="Zmęczenie, spowolniony metabolizm, przybranie na wadze" no=["Natychmiastowa śmierć","Zwiększone pocenie się i bezsenność"]
+  [5] ELIM p="Która gruczoła NIE wydziela hormonów regulujących krew?" ok="Mózg" no=["Tarczyca","Trzustka"] why="Mózg wydziela neurotransmitery, a tarczyca i trzustka kontrolują składniki krwi"
+  [6] WRITE p="Wpisz nazwę hormonu obniżającego glikemię" answer="Insulina"
+  [7] WRITE p="Wpisz nazwę gruczoła leżącego na szczycie mózgu" answer="Przysadka"
+
+=== LESSON id=138 ch=10 part=1A ===
+  [0] IDENTIFY w="Naskórek" ok="Zewnętrzna, martwa warstwa skóry" no=["Skóra właściwa","Tkanka podskórna"]
+  [1] IDENTIFY w="Skóra właściwa" ok="Warstwa pod naskórkiem, zawierająca naczynia krwionośne i nerwy" no=["Tkanka podskórna","Naskórek"]
+  [2] IDENTIFY w="Tkanka podskórna" ok="Najgłębsza warstwa, bogate złoża tłuszczu" no=["Gruczoły potowe","Skóra właściwa"]
+  [3] ELIM p="Wskaż warstwę naskórka na profilu skóry" ok="Naskórek" no=["Skóra właściwa","Tkanka podskórna"] why=""
+  [4] FUNC1 p="Jaką funkcję pełni naskórek?" ok="Ochrona przed bakteriami i utrata wody" no=["Izolacja termiczna i magazynowanie energii","Transport składników odżywczych"]
+  [5] FUNC1 p="Co by się stało bez tkani podskórnej?" ok="Zmniejszyła by się termoregulacja i bylibyśmy podatni na hipotermię" no=["Paznokcie nie byłyby twarde","Gruczoły potowe nie mogłyby wytwarzać potu"]
+  [6] WRITE p="Wpisz nazwę zewnętrznej warstwy skóry" answer="Naskórek"
+
+=== LESSON id=139 ch=10 part=1B ===
+  [0] IDENTIFY w="Skóra właściwa" ok="Warstwa tuż pod naskórkiem, zawierająca włókna kolagenu" no=["Zewnętrzna warstwa ochronna skóry"]
+  [1] ELIM p="Wskaż tkankę podskórną na sylwetce" ok="Tkanka podskórna" no=["Skóra właściwa","Naskórek"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja tkanki podskórnej?" ok="Amortyzacja uderzeń i izolacja termiczna" no=["Produkcja keratyny","Wydzielanie potu"]
+  [3] FUNC1 p="Co by się stało, gdyby gruczoły łojowe nie działały?" ok="Skóra byłaby bardzo sucha i łatwo pękająca" no=["Temperatura ciała by się podwyższyła","Pojawiłyby się silne bóle głowy"]
+  [4] ELIM p="Który element NIE jest częścią skóry właściwej?" ok="Naskórek" no=["Włosy","Gruczoły potowe"] why="Naskórek to odrębna, zewnętrzna warstwa, choć przylega do skóry właściwej."
+  [5] IDENTIFY w="Paznokcie" ok="Struktury wyrastające z paznoktnicy, zbudowane z martwych komórek keratyny" no=["Gruczołki znajdowane na opuszkach palców"]
+  [6] WRITE p="Wpisz nazwę gruczołów produkujących pot:" answer="gruczoły potowe"
+
+=== LESSON id=140 ch=10 part=2A ===
+  [0] IDENTIFY w="Gruczoły potowe" ok="Gruczoły potowe" no=["Gruczoły łzowe"]
+  [1] IDENTIFY w="Gruczoły łojowe" ok="Gruczoły łojowe" no=["Gruczoły ślinowe"]
+  [2] ELIM p="Wskaż na sylwetce, gdzie znajdują się gruczoły potowe" ok="Gruczoły potowe" no=["Gruczoły łojowe","Skóra"] why=""
+  [3] ELIM p="Wskaż na sylwetce, gdzie znajdują się gruczoły łojowe" ok="Gruczoły łojowe" no=["Gruczoły potowe","Serce"] why=""
+  [4] FUNC1 p="Jaka jest główna funkcja gruczołów potowych?" ok="Regulacja temperatury ciała przez pocenie się" no=["Produkcja keratyny do укрепления волос","Wydzielanie sebum na powierzchnię skóry"]
+  [5] FUNC1 p="Jaka jest główna funkcja gruczołów łojowych?" ok="Wydzielanie oleistego sebum chroniącego skórę" no=["Filtrowanie toksyn z krwi","Produkcja melaniny"]
+  [6] FUNC1 p="Co by się stało, gdyby gruczoły potowe nie pracowały?" ok="Ciało nie mogłoby regulować temperatury, co grozi przegrzaniem" no=["Skóra byłaby sucha i podrażniona","Włosy byłyby łamliwe i matowe"]
+  [7] WRITE p="Wpisz nazwę gruczołu, który wydziela sebum chroniące skórę" answer="Gruczoły łojowe"
+
+=== LESSON id=141 ch=10 part=2B ===
+  [0] IDENTIFY w="Gruczoły łojowe" ok="Gruczoły wydzielające sebum" no=["Gruczoły wydzielające pot"]
+  [1] ELIM p="Gdzie znajdują się gruczoły potowe?" ok="Gruczoły potowe" no=["Gruczoły łojowe","Paznokcie"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja gruczołów potowych?" ok="Termoregulacja organizmu" no=["Produkcja keratyny","Ochrona przed przesuszeniem skóry"]
+  [3] FUNC1 p="Co by się stało, gdyby gruczoły łojowe nie funkcjonowały prawidłowo?" ok="Skóra byłaby sucha, łuszczące się, podatna na infekcje" no=["Zwiększone pocenie się","Zaburzenia temperatury ciała"]
+  [4] ELIM p="Który z tych organów NIE jest gruczołem wydzielniczym?" ok="Paznokcie" no=["Gruczoły potowe","Gruczoły łojowe"] why="Paznokcie to struktury ochronne zbudowane z keratyny, nie wydzielają substancji."
+  [5] IDENTIFY w="Włosy" ok="Włókna keratynowe rosnące z mieszków włosowych" no=["Struktura powstająca z pofałdowania naskórka"]
+  [6] FUNC1 p="Jakie są funkcje włosów?" ok="Ochrona termiczna i mechaniczna, czucie" no=["Wydzielanie potu","Produkcja witaminy D"]
+  [7] WRITE p="Wpisz nazwę: Cienka warstwa skóry zawierająca receptory czuciowe i naczynia krwionośne." answer="Skóra właściwa"
+
+=== LESSON id=142 ch=10 part=3A ===
+  [0] IDENTIFY w="Naskórek" ok="Najzewnętrzna warstwa skóry" no=["Najwewnętrzna warstwa skóry"]
+  [1] IDENTIFY w="Skóra właściwa" ok="Warstwa zawierająca naczynia krwionośne i nerwy" no=["Martwą warstwę keratyny"]
+  [2] ELIM p="Wskaż gruczoły potowe na sylwetce" ok="Gruczoły potowe" no=["Naskórek","Skóra właściwa"] why=""
+  [3] FUNC1 p="Jaką funkcję pełni Tkanka podskórna?" ok="Amortyzacja uderzeń i izolacja termiczna" no=["Produkcja keratyny","Filtracja światła UV"]
+  [4] FUNC1 p="Co by się stało, gdyby Naskórek był nieszczelny?" ok="Szybka utrata wody i infekcje" no=["Nadmierna produkcja potu","Zmiana koloru skóry"]
+  [5] ELIM p="Który element NIE jest gruczolem?" ok="Paznokcie" no=["Gruczoły potowe","Gruczoły łojowe"] why="Paznokcie to nabłonek rogowacony, a nie struktury wydzielnicze"
+  [6] WRITE p="Wpisz nazwę: Warstwa skóry zawierająca kolagenu i elastynę" answer="Skóra właściwa"
+
+=== LESSON id=143 ch=10 part=3B ===
+  [0] IDENTIFY w="Naskórek" ok="Wierzchnia warstwa skóry" no=["Warstwa tłuszczowa pod skórą"]
+  [1] ELIM p="Wskaż na ciele, gdzie znajduje się Skóra właściwa" ok="Naskórek" no=["Paznokcie","Włosy"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja Tkanki podskórnej?" ok="Amortyzacja uderzeń i termoizolacja" no=["Wydzielanie potu","Produkcja keratyny"]
+  [3] FUNC1 p="Co by się stało, gdyby Paznokcie straciły zdolność do wzrostu?" ok="Palce byłyby bardziej wrażliwe i podatne na urazy" no=["Zwiększyłaby się produkcja potu","Naskórek byłby bardziej przezroczysty"]
+  [4] ELIM p="Który z tych dodatków NIE bierze bezpośredniego udziału w termoregulacji?" ok="Paznokcie" no=["Gruczoły potowe","Tkania podskórna"] why="Paznokcie to martwy keratynowy materiał — nie uczestniczą w kontroli temperatury."
+  [5] IDENTIFY w="Włosy" ok="Przydatki skóry originating ze skóry właściwej" no=["Część naskórka chroniąca przed słońcem"]
+  [6] WRITE p="Wpisz nazwę: Warstwa zawierająca tłuszcz pod prawdziwą skórą." answer="Tkanka podskórna"
+
+=== LESSON id=144 ch=10 part=4A ===
+  [0] IDENTIFY w="Gruczoły potowe" ok="Struktura odpowiedzialna za termoregulację poprzez produkcję i parowanie potu" no=["Gruczoły łojowe produkujące sebum","Struktury keratynowe wzmacniające włosy"]
+  [1] ELIM p="Wskaż położenie gruczoła potowego w przekroju skóry" ok="Gruczoły potowe" no=["Gruczoły łojowe","Skóra"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja gruczołów potowych?" ok="Regulacja temperatury ciała poprzez parowanie potu" no=["Produkcja sebum do ochrony skóry","Synteza keratyny do wzmocnienia włosów"]
+  [3] IDENTIFY w="Gruczoły łojowe" ok="Struktura produkująca sebum chroniące i zmięczające skórę" no=["Gruczoły potowe produkujące pot","Komórki melanocytów produkujące melaninę"]
+  [4] FUNC1 p="Co sebum robi dla skóry?" ok="Zmiękcza i chroni skórę przed wysuszeniem" no=["Pochłania szkodliwe UV","Rozkłada martwą skórę"]
+  [5] FUNC1 p="Co gdyby gruczoły potowe nie działały?" ok="Nie potrafilibyśmy regulować temperaturę ciała efektywnie" no=["Skóra byłaby permanentnie sucha","Włosy byłyby białe"]
+  [6] FUNC1 p="Co gdyby gruczoły łojowe produkowały zbyt mało sebum?" ok="Skóra byłaby łuszczyć się i drażnić" no=["Zwiększyłaby się masa mięśni","Paznokcie zmieniłyby kolor"]
+  [7] WRITE p="Wpisz nazwę gruczołu odpowiedzialnego za produkcję potu" answer="Gruczoły potowe"
+
+=== LESSON id=145 ch=10 part=4B ===
+  [0] IDENTIFY w="Gruczoły łojowe" ok="Gruczoły wydzielające sebum chroniące włosy i naskórek" no=["Gruczoły wydzielające pot do termoregulacji","Gruczoły potowe znajdujące się w skórze właściwej"]
+  [1] ELIM p="Gdzie znajdują się gruczoły potowe?" ok="Skóra właściwa" no=["Gruczoły łojowe","Gruczoły potowe"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja gruczołów łojowych?" ok="Wytwarzanie sebum chroniącego włosy" no=["Regulacja temperatury ciała","Produkcja keratyny"]
+  [3] FUNC1 p="Co by się stało, gdyby gruczoły potowe nie działały?" ok="Brakłoby termoregulacji, ciało by się przegrzewało" no=["Włosy by się nie rosnęły","Paznokcie byłyby słabe"]
+  [4] ELIM p="Który gruczoł NIE ma bezpośredniego związku z włosami?" ok="Gruczoły potowe" no=["Gruczoły łojowe","Mieszki włosowe"] why="Gruczoły potowe są niezależne od wzrostu włosów i odpowiadają za termoregulację"
+  [5] WRITE p="Wpisz nazwę warstwy skóry, w której znajdują się gruczoły potowe i łojowe." answer="skóra właściwa"
+
+=== LESSON id=146 ch=10 part=5A ===
+  [0] IDENTIFY w="Gruczoły potowe" ok="Gruczoły wydzielające pot" no=["Komórki odpowiadające za pigmentację"]
+  [1] ELIM p="Wskaż gruczoły potowe na sylwetce ciała" ok="Gruczoły potowe" no=["Gruczoły łojowe","Skóra"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja grucołów potowych?" ok="Regulacja temperatury ciała przez parowanie potu" no=["Produkcja keratyny do wzmocnienia włosów","Wydzielanie sebum do nawilżania skóry"]
+  [3] IDENTIFY w="Gruczoły łojowe" ok="Gruczoły wydzielające sebum" no=["Gruczoły produkujące melaninę"]
+  [4] FUNC1 p="Co by się stało, gdyby gruczoły łojowe nie pracowały?" ok="Skóra byłaby sucha, podatna na infekcje i pęknięcia" no=["Zwiększyłaby się produkcja potu","Włosy zacząłyby rosnąć szybciej"]
+  [5] ELIM p="Który element NIE jest produktem grucołów skóry?" ok="Keratyna" no=["Pot","Sebum"] why="Keratyna jest białkiem strukturalnym, a nie produktem wydzielniczym grucołów."
+  [6] WRITE p="Wpisz nazwę gruczołu wydzielającego sebum do włosów i skóry." answer="Gruczoły łojowe"
+
+=== LESSON id=147 ch=10 part=5B ===
+  [0] IDENTIFY w="Gruczoły łojowe" ok="Struktury wydzielające sebum do folikulów włosów" no=["Struktury wydzielające pot na powierzchnię skóry","Struktury keratynowe chroniące końce palców"]
+  [1] FUNC1 p="Jaka jest główna funkcja włosów?" ok="Termoregulacja i czucie dotyku" no=["Wydzielanie sebum","Filtracja światła"]
+  [2] FUNC1 p="Co by się stało, gdyby gruczoły łojowe przestały pracować?" ok="Włosy byłyby suche i łamliwe" no=["Intensywniej by się pociło","Paznokcie by miękkały"]
+  [3] ELIM p="Który organ NIE znajduje się w skórze właściwej?" ok="Naskórek" no=["Gruczoły potowe","Mieszki włosowe"] why="Naskórek to warstwa ponad skórą właściwą, a nie struktura w niej zlokalizowana."
+  [4] WRITE p="Jak nazywają się rogowacone struktury chroniące opuszki palców?" answer="paznokcie"
+
+=== LESSON id=148 ch=10 part=6A ===
+  [0] IDENTIFY w="Naskórek" ok="Zewnętrzna warstwa skóry złożona z martwych komórek keratyny, pełniąca funkcję bariery ochronnej" no=["Warstwa skóry zawierająca kolagen i elastynę","Głęboka warstwa tkanki tłuszczowej pod skórą właściwą"]
+  [1] ELIM p="Gdzie znajduje się Tkanka podskórna?" ok="Skóra" no=["Naskórek","Paznokcie"] why=""
+  [2] FUNC1 p="Jaką funkcję pełnią Gruczoły potowe?" ok="Termoregulacja i wydalanie toksyn" no=["Produkcja keratyny","Tworzenie pigmentu"]
+  [3] FUNC1 p="Co by się stało, gdyby Skóra właściwa utraciła elastyczność?" ok="Pojawią się zmarszczki i skóra straci napięcie" no=["Przerwą się połączenia nerwowe","Włosy przestaną rosnąć"]
+  [4] ELIM p="Który z przydatków skóry NIE wydziela substancji?" ok="Paznokcie" no=["Gruczoły potowe","Gruczoły łojowe"] why="Paznokcie to martwa keratyna — nie produkują sekretów, podczas gdy gruczoły potowe wydzielają pot, a gruczoły łojowe wydzielają sebum"
+  [5] WRITE p="Wpisz nazwę struktury, która produkuje sebum (łój):" answer="Gruczoły łojowe"
+
+=== LESSON id=149 ch=10 part=6B ===
+  [0] IDENTIFY w="Skóra właściwa" ok="Warstwa skóry zawierająca naczynia krwionośne, nerwy i gruczoły" no=["Zewnętrzna warstwa skóry zbudowana z keratynocytów","Warstwa podskórna bogatа w tkankę tłuszczową"]
+  [1] ELIM p="Gdzie znajdują się gruczoły łojowe?" ok="Gruczoły łojowe" no=["Skóra właściwa","Naskórek"] why=""
+  [2] FUNC1 p="Jaką funkcję pełni tkanka podskórna?" ok="Izolacja termiczna i magazynowanie energii" no=["Produkcja melaniny","Filtracja bakterii"]
+  [3] FUNC1 p="Co by się stało, gdyby gruczoły łojowe nie produkowały sebum?" ok="Skóra stałaby się sucha i wrażliwa" no=["Naskórek by się złuszczał szybciej","Włosy utraciłyby elastyczność"]
+  [4] ELIM p="Który element NIE stanowi części przydatków skóry?" ok="Naskórek" no=["Włosy","Paznokcie"] why="Naskórek to warstwa skóry, a nie przydatek"
+  [5] WRITE p="Wpisz nazwę warstwy skóry bogatej w naczynia krwionośne i nerwy" answer="Skóra właściwa"
+
+=== LESSON id=150 ch=10 part=7A ===
+  [0] IDENTIFY w="Gruczoły potowe" ok="struktura wydzielająca pot do regulacji temperatury ciała" no=["struktura produkująca sebum chroniące skórę"]
+  [1] ELIM p="Wskaż, gdzie znajdują się gruczoły potowe w strukturze skóry." ok="Skóra właściwa" no=["Gruczoły potowe","Gruczoły łojowe"] why=""
+  [2] IDENTIFY w="Gruczoły łojowe" ok="struktura produkująca sebum chroniące skórę" no=["struktura wydzielająca pot do regulacji temperatury ciała"]
+  [3] ELIM p="Gdzie lokalizują się gruczoły łojowe?" ok="Skóra właściwa" no=["Gruczoły potowe","Gruczoły łojowe"] why=""
+  [4] FUNC1 p="Jaką funkcję pełnią włosy?" ok="Ochrona termiczna i czuciowa" no=["Produkcja kolagenu","Filtracja bakterii"]
+  [5] FUNC1 p="Co gdyby gruczoły potowe nie działały prawidłowo?" ok="Przegrzanie organizmu" no=["Brak wydzielania sebum","Zaburzenia czucia"]
+  [6] ELIM p="Który element NIE wydziela substancji?" ok="Włosy" no=["Gruczoły potowe","Gruczoły łojowe"] why="Włosy są strukturami ochronnymi, ale nie grucołami wydzielniczymi."
+  [7] WRITE p="Wpisz nazwę gruczołów wydzielających sebum:" answer="Gruczoły łojowe"
+
+=== LESSON id=151 ch=10 part=7B ===
+  [0] IDENTIFY w="Gruczoły łojowe" ok="Gruczoły wydzielające sebum (tłusz) do pielęgnacji skóry i włosów" no=["Struktury wydzielające pot w celu chłodzenia organizmu"]
+  [1] ELIM p="Gdzie w ciele znajdują się paznokcie?" ok="Paznokcie" no=["Gruczoły łojowe","Włosy"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja tkanki podskórnej?" ok="Izolacja termiczna i magazynowanie energii" no=["Transport tlenu","Produkcja melaniny"]
+  [3] FUNC1 p="Co by się stało, gdyby naskórek był zbyt cienki?" ok="Utracimy ochronę przed patogenami i promieniowaniem UV" no=["Organizm nie mógłby się poruszać","Nie moglibyśmy czuć temperatury"]
+  [4] ELIM p="Która struktura NIE należy do warstw skóry?" ok="Włosy" no=["Naskórek","Skóra właściwa"] why="Włosy są przydatkami skóry, a nie jej warstwą"
+  [5] WRITE p="Wpisz nazwę struktury: wytworzenie na paznokciu powstające z martwych komórek keratyny." answer="Paznokcie"
+
+=== LESSON id=152 ch=10 part=8 ===
+  [0] IDENTIFY w="Naskórek" ok="Najbardziej zewnętrzna warstwa skóry" no=["Warstwa znajdująca się pod skórą właściwą","Tkanka gromadząca tłuszcz"]
+  [1] IDENTIFY w="Skóra właściwa" ok="Warstwa, w której znajdują się włosy i gruczoły potowe" no=["Najbardziej zewnętrzna warstwa skóry","Tkanka podskórna poniżej skóry właściwej"]
+  [2] IDENTIFY w="Tkanka podskórna" ok="Tkanka leżąca pod skórą właściwą, która gromadzi tłuszcz" no=["Warstwa znajdująca się na powierzchni ciała","Warstwa, w której znajdują się włosy"]
+  [3] ELIM p="Wskaż, gdzie na ciele znajduje się gruczoł potowy" ok="Gruczoły potowe" no=["Naskórek","Skóra właściwa"] why=""
+  [4] ELIM p="Wskaż gruczoł łojowy przy mieszku włosa" ok="Gruczoły łojowe" no=["Naskórek","Skóra właściwa"] why=""
+  [5] FUNC1 p="Jaka jest główna funkcja włosów?" ok="Regulacja temperatury ciała" no=["Produkcja sebum","Synteza witaminy D"]
+  [6] FUNC1 p="Co by się stało bez naskórka?" ok="Patogeny łatwo wnikałyby do organizmu" no=["Skóra byłaby bardziej elastyczna","Włosy nie wyrastałyby"]
+  [7] ELIM p="Która struktura NIE jest częścią żywej warstwy skóry?" ok="Naskórek (warstwy zewnętrzne)" no=["Skóra właściwa","Komórki w mieszku włosa"] why="Zewnętrzne warstwy naskórka to martwe komórki keratyny — nie są żywe"
+  [8] WRITE p="Jaka tkanka stanowi głęboką warstwę poniżej skóry właściwej i chroni narządy?" answer="Tkanka podskórna"
+
+=== LESSON id=153 ch=11 part=1A ===
+  [0] IDENTIFY w="Chłonka" ok="Bezbarwny płyn krążący w naczyniach limfatycznych" no=["Płyn transportujący składniki odżywcze","Czerwona ciecz krążąca w krwioobiegu"]
+  [1] ELIM p="Znajdź naczynia limfatyczne na sylwetce ciała" ok="Naczynia limfatyczne" no=["Chłonka","Węzły chłonne"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja chłonki?" ok="Transport białych krwinek i usuwanie odpadów" no=["Transport składników odżywczych","Dostarczanie tlenu"]
+  [3] IDENTIFY w="Węzły chłonne" ok="Małe struktury filtrujące chłonkę" no=["Struktury filtrujące krew","Organy produkujące hemoglobinę"]
+  [4] ELIM p="Znajdź węzły chłonne na sylwetce (szyja, pachy, pachwina)" ok="Węzły chłonne" no=["Chłonka","Śledziona"] why=""
+  [5] IDENTIFY w="Śledziona" ok="Organ filtrujący chłonkę i krew" no=["Organ produkujący insulinę","Organ magazynujący żółć"]
+  [6] FUNC1 p="Co by się stało, gdyby węzły chłonne nie działały?" ok="Brak odpornościowy — chłonka nie byłaby filtrowana" no=["Przepełnienie chłonką — nie doszłoby do oczyszczenia","Upośledzenie transportu tlenu"]
+  [7] WRITE p="Wpisz nazwę bezbarwnego płynu krążącego w naczyniach limfatycznych" answer="chłonka"
+
+=== LESSON id=154 ch=11 part=1B ===
+  [0] IDENTIFY w="Węzły chłonne" ok="Małe struktury filtrujące chłonkę" no=["Naczynia transportujące krew"]
+  [1] ELIM p="Gdzie znajdują się węzły chłonne?" ok="Węzły chłonne" no=["Śledziona","Grasica"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja węzłów chłonnych?" ok="Filtracja patogenów i produkcja limfocytów" no=["Transport tlenu w organizmie","Rozkład tłuszczy w jelitach"]
+  [3] IDENTIFY w="Śledziona" ok="Narząd filtrujący krew i produkujący limfocyty" no=["Gruczoł wydzielający hormony"]
+  [4] ELIM p="Gdzie znajduje się śledziona?" ok="Śledziona" no=["Węzły chłonne","Usta"] why=""
+  [5] FUNC1 p="Co by się stało, gdyby węzły chłonne nie działały prawidłowo?" ok="Chłonka nie byłaby filtrowana, patogeny mogłyby rozprzestrzeniać się w organizmie" no=["Temperatura ciała byłaby zbyt niska","Serce przestałoby się kurczyć"]
+  [6] FUNC1 p="Jaka jest rola śledziony?" ok="Filtracja krwi i niszczenie zużytych erytrocytów" no=["Transport chłonki do krwi","Produkcja kwasu żołądkowego"]
+  [7] WRITE p="Wpisz nazwę: Małe kanały transportujące chłonkę w całym ciele to..." answer="naczynia limfatyczne"
+
+=== LESSON id=155 ch=11 part=2A ===
+  [0] IDENTIFY w="Węzły chłonne" ok="Węzły chłonne" no=["Naczynia krwionośne"]
+  [1] ELIM p="Wskaż lokalizację węzłów chłonnych na sylwetce" ok="Węzły chłonne" no=["Śledziona","Grasica"] why=""
+  [2] FUNC1 p="Jaka jest funkcja węzłów chłonnych?" ok="Filtrowanie chłonki i eliminacja patogenów" no=["Transport tlenu w krwi","Magazynowanie glukozy"]
+  [3] IDENTIFY w="Śledziona" ok="Śledziona" no=["Trzustka"]
+  [4] FUNC1 p="Co by się stało, gdyby węzły chłonne nie funkcjonowały?" ok="Patogeny rozprzestrzeniałyby się szybciej" no=["Zwiększyłoby się magazynowanie tlenu","Spadłoby ciśnienie krwi"]
+  [5] ELIM p="Wskaż położenie śledziony na sylwetce" ok="Śledziona" no=["Węzły chłonne","Usta"] why=""
+  [6] FUNC1 p="Jaką kluczową funkcję pełni śledziona?" ok="Filtrowanie krwi i magazynowanie czerwonych krwinek" no=["Produkcja hormonów","Wchłanianie wody"]
+  [7] WRITE p="Wpisz nazwę małych organów limfatycznych rozproszczonych po całym ciele" answer="węzły chłonne"
+
+=== LESSON id=156 ch=11 part=2B ===
+  [0] IDENTIFY w="Węzły chłonne" ok="Małe grzbałki w naczyniach limfatycznych filtrujące chłonkę" no=["Narządy wydzielające hormon wzrostu"]
+  [1] ELIM p="Gdzie znajdują się węzły chłonne?" ok="Węzły chłonne" no=["Trzustka","Grasica"] why=""
+  [2] FUNC1 p="Jaką funkcję pełnią węzły chłonne?" ok="Filtrowanie patogenów z chłonki" no=["Produkcja insuliny","Transport tlenu do mięśni"]
+  [3] FUNC1 p="Co by się stało, gdyby węzły chłonne były uszkodzone?" ok="Opuchlizna i gromadzenie się zarazków" no=["Natychmiastowa śmierć","Nadmierna produkcja czerwonych krwinek"]
+  [4] ELIM p="Który organ NIE należy do układu limfatycznego?" ok="Trzustka" no=["Węzły chłonne","Śledziona"] why="Trzustka to organ trawienno-endokrynologiczny, nie limfatyczny."
+  [5] IDENTIFY w="Grasica" ok="Narząd produkujący limfocyty T w dzieciństwie" no=["Część żołądka filtrująca pokarmy"]
+  [6] FUNC1 p="Jaka jest główna funkcja grasicy?" ok="Dojrzewanie i szkolenie limfocytów T" no=["Wydzielanie soku żołądkowego","Magazynowanie glukozy"]
+  [7] ELIM p="Gdzie umiejscowiona jest grasica?" ok="Grasica" no=["Węzły chłonne","Trzustka"] why=""
+  [8] WRITE p="Wpisz nazwę: Narząd limfatyczny znajdujący się w lewej części jamy brzusznej, magazynujący krew." answer="Śledziona"
+
+=== LESSON id=157 ch=11 part=3A ===
+  [0] IDENTIFY w="Chłonka" ok="Bezbarwna ciecz transportująca białe krwinki" no=["Czerwona ciecz transportująca tlen"]
+  [1] ELIM p="Wskaż, gdzie znajdują się węzły chłonne" ok="Węzły chłonne" no=["Chłonka","Trzustka"] why=""
+  [2] FUNC1 p="Jaka jest główna rola węzłów chłonnych?" ok="Filtrowanie chłonki i łapanie patogenów" no=["Produkcja hormonów wzrostu","Transport tlenu do tkanek"]
+  [3] FUNC1 p="Co by się stało, gdyby naczynia limfatyczne były zablokowane?" ok="Obrzęk tkanek i zaburzenia odpornościowe" no=["Zwiększona produkcja czerwonych krwinek","Przyspieszony metabolizm"]
+  [4] ELIM p="Który z organów NIE należy do układu limfatycznego?" ok="Trzustka" no=["Śledziona","Grasica"] why="Trzustka to organ trawienny, nie limfatyczny"
+  [5] IDENTIFY w="Śledziona" ok="Narząd filtrujący krew i magazynujący komórki odpornościowe" no=["Gruczoł wydzielania wewnętrznego produkujący insulinę"]
+  [6] FUNC1 p="Jaka jest funkcja grasicy?" ok="Dojrzewanie limfocytów T w dzieciństwie" no=["Produkcja mleka","Neutralizowanie jadu bakteryjnego"]
+  [7] WRITE p="Wpisz nazwę bezbarwnej cieczy transportowanej przez naczynia limfatyczne" answer="Chłonka"
+
+=== LESSON id=158 ch=11 part=3B ===
+  [0] IDENTIFY w="Węzły chłonne" ok="Węzły chłonne" no=["Naczynia krwionośne"]
+  [1] ELIM p="Gdzie znajdują się węzły chłonne?" ok="Węzły chłonne" no=["Śledziona","Grasica"] why=""
+  [2] IDENTIFY w="Śledziona" ok="Śledziona" no=["Trzustka"]
+  [3] FUNC1 p="Jaką funkcję pełnią naczynia limfatyczne?" ok="Transport chłonki do węzłów chłonnych" no=["Produkcja czerwonych krwinek","Magazynowanie tlenu"]
+  [4] FUNC1 p="Co by się stało, gdyby węzły chłonne nie działały?" ok="Chłonka nie mogłaby być filtrowana, groziłoby zakażeniem" no=["Nie byłoby produkcji hemoglobiny","Ubyłaby zdolność do trawienia"]
+  [5] ELIM p="Który z tych organów NIE filtruje chłonki?" ok="Grasica" no=["Węzły chłonne","Śledziona"] why="Grasica produkuje limfocyty, ale nie filtruje chłonki."
+  [6] WRITE p="Wpisz nazwę cieczy transportowanej przez naczynia limfatyczne:" answer="Chłonka"
+
+=== LESSON id=159 ch=11 part=4A ===
+  [0] IDENTIFY w="Śledziona" ok="Największy organ limfatyczny filtrujący krew" no=["Organ produkujący insulinę i enzymy trawienne"]
+  [1] ELIM p="Gdzie znajduje się śledziana?" ok="Śledziona" no=["Grasica","Usta"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja grasicy?" ok="Produkcja limfocytów T i edukacja immunologiczna" no=["Produkcja hormonów steroidowych","Magazynowanie glukozy"]
+  [3] IDENTIFY w="Grasica" ok="Organ produkujący i edukujący limfocyty T" no=["Organ wydzielający enzymy trawienne"]
+  [4] FUNC1 p="Co by się stało, gdyby węzły chłonne nie działały prawidłowo?" ok="Patogeny przedostawałyby się do krwiobiegu bez filtracji" no=["Zwiększyłaby się produkcja red blood cells","Wątroba przejęłaby całkowicie funkcję filtracji"]
+  [5] ELIM p="Który organ NIE jest bezpośrednio narażony na patogeny z otoczenia?" ok="Śledziana" no=["Migdałki","Węzły chłonne szyjne"] why="Śledziana filtruje głównie krew, a nie łakę ustną ani powietrze z otoczenia"
+  [6] ELIM p="Gdzie zlokalizowane są migdałki?" ok="Migdałki" no=["Śledziona","Grasica"] why=""
+  [7] WRITE p="Wpisz nazwę: Małe naczynia transportujące chłonkę z tkanek do krwi." answer="Naczynia limfatyczne"
+
+=== LESSON id=160 ch=11 part=4B ===
+  [0] IDENTIFY w="Grasica" ok="Organ pierwotny układu limfatycznego, gdzie dojrzewają limfocyty T" no=["Organ filtrujący krew i chłonkę","Narząd magazynowania krwi i filtrowania"]
+  [1] ELIM p="Znajdź węzły chłonne na sylwetce ciała" ok="Węzły chłonne" no=["Grasica","Śledziona"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja migdałek?" ok="Ochrona przed patogenami wchodzącymi przez gardło" no=["Produkcja czerwonych krwinek","Filtrowanie krwi"]
+  [3] FUNC1 p="Co by się stało, gdyby naczynia limfatyczne nie działały?" ok="Chłonka gromadzi się w tkankach, pojawiają się obrzęki" no=["Krew nie mogłaby krążyć","Żołądek byłby sparaliżowany"]
+  [4] ELIM p="Który z tych organów NIE filtruje chłonki?" ok="Grasica" no=["Węzły chłonne","Śledziona"] why="Grasica to organ pierwotny; węzły chłonne i śledziana filtrują chłonkę i krew"
+  [5] WRITE p="Napisz nazwę małych organów filtrujących rozrzuconych po całym ciele" answer="Węzły chłonne"
+
+=== LESSON id=161 ch=11 part=5A ===
+  [0] IDENTIFY w="Śledziona" ok="Narząd limfatyczny leżący pod żebrami" no=["Gruczoł wydzielania wewnętrznego w mózgu"]
+  [1] ELIM p="Wskaż śledzienę na sylwetce ciała" ok="Żebra" no=["Śledziona","Grasica"] why=""
+  [2] FUNC1 p="Jaką funkcję pełni śledziana?" ok="Filtracja krwi i eliminacja zdegenerowanych krwinek" no=["Produkcja hormonu insuliny","Synteza mleka w okresie laktacji"]
+  [3] IDENTIFY w="Grasica" ok="Narząd limfatyczny położony za mostkiem u niemowląt" no=["Szpiczak pierwotny kości"]
+  [4] ELIM p="Wskaż grascę na sylwetce" ok="Grasica" no=["Śledziona","Nerka"] why=""
+  [5] FUNC1 p="Co by się stało, gdyby śledziana została usunięta?" ok="Słabsza ochrona przed infekcjami krwiopochodnych" no=["Natychmiastowa śmierć","Całkowita utrata zdolności ruchowych"]
+  [6] ELIM p="Który z narządów NIE uczestniczy w odpowiedzi immunologicznej?" ok="Nerka" no=["Śledziana","Grasica"] why="Nerka filtruje krew, ale jej rolą jest regulacja wody i elektrolitów, a nie odpowiedź immunologiczna"
+  [7] WRITE p="Wpisz nazwę: Narząd limfatyczny położony za mostkiem, aktywny w dzieciństwie, odpowiedzialny za edukację limfocytów T." answer="Grasica"
+
+=== LESSON id=162 ch=11 part=5B ===
+  [0] IDENTIFY w="Grasica" ok="Narząd limfatyczny aktywny głównie w dzieciństwie, odpowiedzialny za dojrzewanie limfocytów T" no=["Narząd wydzielania wewnętrznego produkujący insulinę","Narząd pokarmowy uczestniczący w trawieniu"]
+  [1] ELIM p="Wskaż węzły chłonne w pachwinach" ok="Węzły chłonne" no=["Grasica","Wątroba"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja śledziony?" ok="Filtrowanie krwi i niszczenie starych krwinek" no=["Wytwarzanie insuliny","Produkcja kwasu żołądkowego"]
+  [3] FUNC1 p="Co się dzieje, gdy grasica nie produkuje wystarczająco limfocytów T w dzieciństwie?" ok="Słaba odporność komórkowa od młodości" no=["Nadmierna produkcja czerwonych krwinek","Biegunka"]
+  [4] ELIM p="Który organ NIE jest bezpośrednio narządem limfatycznym?" ok="Wątroba" no=["Migdałki","Węzły chłonne"] why="Wątroba należy do układu pokarmowego, choć wspiera funkcje odpornościowe"
+  [5] IDENTIFY w="Migdałki" ok="Struktury znajdujące się w gardle bronią przed patogenami, część narządów limfatycznych" no=["Kość szczękowa tworzą strukturę twarzy","Mięśnie żujące uczestniczące w trawieniu"]
+  [6] WRITE p="Wpisz nazwę naczyń transportujących chłonkę przez organizm" answer="Naczynia limfatyczne"
+
+=== LESSON id=163 ch=11 part=6A ===
+  [0] IDENTIFY w="Węzły chłonne" ok="Małe struktury filtrujące chłonkę" no=["Naczynia transportujące tlenu"]
+  [1] ELIM p="Znajdź węzły chłonne na sylwetce" ok="Węzły chłonne" no=["Śledziona","Grasica"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja węzłów chłonnych?" ok="Filtracja patogenów z chłonki" no=["Produkcja białek osocza","Transport tlenu do tkanek"]
+  [3] IDENTIFY w="Śledziona" ok="Największy organ limfatyczny, filtruje krew" no=["Gruczoł wydzielający soki trawiące"]
+  [4] FUNC1 p="Co by się stało, gdyby węzły chłonne nie działały?" ok="Patogeny bez przeszkód dostałyby się do krwi" no=["Chłonka nie mogłaby się tworzyć","Krew nie transportowałaby kisłości"]
+  [5] ELIM p="Który organ NIE filtruje płyny ustrojowe bezpośrednio?" ok="Grasica" no=["Śledziona","Węzły chłonne"] why="Grasica pełni rolę produkcyjną (produkuje limfocyty T), a nie filtracyjną"
+  [6] IDENTIFY w="Migdałki" ok="Tkanka limfatyczna w gardle, pierwsza linia obrony" no=["Małe naczynia w jelitach"]
+  [7] WRITE p="Wpisz nazwę: Organ limfatyczny, który filtruje krew i magazynuje czerwone krwinki." answer="Śledziona"
+
+=== LESSON id=164 ch=11 part=6B ===
+  [0] IDENTIFY w="Węzły chłonne" ok="Struktury filtrujące chłonkę" no=["Naczynia transportujące krew"]
+  [1] ELIM p="Wskaż śledzienę na sylwetce ciała" ok="Śledziona" no=["Węzły chłonne","Naczynia limfatyczne"] why=""
+  [2] FUNC1 p="Jaką funkcję pełni grasica?" ok="Produkuje i dojrzewają limfocyty T" no=["Filtruje bakterie z chłonki","Przechowuje czerwone krwinki"]
+  [3] FUNC1 p="Co by się stało, gdyby węzły chłonne nie filtrowały chłonki?" ok="Patogeny przedostawałyby się bezpośrednio do krwi" no=["Chłonka nie byłaby produkowana","Limfocyty ubyłyby natychmiast"]
+  [4] ELIM p="Który organ NIE zawiera limfocytów T?" ok="Naczynia limfatyczne" no=["Grasica","Węzły chłonne","Migdałki"] why="Naczynia to drogi transportu, nie miejsca produkcji i selekcji limfocytów."
+  [5] WRITE p="Wpisz nazwę: Gruczoł zlokalizowany za mostkiem, który dojrzewają limfocyty T." answer="Grasica"
+
+=== LESSON id=165 ch=11 part=7A ===
+  [0] IDENTIFY w="Śledziona" ok="Śledziona to organ limfatyczny, który filtruje krew, magazynuje krwinki czerwone i uczestniczy w odpowiedzi immunologicznej" no=["Wątroba to gruczoł wydzielniczy odpowiedzialny za produkcję żółci i detoksykację"]
+  [1] ELIM p="Wskaż, gdzie znajduje się grasica" ok="Grasica" no=["Śledziona","Naczynia limfatyczne"] why=""
+  [2] FUNC1 p="Jaką funkcję pełnią węzły chłonne?" ok="Filtrowanie chłonki i produkcja limfocytów" no=["Produkcja insuliny","Magazynowanie tłuszczu"]
+  [3] FUNC1 p="Co by się stało bez węzłów chłonnych?" ok="Chłonka nie byłaby filtrowana" no=["Krew nie transportowałaby tlenu","Pęcherz nie mógłby się kurczyć"]
+  [4] ELIM p="Która struktura NIE filtruje chłonkę?" ok="Naczynia limfatyczne" no=["Węzły chłonne","Śledziona"] why="Naczynia limfatyczne transportują chłonkę, ale jej nie filtrują — to rola węzłów chłonnych i śledziony"
+  [5] IDENTIFY w="Migdałki" ok="Migdałki to narządy limfatyczne znajdujące się w gardle, bronią organizmu przed patogenami wchodzącymi przez nos i usta" no=["Gruczoły ślinowe to struktury wydzielające ślina do jamy ustnej"]
+  [6] FUNC1 p="Jaka jest główna funkcja śledziony?" ok="Filtrowanie krwi i magazynowanie krwinek czerwonych" no=["Produkcja hormonów","Trawienie pokarmu"]
+  [7] WRITE p="Wpisz nazwę: Małe naczynia transportujące chłonkę do węzłów chłonnych to __________" answer="naczynia limfatyczne"
+
+=== LESSON id=166 ch=11 part=7B ===
+  [0] IDENTIFY w="Węzły chłonne" ok="Struktury filtrujące chłonkę z patogenów i martwych komórek" no=["Naczynia transportujące chłonkę","Narządy produkujące limfocyty"]
+  [1] ELIM p="Wskaż lokalizację węzłów chłonnych w szyi" ok="Węzły chłonne" no=["Naczynia limfatyczne","Śledziona"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja grasicy w organizmie?" ok="Produkcja limfocytów T i edukacja immunologiczna" no=["Filtrowanie krwi z bakterii","Magazynowanie chłonki"]
+  [3] FUNC1 p="Jaki byłby skutek uszkodzenia węzłów chłonnych?" ok="Chłonka nie byłaby filtrowana, infekcje rozprzestrzeniałyby się szybciej" no=["Krew nie mogłaby krążyć","Śledziona przejęłaby całą funkcję filtracji"]
+  [4] ELIM p="Który organ NIE filtruje chłonkę?" ok="Naczynia limfatyczne" no=["Węzły chłonne","Śledziona"] why="Naczynia limfatyczne jedynie transportują chłonkę; filtrowanie odbywa się w węzłach i śledzionie"
+  [5] IDENTIFY w="Śledziona" ok="Organ filtrujący krew z martwych krwinek i patogenów" no=["Wątroba","Narząd magazynujący żelazo"]
+  [6] FUNC1 p="Jaka jest funkcja naczyń limfatycznych?" ok="Transport chłonki z tkanek do krwiobiegu" no=["Produkcja leukocytów","Magazynowanie przeciwciał"]
+  [7] WRITE p="Wpisz nazwę struktury transportującej chłonkę z tkanek" answer="Naczynia limfatyczne"
+
+=== LESSON id=167 ch=11 part=8 ===
+  [0] IDENTIFY w="Chłonka" ok="Bezbarwna ciecz tkanki łącznej" no=["Czerwona ciecz krwionośna"]
+  [1] IDENTIFY w="Naczynia limfatyczne" ok="Kanały przewodzące chłonkę" no=["Kanały przewodzące krew"]
+  [2] IDENTIFY w="Węzły chłonne" ok="Struktura filtrująca chłonkę" no=["Zespół mięśni obronnych"]
+  [3] IDENTIFY w="Śledziona" ok="Organ niszczący stare krwinki" no=["Gruczoł wydzielający słuję"]
+  [4] IDENTIFY w="Grasica" ok="Organ szkolący limfocyty T" no=["Struktura filtrująca krew"]
+  [5] IDENTIFY w="Migdałki" ok="Węzły chłonne w gardle" no=["Mięśnie żuchwy"]
+  [6] FUNC1 p="Co gdyby węzły chłonne nie działały?" ok="Chłonka nie byłaby filtrowana, patogeny się rozprzestrzeniały" no=["Krew zmieni kolor","Grasica powiększy się 10 razy"]
+  [7] WRITE p="Wpisz nazwę: Bezbarwna ciecz transportowana przez naczynia limfatyczne to..." answer="chłonka"
+
+=== LESSON id=168 ch=12 part=1A ===
+  [0] IDENTIFY w="Jajniki" ok="Jajniki" no=["Nerki"]
+  [1] ELIM p="Gdzie znajdują się jajniki?" ok="Macica" no=["Jajniki","Komórka jajowa"] why=""
+  [2] IDENTIFY w="Macica" ok="Macica" no=["Pęcherz moczowy"]
+  [3] FUNC1 p="Jaka jest główna funkcja jajników?" ok="Wytwarzanie komórek jajowych i hormonów" no=["Filtrowanie krwi","Magazynowanie moczu"]
+  [4] IDENTIFY w="Komórka jajowa" ok="Komórka jajowa" no=["Komórka nerwowa"]
+  [5] FUNC1 p="Co by się stało, gdyby jajniki nie wytwarzały komórek jajowych?" ok="Niemożność naturalnego poczęcia" no=["Bóle mięśni","Problemy z trawieniem"]
+  [6] WRITE p="Wpisz nazwę: organ, w którym rozwija się zarodek" answer="Macica"
+
+=== LESSON id=169 ch=12 part=1B ===
+  [0] IDENTIFY w="Plemniki" ok="Komórki rozrodcze męskie" no=["Komórki nerwowe"]
+  [1] ELIM p="Gdzie znajdują się jądra?" ok="Jądra" no=["Plemniki","Komórka jajowa"] why=""
+  [2] IDENTIFY w="Komórka jajowa" ok="Gamet żeński" no=["Hormon reprodukcyjny"]
+  [3] FUNC1 p="Jaka jest główna funkcja macicy?" ok="Rozwój zarodka" no=["Wytwarzanie hormonów","Filtrowanie krwi"]
+  [4] FUNC1 p="Co by się stało, gdyby plemniki nie mogły poruszać się?" ok="Brak zapłodnienia" no=["Brak menstruacji","Brak produkcji mleka"]
+  [5] WRITE p="Wpisz nazwę procesu, w którym plemnik łączy się z komórką jajową:" answer="zapłodnienie"
+
+=== LESSON id=170 ch=12 part=2A ===
+  [0] IDENTIFY w="Plemniki" ok="Męskie komórki rozrodu" no=["Estrogeny"]
+  [1] ELIM p="Gdzie znajdują się jądra?" ok="Jądra" no=["Plemniki","Jajniki"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja jąder?" ok="Produkcja plemników i testosteronu" no=["Kontrola pH krwi","Transport hormonów"]
+  [3] FUNC1 p="Co by się stało, gdyby jądra nie produkowały plemników?" ok="Zapłodnienie nie byłoby możliwe" no=["Macica uległaby atrofii","Kobieta nie miałaby miesiączki"]
+  [4] ELIM p="Który z tych organów NIE należy do układu rozrodczego?" ok="Pęcherzyk żółciowy" no=["Jajniki","Macica"] why="Pęcherzyk żółciowy należy do układu trawiennego."
+  [5] WRITE p="Wpisz nazwę: żeńskie komórki rozrodu" answer="Komórka jajowa"
+
+=== LESSON id=171 ch=12 part=2B ===
+  [0] IDENTIFY w="Plemniki" ok="Komórki rozrodcze męskie" no=["Komórki ochronne macicy"]
+  [1] ELIM p="Gdzie produkują się plemniki?" ok="Jądra" no=["Plemniki","Zapłodnienie"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja komórki jajowej?" ok="Nośnik materiału genetycznego żeńskiego" no=["Transport hormonów","Ochrona macicy"]
+  [3] FUNC1 p="Co się stanie, jeśli plemnik nie dotrze do komórki jajowej?" ok="Zapłodnienie nie nastąpi" no=["Zapłodnienie nastąpi później","Komórka jajowa pozostanie w macicy"]
+  [4] ELIM p="Który z tych procesów NIE jest etapem zapłodnienia?" ok="Transport jajnika do macicy" no=["Produkcja komórki jajowej","Połączenie plemnika z komórką jajową"] why="Komórka jajowa musi najpierw zostać wyprodukowana w jajniku, nie transportowana z jajnika."
+  [5] IDENTIFY w="Zapłodnienie" ok="Połączenie plemnika i komórki jajowej" no=["Ruch plemnika przez jajnik"]
+  [6] WRITE p="Wpisz nazwę procesu, w którym plemnik łączy się z komórką jajową." answer="Zapłodnienie"
+
+=== LESSON id=172 ch=12 part=3A ===
+  [0] IDENTIFY w="Jajniki" ok="Gruczoły rozrodcze u kobiet" no=["Przewody na plecach"]
+  [1] IDENTIFY w="Jądra" ok="Gruczoły rozrodcze u mężczyzn" no=["Kostki u dołu nogi"]
+  [2] ELIM p="Wskaż jajniki na sylwetce" ok="Miednica" no=["Jajniki","Jądra"] why=""
+  [3] ELIM p="Wskaż jądra na sylwetce" ok="Jądra" no=["Jajniki","Macica"] why=""
+  [4] FUNC1 p="Główną funkcją jajników jest:" ok="Produkcja komórek jajowych" no=["Wydalanie moczu","Transport krwi"]
+  [5] FUNC1 p="Główną funkcją jąder jest:" ok="Produkcja plemników" no=["Transport krwi","Trawienie pokarmu"]
+  [6] FUNC1 p="Co by się stało, gdyby jajniki przestały pracować?" ok="Brak komórek jajowych i niemożność zajścia w ciążę" no=["Brak śliny","Słaba kości"]
+  [7] WRITE p="Wpisz nazwę: Gruczoła rozrodcze u mężczyzn produkujące spermatozoidy to __________" answer="jądra"
+
+=== LESSON id=173 ch=12 part=3B ===
+  [0] IDENTIFY w="Jajniki" ok="Organy produkujące komórki jajowe" no=["Macica","Narząd przechowujący embrion"]
+  [1] ELIM p="Wskaż na sylwetce mężczyzny, gdzie znajdują się organy produkujące plemniki." ok="Jądra" no=["Jajniki","Macica"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja macicy?" ok="Przechowywanie i rozwój embrionu" no=["Produkcja hormonów","Transport plemników"]
+  [3] FUNC1 p="Co się dzieje, jeśli komórka jajowa nie zostanie zapłodniona?" ok="Opuszcza organizm w postaci miesiączki" no=["Natychmiast ginie","Czeka w macicy miesiącami"]
+  [4] ELIM p="Który NIE jest miejscem produkcji komórek rozrodczych?" ok="Macica" no=["Jajniki","Jądra"] why="Macica przechowuje embrion, ale nie produkuje ani jajeczek, ani plemników."
+  [5] IDENTIFY w="Zapłodnienie" ok="Moment połączenia plemnika z komórką jajową" no=["Podział komórkowy","Tworzenie się embrionu"]
+  [6] WRITE p="Wpisz nazwę organu męskiego produkującego plemniki." answer="Jądra"
+
+=== LESSON id=174 ch=12 part=4A ===
+  [0] IDENTIFY w="Jądra" ok="Struktury produkujące plemniki" no=["Struktury transportujące plemniki do cewki moczowej","Struktury magazynujące nasienie"]
+  [1] ELIM p="Wskaż jądra na sylwetce mężczyzny." ok="Jądra" no=["Plemniki","Komórka jajowa"] why=""
+  [2] FUNC1 p="Jaką funkcję pełnią jądra?" ok="Produkcja plemników i hormonu testosteronu" no=["Transport plemników do cewki moczowej","Magazynowanie nasienia"]
+  [3] IDENTIFY w="Plemniki" ok="Komórki rozrodcze męskie" no=["Hormony płciowe"]
+  [4] FUNC1 p="Co by się stało, gdyby jądra nie pracowały?" ok="Niemożność rozmnażania" no=["Nadmierna produkcja insuliny","Zaburzenia widzenia"]
+  [5] ELIM p="Który z poniższych nie jest produkowany w jądrach?" ok="Komórka jajowa" no=["Plemniki","Testosteron"] why="Komórka jajowa powstaje w jajnikach, nie w jądrach."
+  [6] WRITE p="Wpisz nazwę męskiej komórki rozrodczej." answer="plemnik"
+
+=== LESSON id=175 ch=12 part=4B ===
+  [0] IDENTIFY w="Plemniki" ok="Męskie komórki rozrodu" no=["Hormony płciowe"]
+  [1] ELIM p="Wskaż jądra na sylwetce ciała" ok="Jądra" no=["Plemniki","Macica"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja jąder?" ok="Produkcja plemników i hormonów" no=["Magazynowanie energii","Filtrowanie krwi"]
+  [3] FUNC1 p="Co gdyby jądra nie produkowały plemników?" ok="Nie byłoby zapłodnienia" no=["Kobieta nie mogłaby urodzić dziecka","Mężczyzna straciłby siłę mięśni"]
+  [4] ELIM p="Który z organów NIE uczestniczy bezpośrednio w produkcji gamet?" ok="Macica" no=["Jądra","Jajniki"] why="Macica jest narządem ciąży, nie produkcji komórek rozrodu"
+  [5] WRITE p="Wpisz nazwę: męskie komórki rozrodu to..." answer="plemniki"
+
+=== LESSON id=176 ch=12 part=5A ===
+  [0] IDENTIFY w="Jądra" ok="Gonady męskie produkujące plemniki" no=["Węzły limfatyczne w jamie brzusznej"]
+  [1] ELIM p="Gdzie znajdują się jądra?" ok="Jądra" no=["Plemniki","Jajniki"] why=""
+  [2] FUNC1 p="Główna funkcja jąder to:" ok="Produkcja plemników i testosteronu" no=["Przepompowywanie krwi","Trawienie pokarmu"]
+  [3] IDENTIFY w="Plemniki" ok="Gamet męski niosący materiał genetyczny" no=["Komórki śródbłonka macicy"]
+  [4] FUNC1 p="Co by się stało, gdyby jądra nie produkowały plemników?" ok="Niemożność zapłodnienia" no=["Zaburzenia trawienia","Zawał serca"]
+  [5] ELIM p="Który z tych elementów NIE jest częścią plemnika?" ok="Jądro komórkowe macicy" no=["Głowica","Mitochondria"] why="Jądro macicy jest organem, nie strukturą plemnika"
+  [6] WRITE p="Wpisz nazwę: Męski gamet zawierający 23 chromosomy to _______." answer="plemnik"
+
+=== LESSON id=177 ch=12 part=5B ===
+  [0] IDENTIFY w="Jądra" ok="struktury produkujące plemniki i testosteron" no=["organ filtrujący krew","gruczoł magazynujący węglowodany"]
+  [1] ELIM p="Gdzie znajdują się plemniki w ciele mężczyzny? Dotknij właściwe miejsce." ok="Jądra" no=["Jajniki","Macica"] why=""
+  [2] FUNC1 p="Jaka jest główna funkcja jąder?" ok="Produkcja hormonu testosteronu i plemników" no=["Magazynowanie węglowodanów","Filtracja krwi"]
+  [3] FUNC1 p="Co by się stało, gdyby jądra nie produkowały plemników?" ok="Reprodukcja byłaby niemożliwa" no=["Kobieta nie mogłaby zajść w ciążę","Macica by zanikła"]
+  [4] ELIM p="Który z wymienionych elementów NIE jest komórką rozrodczą?" ok="Komórka nerwowa" no=["Plemnik","Komórka jajowa"] why="Komórka nerwowa pełni funkcje komunikacyjne, nie rozrodcze"
+  [5] WRITE p="Wpisz nazwę procesu, w którym plemnik łączy się z komórką jajową." answer="Zapłodnienie"
+
+=== LESSON id=178 ch=12 part=6A ===
+  [0] IDENTIFY w="Zapłodnienie" ok="Połączenie jądra plemnika z komórką jajową" no=["Wyprodukowanie komórki jajowej w jajniku"]
+  [1] ELIM p="Wskaż na sylwetce, gdzie dochodzi do zapłodnienia" ok="Jajniki" no=["Zapłodnienie","Macica"] why=""
+  [2] FUNC1 p="Co gdyby zapłodnienie nie doszło do skutku? Komórka jajowa:" ok="Ulegnie rozpadowi i opuści organizm" no=["Zostaje w macicy na zawsze","Powróci do jajnika"]
+  [3] FUNC1 p="Wybierz funkcję macicy" ok="Utrzymanie i odżywianie rozwijającego się embrionu" no=["Wytwarzanie hormonów","Transport plemników"]
+  [4] ELIM p="Który element NIE bierze udziału bezpośrednio w zapłodzeniu?" ok="Macica" no=["Jajnik","Jądra"] why="Macica przyjmuje zygotę po zapłodzeniu, ale samo zapłodnienie zachodzi w jajowodzie"
+  [5] IDENTIFY w="Komórka jajowa" ok="Zawiera połowę chromosomów człowieka" no=["Jest najmniejszą komórką w organizmie"]
+  [6] WRITE p="Wpisz nazwę: Proces połączenia się genetycznego materiału plemnika i komórki jajowej to __________." answer="Zapłodnienie"
+
+=== LESSON id=179 ch=12 part=6B ===
+  [0] IDENTIFY w="Jądra" ok="Narząd wytwarzający plemniki" no=["Narząd wytwarzający komórki jajowe"]
+  [1] ELIM p="Wskaż jajniki na sylwetce ciała" ok="Jajniki" no=["Jądra","Macica"] why=""
+  [2] FUNC1 p="Jaką funkcję pełnią plemniki?" ok="Transportują materiał genetyczny ojca" no=["Magazynują energię dla zygoty","Wydzielają hormon progesteronu"]
+  [3] FUNC1 p="Co by było, gdyby zapłodnienie nie nastąpiło?" ok="Komórka jajowa ulegnie rozpadowi w ciągu 24 godzin" no=["Pozostanie w jajniku na zawsze","Przemiata się w plemnik"]
+  [4] ELIM p="Która nie jest gametą?" ok="Macica" no=["Plemnik","Komórka jajowa"] why="Macica to narząd, nie komórka rozrodcza"
+  [5] WRITE p="Wpisz nazwę: Proces połączenia plemnika z komórką jajową" answer="Zapłodnienie"
+
+=== LESSON id=180 ch=12 part=7A ===
+  [0] IDENTIFY w="Zapłodnienie" ok="Połączenie się plemnika i komórki jajowej" no=["Wydzielanie hormonów przez jajniki"]
+  [1] ELIM p="Wskaż, gdzie dochodzi do zapłodnienia" ok="Jajniki" no=["Zapłodnienie","Macica"] why=""
+  [2] FUNC1 p="Jaką funkcję pełni zapłodnienie?" ok="Łączenie materiału genetycznego obojga rodziców" no=["Wydzielanie progesteronu","Transport plemników do macicy"]
+  [3] FUNC1 p="Co by się stało, gdyby plemniki nie mogły się połączyć z komórką jajową?" ok="Nie doszłoby do zapłodnienia i ciąży" no=["Komórka jajowa zostałaby wydalona","Zamiast tego utworzyłaby się tylko macica"]
+  [4] ELIM p="Które z tych pojęć NIE jest gametą?" ok="Macica" no=["Plemnik","Komórka jajowa"] why="Macica jest narządem, a nie komórką płciową"
+  [5] WRITE p="Wpisz nazwę procesu, w którym plemnik łączy się z komórką jajową." answer="zapłodnienie"
+
+=== LESSON id=181 ch=12 part=7B ===
+  [0] IDENTIFY w="Zapłodnienie" ok="Połączenie jądra komórki jajowej z jądrem plemnika" no=["Produkcja hormonów w jajnikach"]
+  [1] ELIM p="Gdzie dochodzi do zapłodnienia?" ok="Jajniki" no=["Zapłodnienie","Macica"] why=""
+  [2] FUNC1 p="Jaką rolę pełnią jajniki?" ok="Produkcja komórek jajowych i hormonów" no=["Transport gamet","Magazynowanie plemników"]
+  [3] FUNC1 p="Co by się stało, gdyby macica nie miała prawidłowej budowy?" ok="Zygota nie mogła by się zagnieździć i rozwijać" no=["Zapłodnienie byłoby niemożliwe","Wszystkie plemniki by gubiły drogę"]
+  [4] ELIM p="Który element NIE jest gametą?" ok="Macica" no=["Komórka jajowa","Plemnik"] why="Macica to organ — narząd rozrodczy, a nie reprodukcyjna komórka płciowa"
+  [5] WRITE p="Wpisz nazwę połączenia jądra plemnika z komórką jajową." answer="Zapłodnienie"
+
+=== LESSON id=182 ch=12 part=8 ===
+  [0] IDENTIFY w="Jajniki" ok="Żeńskie gruczoły płciowe produkujące komórki jajowe" no=["Narządy filtrujące krew i wytwarzające mocz"]
+  [1] IDENTIFY w="Jądra" ok="Męskie gruczoły płciowe produkujące plemniki" no=["Gruczoły wydzielające pot na powierzchni skóry"]
+  [2] ELIM p="Wskaż macicę na sylwetce" ok="Macica" no=["Jajniki","Jądra"] why=""
+  [3] FUNC1 p="Jaka jest funkcja plemników?" ok="Dotarcie do komórki jajowej i jej zapłodnienie" no=["Transport komórek jajowych","Produkcja hormonów"]
+  [4] FUNC1 p="Co by się stało, gdyby jajniki nie produkowały komórek jajowych?" ok="Niemożliwe byłoby zapłodnienie i ciąża" no=["Zwiększyłaby się produkcja plemników","Macica byłaby niepotrzebna"]
+  [5] ELIM p="Który organ NIE bierze bezpośredniego udziału w zapłodnieniu?" ok="Nerki" no=["Jajniki","Jądra","Macica"] why="Nerki są częścią układu moczowego, a nie rozrodczego"
+  [6] WRITE p="Wpisz nazwę: Komórka reprodukcyjna wytwarzana w jądrach __________" answer="plemniki"

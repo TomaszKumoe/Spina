@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ranks</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:#080308; font-family:'Plus Jakarta Sans',sans-serif; display:flex; justify-content:center; height:100vh; overflow:hidden; }
+.screen { width:390px; height:100vh; background:#0F0508; display:flex; flex-direction:column; overflow:hidden; }
+.topbar { padding:52px 18px 12px; display:flex; align-items:center; justify-content:space-between; }
+.topbar-title { font-size:20px; font-weight:900; color:#F0E6D0; }
+.scroll { flex:1; overflow-y:auto; padding:0 12px 20px; }
+.scroll::-webkit-scrollbar { display:none; }
+.pills { display:flex; gap:6px; overflow-x:auto; padding-bottom:4px; margin-bottom:10px; }
+.pills::-webkit-scrollbar { display:none; }
+.col-nav { background:#0F0508; border-top:1px solid #2a1020; display:flex; padding:10px 0 24px; }
+.nav-item { flex:1; display:flex; flex-direction:column; align-items:center; gap:3px; cursor:pointer; }
+.nl { font-size:9px; font-weight:700; }
+</style>
+</head>
+<body>
+<div class="screen">
+  <div class="topbar">
+    <div class="topbar-title">Ranks</div>
+    <div id="league-pill"></div>
+  </div>
+  <div class="scroll">
+    <div class="pills" id="pills"></div>
+    <div id="body"></div>
+  </div>
+  <div class="col-nav" id="nav"></div>
+</div>
+
+<script>
+// ── Dane ────────────────────────────────────────────────────────────────────────
+// minXp: próg XP potrzebny do osiągnięcia ligi
+const LEAGUES = [
+  { id:"cell",   name:"Cell",   minXp:0,    color:"#00cc55", dim:"#0a4a22", bg:"#020e08", border:"#0a5a28" },
+  { id:"tissue", name:"Tissue", minXp:300,  color:"#4a9ee8", dim:"#1a3a60", bg:"#050e1e", border:"#1a4a80" },
+  { id:"organ",  name:"Organ",  minXp:800,  color:"#c070ff", dim:"#4a1a80", bg:"#0e0520", border:"#5a20a0" },
+  { id:"system", name:"System", minXp:1500, color:"#ffcc00", dim:"#7a5a00", bg:"#181200", border:"#806000" },
+  { id:"genome", name:"Genome", minXp:3000, color:"#cc2200", dim:"#7a2008", bg:"#180600", border:"#882010" },
+];
+
+// Tylko 3 graczy — dodaj więcej żeby zobaczyć listę pod podium
+const PLAYERS = [
+  { pos:1, name:"Emma",        iso:"cn", xp:420 },
+  { pos:2, name:"James",       iso:"gb", xp:310 },
+  { pos:3, name:"Dr. Student", iso:"pl", xp:270, isMe:true },
+];
+
+const ME = PLAYERS.find(p => p.isMe);
+
+const MEDAL = [
+  { fill:"#F0A500", text:"#1a1000", glow:"#F0A50088" },
+  { fill:"#C8D8E8", text:"#1a1a2a", glow:"#C8D8E888" },
+  { fill:"#CD7F32", text:"#fff",    glow:"#CD7F3288" },
+];
+
+// ── Pomocnicze ──────────────────────────────────────────────────────────────────
+function leagueForXp(xp) {
+  let r = LEAGUES[0];
+  for (const l of LEAGUES) { if (xp >= l.minXp) r = l; }
+  return r;
+}
+
+function FLAG(iso) {
+  const map = {
+    gb:[0x1F1EC,0x1F1E7], pl:[0x1F1F5,0x1F1F1], de:[0x1F1E9,0x1F1EA],
+    es:[0x1F1EA,0x1F1F8], fr:[0x1F1EB,0x1F1F7], jp:[0x1F1EF,0x1F1F5],
+    br:[0x1F1E7,0x1F1F7], cn:[0x1F1E8,0x1F1F3], ng:[0x1F1F3,0x1F1EC],
+    in:[0x1F1EE,0x1F1F3], kr:[0x1F1F0,0x1F1F7], ma:[0x1F1F2,0x1F1E6],
+    us:[0x1F1FA,0x1F1F8], cz:[0x1F1E8,0x1F1FF], sk:[0x1F1F8,0x1F1F0],
+    ua:[0x1F1FA,0x1F1E6], it:[0x1F1EE,0x1F1F9], pt:[0x1F1F5,0x1F1F9],
+    nl:[0x1F1F3,0x1F1F1], se:[0x1F1F8,0x1F1EA], tr:[0x1F1F9,0x1F1F7],
+    au:[0x1F1E6,0x1F1FA], mx:[0x1F1F2,0x1F1FD],
+  };
+  const cp = map[iso];
+  if (!cp) return '🌐';
+  return String.fromCodePoint(cp[0]) + String.fromCodePoint(cp[1]);
+}
+
+function lsvg(id, col, sz=20) {
+  const w = 2.2;
+  if (id==="cell")   return `<svg width="${sz}" height="${sz}" viewBox="0 0 48 48" fill="none"><path d="M26 5C34 4 44 11 44 22C44 34 37 45 25 44C13 43 4 35 5 23C6 11 14 6 26 5Z" stroke="${col}" stroke-width="${w}"/><path d="M20 16C25 14 33 17 33 23C33 29 28 33 22 32C16 31 13 27 14 21C15 17 17 17 20 16Z" stroke="${col}" stroke-width="${w*0.85}" fill="none"/><circle cx="23" cy="24" r="2.5" fill="${col}"/></svg>`;
+  if (id==="tissue") return `<svg width="${sz}" height="${sz}" viewBox="0 0 48 48" fill="none"><rect x="4" y="4" width="40" height="40" rx="8" stroke="${col}" stroke-width="${w}"/><line x1="4" y1="18" x2="44" y2="18" stroke="${col}" stroke-width="${w*0.6}"/><line x1="4" y1="30" x2="44" y2="30" stroke="${col}" stroke-width="${w*0.6}"/><line x1="18" y1="4" x2="18" y2="44" stroke="${col}" stroke-width="${w*0.6}"/><line x1="30" y1="4" x2="30" y2="44" stroke="${col}" stroke-width="${w*0.6}"/></svg>`;
+  if (id==="organ")  return `<svg width="${sz}" height="${sz}" viewBox="0 0 48 48" fill="none"><path d="M24 40C24 40 8 28 8 17C8 11 13 7 18 7C21 7 23 9 24 11C25 9 27 7 30 7C35 7 40 11 40 17C40 28 24 40 24 40Z" stroke="${col}" stroke-width="${w}" stroke-linejoin="round"/></svg>`;
+  if (id==="system") return `<svg width="${sz}" height="${sz}" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="5" fill="${col}"/><circle cx="8" cy="12" r="3.5" stroke="${col}" stroke-width="${w}"/><circle cx="40" cy="12" r="3.5" stroke="${col}" stroke-width="${w}"/><circle cx="8" cy="36" r="3.5" stroke="${col}" stroke-width="${w}"/><circle cx="40" cy="36" r="3.5" stroke="${col}" stroke-width="${w}"/><line x1="11" y1="13" x2="20" y2="21" stroke="${col}" stroke-width="${w*0.75}"/><line x1="37" y1="13" x2="28" y2="21" stroke="${col}" stroke-width="${w*0.75}"/><line x1="11" y1="35" x2="20" y2="27" stroke="${col}" stroke-width="${w*0.75}"/><line x1="37" y1="35" x2="28" y2="27" stroke="${col}" stroke-width="${w*0.75}"/></svg>`;
+  if (id==="genome") return `<svg width="${sz}" height="${sz}" viewBox="0 0 48 48" fill="none"><path d="M16 8C16 8 20 14 24 14C28 14 32 8 32 8" stroke="${col}" stroke-width="${w}" stroke-linecap="round"/><path d="M16 40C16 40 20 34 24 34C28 34 32 40 32 40" stroke="${col}" stroke-width="${w}" stroke-linecap="round"/><path d="M16 24C20 24 20 18 24 18C28 18 28 24 32 24" stroke="${col}" stroke-width="${w}" stroke-linecap="round"/><path d="M16 24C20 24 20 30 24 30C28 30 28 24 32 24" stroke="${col}" stroke-width="${w}" stroke-linecap="round"/><line x1="16" y1="8" x2="16" y2="40" stroke="${col}" stroke-width="${w*0.5}" stroke-dasharray="2 3"/><line x1="32" y1="8" x2="32" y2="40" stroke="${col}" stroke-width="${w*0.5}" stroke-dasharray="2 3"/></svg>`;
+}
+
+// ── Bloki UI ────────────────────────────────────────────────────────────────────
+function hdr(l) {
+  return `<div style="background:${l.color};border-radius:16px;padding:12px 16px;margin-bottom:10px;display:flex;align-items:center;gap:10px;">
+    <div style="width:38px;height:38px;border-radius:50%;background:rgba(0,0,0,0.2);display:flex;align-items:center;justify-content:center;">${lsvg(l.id,'#fff',22)}</div>
+    <div style="flex:1">
+      <div style="font-size:15px;font-weight:900;color:#fff">${l.name} League</div>
+      <div style="font-size:10px;color:rgba(255,255,255,0.65)">od ${l.minXp} XP · zbieraj punkty żeby awansować</div>
+    </div>
+    <div style="text-align:right">
+      <div style="font-size:13px;font-weight:900;color:#fff">${ME.xp} XP</div>
+      <div style="font-size:8px;color:rgba(255,255,255,0.55);text-transform:uppercase;letter-spacing:0.08em">Twoje XP</div>
+    </div>
+  </div>`;
+}
+
+function buildPodium(l) {
+  const n = PLAYERS.length;
+  if (n === 0) return '';
+
+  // 3 lub więcej → pełne podium
+  if (n >= 3) {
+    const top3 = PLAYERS.slice(0, 3);
+    const order = [
+      { p:top3[1], m:MEDAL[1], h:110, sz:54, num:2 },
+      { p:top3[0], m:MEDAL[0], h:150, sz:64, num:1, crown:true },
+      { p:top3[2], m:MEDAL[2], h:84,  sz:48, num:3 },
+    ];
+    return `<div style="background:#160a10;border:1px solid #2a1020;border-radius:20px;
+        padding:16px 10px 0;overflow:hidden;
+        display:flex;align-items:flex-end;justify-content:center;gap:4px;">
+      ${order.map(({p,m,h,sz,num,crown}) => `
+        <div style="flex:${num===1?'1.2':'1'};display:flex;flex-direction:column;align-items:center;position:relative;">
+          ${crown ? '<div style="font-size:18px;text-align:center;margin-bottom:4px">👑</div>' : '<div style="height:28px"></div>'}
+          <div style="width:${sz}px;height:${sz}px;border-radius:50%;
+            background:rgba(0,0,0,0.35);
+            outline:3px solid ${l.color};outline-offset:3px;
+            box-shadow:0 0 ${num===1?20:12}px ${l.color}99,0 0 ${num===1?40:22}px ${l.color}44;
+            display:flex;align-items:center;justify-content:center;
+            font-size:${num===1?30:24}px;line-height:1;
+            position:relative;z-index:2;margin-bottom:6px;">
+            ${FLAG(p.iso)}
+          </div>
+          <div style="font-size:${num===1?12:11}px;font-weight:900;color:#F0E6D0;text-align:center;margin-bottom:2px;">${p.name}</div>
+          <div style="font-size:11px;font-weight:900;color:${l.color};margin-bottom:6px;">${p.xp} XP</div>
+          <div style="width:100%;height:${h}px;border-radius:10px 10px 0 0;
+            background:linear-gradient(to bottom,${l.color}cc 0%,${l.color}33 25%,${m.fill} 100%);
+            border-top:3px solid ${l.color};
+            box-shadow:inset 0 0 20px ${l.color}22;
+            display:flex;align-items:center;justify-content:center;
+            font-size:${num===1?42:30}px;font-weight:900;
+            color:${m.text};text-shadow:0 2px 8px rgba(0,0,0,0.5);">
+            ${num}
+          </div>
+        </div>`).join('')}
+    </div>`;
+  }
+
+  // 1–2 graczy → tylko 1. miejsce na środku
+  const p = PLAYERS[0];
+  const m = MEDAL[0];
+  return `<div style="background:#160a10;border:1px solid #2a1020;border-radius:20px;
+      padding:16px 10px 0;overflow:hidden;
+      display:flex;align-items:flex-end;justify-content:center;gap:4px;">
+    <div style="flex:1.2;display:flex;flex-direction:column;align-items:center;position:relative;">
+      <div style="font-size:18px;text-align:center;margin-bottom:4px">👑</div>
+      <div style="width:72px;height:72px;border-radius:50%;
+        background:rgba(0,0,0,0.35);
+        outline:3px solid ${l.color};outline-offset:3px;
+        box-shadow:0 0 20px ${l.color}99,0 0 40px ${l.color}44;
+        display:flex;align-items:center;justify-content:center;
+        font-size:36px;line-height:1;
+        position:relative;z-index:2;margin-bottom:6px;">
+        ${FLAG(p.iso)}
+      </div>
+      <div style="font-size:12px;font-weight:900;color:#F0E6D0;text-align:center;margin-bottom:2px;">${p.name}</div>
+      <div style="font-size:11px;font-weight:900;color:${l.color};margin-bottom:6px;">${p.xp} XP</div>
+      <div style="width:100%;height:150px;border-radius:10px 10px 0 0;
+        background:linear-gradient(to bottom,${l.color}cc 0%,${l.color}33 25%,${m.fill} 100%);
+        border-top:3px solid ${l.color};
+        box-shadow:inset 0 0 20px ${l.color}22;
+        display:flex;align-items:center;justify-content:center;
+        font-size:42px;font-weight:900;
+        color:${m.text};text-shadow:0 2px 8px rgba(0,0,0,0.5);">
+        1
+      </div>
+    </div>
+  </div>`;
+}
+
+function buildList(l) {
+  // Podium zajmuje top 3 (lub top 1 jeśli <3 graczy)
+  const startIdx = PLAYERS.length >= 3 ? 3 : 1;
+  const rest = PLAYERS.slice(startIdx);
+  if (rest.length === 0) return '';
+
+  return `<div style="border-radius:16px;overflow:hidden;border:1px solid #2a1020;margin-top:10px;">
+    ${rest.map((p, i) => {
+      const pL      = leagueForXp(p.xp);
+      const zone    = pL.color;
+      const rowBg   = p.isMe ? '#1a0a28' : pL.bg;
+      const rankCol = pL.color;
+      const nameCol = p.isMe ? '#c090f0' : pL === LEAGUES[0] ? '#9a7080' : '#F0E6D0';
+      const xpCol   = pL.color;
+      const arrow   = pL !== LEAGUES[0]
+        ? `<div style="background:${pL.color};color:#000;border-radius:5px;padding:2px 7px;font-size:9px;font-weight:800">▲</div>`
+        : `<div style="width:26px"></div>`;
+
+      return `<div style="display:flex;align-items:center;gap:12px;padding:13px 16px;
+          background:${rowBg};border-left:3px solid ${zone};
+          ${i > 0 ? 'border-top:1px solid #1a0e14' : ''}">
+        <div style="font-size:14px;font-weight:900;width:22px;text-align:center;color:${rankCol};flex-shrink:0">${p.pos}</div>
+        <div style="font-size:26px;flex-shrink:0;line-height:1">${FLAG(p.iso)}</div>
+        <div style="flex:1;font-size:14px;font-weight:${p.isMe || pL !== LEAGUES[0] ? 800 : 600};color:${nameCol}">${p.name}</div>
+        <div style="font-size:14px;font-weight:900;color:${xpCol}">${p.xp}</div>
+        ${arrow}
+      </div>`;
+    }).join('')}
+  </div>`;
+}
+
+function buildPills(CL) {
+  document.getElementById('pills').innerHTML = LEAGUES.map(l => `
+    <div onclick="sw('${l.id}')" style="flex-shrink:0;padding:6px 12px;border-radius:100px;cursor:pointer;
+      background:${l.id===CL.id ? l.color : '#1e1018'};
+      border:2px solid ${l.id===CL.id ? l.color : '#2a1020'};
+      font-size:12px;font-weight:800;
+      color:${l.id===CL.id ? '#fff' : '#7a6070'};
+      display:flex;align-items:center;gap:5px;">
+      ${lsvg(l.id, l.id===CL.id ? '#fff' : '#7a6070', 15)} ${l.name}
+    </div>`).join('');
+}
+
+function buildLeaguePill(CL) {
+  document.getElementById('league-pill').innerHTML =
+    `<div style="display:flex;align-items:center;gap:6px;border:1.5px solid ${CL.color};
+      border-radius:20px;padding:5px 12px;">
+      ${lsvg(CL.id, CL.color, 14)}
+      <span style="font-size:12px;font-weight:800;color:${CL.color}">${CL.name}</span>
+    </div>`;
+}
+
+function buildNav() {
+  document.getElementById('nav').innerHTML = `
+    <div class="nav-item"><svg width="22" height="22" viewBox="0 0 26 26" fill="none"><path d="M3 11L13 3L23 11V22H17V16H9V22H3V11Z" fill="#2a1020"/></svg><span class="nl" style="color:#2a1020">Home</span></div>
+    <div class="nav-item"><svg width="22" height="22" viewBox="0 0 26 26" fill="none"><polygon points="13,2 16,10 24,10 18,15 20,23 13,18 6,23 8,15 2,10 10,10" fill="#2a1020"/></svg><span class="nl" style="color:#2a1020">Practice</span></div>
+    <div class="nav-item"><svg width="22" height="22" viewBox="0 0 26 26" fill="none"><rect x="3" y="14" width="6" height="10" rx="2" fill="#F0A500"/><rect x="10" y="9" width="6" height="15" rx="2" fill="#F0A500"/><rect x="17" y="4" width="6" height="20" rx="2" fill="#F0A500"/></svg><span class="nl" style="color:#F0A500">Ranks</span></div>
+    <div class="nav-item"><svg width="22" height="22" viewBox="0 0 26 26" fill="none"><circle cx="13" cy="13" r="10" fill="#2a1020"/><rect x="12" y="6" width="2" height="14" rx="1" fill="#0F0508"/><rect x="6" y="12" width="14" height="2" rx="1" fill="#0F0508"/></svg><span class="nl" style="color:#2a1020">Plus</span></div>
+    <div class="nav-item"><svg width="22" height="22" viewBox="0 0 26 26" fill="none"><circle cx="13" cy="9" r="5" fill="#2a1020"/><path d="M4 23C4 18 8 15 13 15C18 15 22 18 22 23" stroke="#2a1020" stroke-width="2.5" stroke-linecap="round"/></svg><span class="nl" style="color:#2a1020">Profile</span></div>`;
+}
+
+let CL = LEAGUES.find(l => l.id === "cell");
+
+function buildAll() {
+  buildPills(CL);
+  buildLeaguePill(CL);
+  document.getElementById('body').innerHTML = hdr(CL) + buildPodium(CL) + buildList(CL);
+  buildNav();
+}
+
+function sw(id) { CL = LEAGUES.find(l => l.id === id); buildAll(); }
+buildAll();
+</script>
+</body>
+</html>

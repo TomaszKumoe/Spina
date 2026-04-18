@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><title>Flaticon ID Finder</title></head>
+<body>
+<div id="status">Starting...</div>
+<div id="log" style="font-family:monospace;font-size:11px;white-space:pre;max-height:500px;overflow:auto;border:1px solid #ccc;padding:8px"></div>
+<script>
+// English search terms for each Polish concept (ASCII key → search term)
+const SEARCH_MAP = {
+  'Mozg':          'brain',
+  'Mozdzek':       'cerebellum',
+  'Przysadka':     'pituitary gland',
+  'Czaszka':       'skull',
+  'Oko':           'eye',
+  'Ucho':          'ear',
+  'Nos':           'nose',
+  'Usta':          'mouth',
+  'Jezyk':         'tongue',
+  'Siatkowka':     'retina',
+  'Receptory':     'nerve receptor',
+  'Slinianki':     'salivary gland',
+  'Krtan':         'larynx',
+  'Tarczyca':      'thyroid',
+  'Migdalki':      'tonsils',
+  'Tchawica':      'trachea',
+  'Przelyk':       'esophagus',
+  'Wezly_chlonne': 'lymph node',
+  'Serce':         'heart organ',
+  'Miesien_sercowy':'cardiac muscle',
+  'Pluca':         'lungs',
+  'Pecherzyki_plucne':'alveoli',
+  'Oskrzela':      'bronchi',
+  'Przepona':      'diaphragm',
+  'Zebra':         'ribs',
+  'Grasica':       'thymus',
+  'Tetnice':       'artery',
+  'Zyly':          'vein',
+  'Kapilary':      'capillary',
+  'Erytrocyty':    'red blood cells',
+  'Osocze':        'blood plasma',
+  'Chlonka':       'lymph',
+  'Naczynia_limfatyczne':'lymphatic vessel',
+  'Watroba':       'liver',
+  'Zoladek':       'stomach',
+  'Sledziona':     'spleen',
+  'Trzustka':      'pancreas',
+  'Jelito_cienkie':'small intestine',
+  'Jelito_grube':  'colon',
+  'Nerki':         'kidneys',
+  'Nerka':         'kidney',
+  'Nadnercza':     'adrenal gland',
+  'Tetnica_nerkowa':'renal artery',
+  'Nefron':        'nephron',
+  'Moczowody':     'ureter',
+  'Kregoslup':     'spine',
+  'Rdzen_kregowy': 'spinal cord',
+  'Pecherz_moczowy':'bladder',
+  'Cewka_moczowa': 'urethra',
+  'Macica':        'uterus',
+  'Jajniki':       'ovary',
+  'Komorka_jajowa':'egg cell',
+  'Zaplodnienie':  'fertilization',
+  'Jadra':         'testicles',
+  'Plemniki':      'sperm',
+  'Miednica':      'pelvis',
+  'Kosc_udowa':    'femur',
+  'Rzepka':        'kneecap',
+  'Chrzastka':     'cartilage',
+  'Stawy':         'joint',
+  'Triceps':       'triceps',
+  'Miesnie_poprzecznie_prazkowane':'skeletal muscle',
+  'Miesnie_gladkie':'smooth muscle',
+  'Sciegna':       'tendon',
+  'Nerwy':         'nerve',
+  'Neurony':       'neuron',
+  'Synapsy':       'synapse',
+  'Synapsa':       'synapse',
+  'Neurotransmiter':'neurotransmitter',
+  'Odruchy':       'reflex',
+  'Hormony':       'hormone',
+  'Glukagon':      'glucagon',
+  'Insulina':      'insulin syringe',
+  'Skora':         'skin',
+  'Naskorek':      'epidermis',
+  'Skora_wlasciwa':'dermis',
+  'Tkanka_podskorna':'subcutaneous tissue',
+  'Wlosy':         'hair',
+  'Paznokcie':     'nail',
+  'Gruczoly_potowe':'sweat gland',
+  'Gruczoly_lojowe':'sebaceous gland',
+};
+
+const RECEIVER = 'http://localhost:9999';
+const DELAY = 800; // ms between requests
+
+function sleep(ms) { return new Promise(r => setTimeout(r, ms)); }
+
+function log(msg) {
+  const el = document.getElementById('log');
+  el.textContent += msg + '\n';
+  el.scrollTop = el.scrollHeight;
+}
+
+async function searchFlaticon(term) {
+  const url = `https://www.flaticon.com/search?word=${encodeURIComponent(term)}&license=free&color=color&style=flat`;
+  try {
+    const resp = await fetch(url, { credentials: 'omit' });
+    const html = await resp.text();
+    // Extract first icon URL from CDN
+    const match = html.match(/cdn-icons-png\.flaticon\.com\/128\/(\d+)\/(\d+)\.png/);
+    if (match) {
+      return { pack: match[1], id: match[2] };
+    }
+    // Fallback: try without style filter
+    const url2 = `https://www.flaticon.com/search?word=${encodeURIComponent(term)}&license=free&color=color`;
+    const resp2 = await fetch(url2, { credentials: 'omit' });
+    const html2 = await resp2.text();
+    const match2 = html2.match(/cdn-icons-png\.flaticon\.com\/128\/(\d+)\/(\d+)\.png/);
+    if (match2) return { pack: match2[1], id: match2[2] };
+    return null;
+  } catch(e) {
+    return null;
+  }
+}
+
+async function downloadIcon(pack, id) {
+  const url = `https://cdn-icons-png.flaticon.com/512/${pack}/${id}.png`;
+  const resp = await fetch(url);
+  const blob = await resp.blob();
+  return new Promise((resolve) => {
+    const reader = new FileReader();
+    reader.onload = () => resolve(reader.result);
+    reader.readAsDataURL(blob);
+  });
+}
+
+async function main() {
+  const entries = Object.entries(SEARCH_MAP);
+  const results = {};
+  let ok = 0, fail = 0;
+
+  for (let i = 0; i < entries.length; i++) {
+    const [key, term] = entries[i];
+    document.getElementById('status').textContent = `${i+1}/${entries.length}: ${key} (${term})`;
+
+    const found = await searchFlaticon(term);
+    await sleep(DELAY);
+
+    if (!found) {
+      log(`✗ ${key}: not found for "${term}"`);
+      fail++;
+      continue;
+    }
+
+    try {
+      const dataUrl = await downloadIcon(found.pack, found.id);
+      await fetch(`${RECEIVER}/icon`, {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({ name: key, data: dataUrl }),
+      });
+      ok++;
+      log(`✓ ${key} → flaticon/${found.pack}/${found.id}.png`);
+      results[key] = `${found.pack}/${found.id}`;
+    } catch(e) {
+      log(`✗ ${key}: download failed — ${e.message}`);
+      fail++;
+    }
+  }
+
+  window._flatIconResults = results;
+  try { await fetch(`${RECEIVER}/done`, { method: 'POST' }); } catch(e) {}
+  document.getElementById('status').textContent = `DONE — ${ok} ok, ${fail} failed`;
+  log('\n=== ID MAPPING ===');
+  log(JSON.stringify(results, null, 2));
+}
+
+main();
+</script>
+</body>
+</html>
