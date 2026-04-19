@@ -67,3 +67,49 @@ create policy "own profile update" on public.profiles        for update using (a
 create policy "own progress read"  on public.lesson_progress for select using (auth.uid() = user_id);
 create policy "own progress write" on public.lesson_progress for insert with check (auth.uid() = user_id);
 create policy "own progress update"on public.lesson_progress for update using (auth.uid() = user_id);
+
+-- 5. Czat — wiadomości między użytkownikami
+-- Uruchom w Supabase Dashboard → SQL Editor
+create table if not exists public.messages (
+  id             uuid        primary key default gen_random_uuid(),
+  from_user_id   uuid        not null references auth.users on delete cascade,
+  to_user_id     uuid        not null references auth.users on delete cascade,
+  content        text        not null check (char_length(content) > 0),
+  created_at     timestamptz not null default now()
+);
+
+alter table public.messages enable row level security;
+
+create policy "read own messages"
+  on public.messages for select
+  using (auth.uid() = from_user_id or auth.uid() = to_user_id);
+
+create policy "send message"
+  on public.messages for insert
+  with check (auth.uid() = from_user_id);
+
+-- Włącz Supabase Realtime dla tabeli messages (wymagane do powiadomień)
+alter publication supabase_realtime add table public.messages;
+
+-- Dodaj xp_earned do user_progress jeśli nie istnieje
+alter table public.user_progress add column if not exists xp_earned integer not null default 0;
+
+-- Preferencja powiadomień o wiadomościach
+alter table public.users add column if not exists msg_notifications boolean not null default true;
+
+-- Usuwanie konta przez zalogowanego użytkownika (wywołaj: supabase.rpc('delete_user'))
+-- Usuń cascade z profiles → auth.users żeby dane rankingowe zostały po usunięciu konta
+alter table public.profiles drop constraint if exists profiles_id_fkey;
+alter table public.profiles add constraint profiles_id_fkey
+  foreign key (id) references auth.users(id) on delete set null deferrable initially deferred;
+
+-- Usuń konto: tylko auth, dane publiczne zostają
+create or replace function public.delete_user()
+returns void
+language plpgsql
+security definer set search_path = ''
+as $$
+begin
+  delete from auth.users where id = auth.uid();
+end;
+$$;

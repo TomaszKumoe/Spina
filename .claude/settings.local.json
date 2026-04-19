@@ -75,7 +75,9 @@
       "Bash(N8N_USER_FOLDER=\"/c/fabryka_ai/n8n_dane/.n8n\" n8n start *)",
       "Bash(N8N_USER_FOLDER=\"C:/fabryka_ai/n8n_dane\" n8n start *)",
       "Bash(taskkill /F /PID 35036)",
-      "Bash(git add *)"
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)",
+      "Bash(git config *)"
     ]
   }
 }

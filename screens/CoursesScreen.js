@@ -35,11 +35,6 @@ function LockIcon({ color, size = 18 }) {
 
 export default function CoursesScreen({ navigation }) {
   const { colors: C } = useTheme();
-  const { lessonProgress } = useProfile();
-  const completedKeys  = lessonProgress.map(p => p.lesson_id);
-  const TOTAL_LESSONS  = 16; // 8 units × 2 parts
-  const doneLessons    = completedKeys.length;
-  const pct            = Math.round((doneLessons / TOTAL_LESSONS) * 100);
 
   return (
     <View style={{ flex:1, backgroundColor:C.bg }}>
@@ -70,27 +65,13 @@ export default function CoursesScreen({ navigation }) {
             </View>
             <View style={{ flex:1 }}>
               <Text style={{ fontSize:15, fontWeight:'800', color:C.text, marginBottom:2 }}>
-                Anatomia · R1
+                Anatomia · 12 rozdziałów
               </Text>
               <Text style={{ fontSize:12, color:C.muted, marginBottom:6 }}>
                 Układ pokarmowy
               </Text>
-              <View style={{ flexDirection:'row', alignItems:'center',
-                justifyContent:'space-between', marginBottom:6 }}>
-                <Text style={{ fontSize:9, fontWeight:'800', textTransform:'uppercase',
-                  letterSpacing:1, color:C.green }}>TWOJE CIAŁO</Text>
-                <Text style={{ fontSize:11, fontWeight:'700', color:C.green }}>
-                  {pct}%
-                </Text>
-              </View>
-              {/* Progress bar */}
-              <View style={{ height:4, backgroundColor:C.border, borderRadius:100, overflow:'hidden' }}>
-                <View style={{ height:'100%', backgroundColor:C.green,
-                  borderRadius:100, width:`${pct}%` }}/>
-              </View>
-              <Text style={{ fontSize:10, color:C.muted, marginTop:6 }}>
-                {doneLessons} z {TOTAL_LESSONS} lekcji ukończone
-              </Text>
+              <Text style={{ fontSize:9, fontWeight:'800', textTransform:'uppercase',
+                letterSpacing:1, color:C.green }}>TWOJE CIAŁO</Text>
             </View>
           </View>
         </View>

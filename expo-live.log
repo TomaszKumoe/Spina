@@ -1,0 +1,15 @@
+env: load .env
+env: export COMFY_URL N8N_KEY N8N_URL OUTPUT SUPABASE_KEY SUPABASE_URL
+Starting project at C:\Users\tomas\spina
+Starting Metro Bundler
+
+warning: Bundler cache is empty, rebuilding (this may take a minute)
+Waiting on http://localhost:8081
+Logs for your project will appear below.
+Android .\index.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Android .\index.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99.6% (1099/1101)
+Android Bundled 4438ms index.js (1190 modules)
+Android .\index.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Android Bundled 3433ms index.js (1188 modules)
+Android .\index.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Android Bundled 33ms index.js (1 module)

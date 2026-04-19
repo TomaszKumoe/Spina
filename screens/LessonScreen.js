@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { View, Text, TouchableOpacity, ActivityIndicator, BackHandler } from 'react-native';
+import { View, Text, TouchableOpacity, ActivityIndicator, BackHandler, Animated, Easing } from 'react-native';
 import Svg, { Path } from 'react-native-svg';
 import { useLessonColors, fT } from '../lesson/lessonTheme';
 import { BASE_L1A } from '../lesson/lessonData';
@@ -11,15 +11,40 @@ import {
   ElimEx, MatchEx, Func3Ex, WriteEx,
 } from '../lesson/ExerciseComponents';
 
+function useFadeSlideIn(delay = 0, dy = 20, duration = 300) {
+  const opacity = useRef(new Animated.Value(0)).current;
+  const translateY = useRef(new Animated.Value(dy)).current;
+  useEffect(() => {
+    Animated.parallel([
+      Animated.timing(opacity,     { toValue: 1, duration, delay, useNativeDriver: true, easing: Easing.out(Easing.quad) }),
+      Animated.timing(translateY,  { toValue: 0, duration, delay, useNativeDriver: true, easing: Easing.out(Easing.quad) }),
+    ]).start();
+  }, []);
+  return { opacity, transform: [{ translateY }] };
+}
+
 function TopBar({ progress, streak, onBack, score }) {
   const lc = useLessonColors();
+  const progressAnim = useRef(new Animated.Value(progress)).current;
+  useEffect(() => {
+    Animated.timing(progressAnim, {
+      toValue: Math.max(0.02, progress),
+      duration: 350,
+      useNativeDriver: false,
+      easing: Easing.out(Easing.quad),
+    }).start();
+  }, [progress]);
+
   return (
     <View style={{ paddingHorizontal: 18, paddingTop: 52, paddingBottom: 8, flexDirection: 'row', alignItems: 'center', gap: 12 }}>
       <TouchableOpacity onPress={onBack} style={{ padding: 10 }}>
         <Text style={{ fontSize: 22, color: lc.bone }}>←</Text>
       </TouchableOpacity>
       <View style={{ flex: 1, height: 5, borderRadius: 3, backgroundColor: lc.faint, overflow: 'hidden' }}>
-        <View style={{ height: '100%', borderRadius: 3, backgroundColor: lc.green, width: `${Math.max(4, progress * 100)}%` }} />
+        <Animated.View style={{
+          height: '100%', borderRadius: 3, backgroundColor: lc.green,
+          width: progressAnim.interpolate({ inputRange: [0, 1], outputRange: ['0%', '100%'] }),
+        }} />
       </View>
       <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
         {streak >= 2 && (
@@ -41,6 +66,9 @@ function TopBar({ progress, streak, onBack, score }) {
 function PartSelector({ timeA, onSelectA, onSelectB, onBack }) {
   const lc = useLessonColors();
   const doneA = timeA !== null;
+  const tagStyle  = useFadeSlideIn(0,  -12, 260);
+  const titleStyle = useFadeSlideIn(80, 16, 320);
+  const cardsStyle = useFadeSlideIn(180, 24, 360);
   return (
     <View style={{ flex: 1, backgroundColor: lc.bg0 }}>
       <TouchableOpacity onPress={onBack} style={{ padding: 10, margin: 16 }}>
@@ -48,19 +76,25 @@ function PartSelector({ timeA, onSelectA, onSelectB, onBack }) {
       </TouchableOpacity>
       <View style={{ flex: 1, alignItems: 'center', justifyContent: 'center', gap: 36, padding: 28 }}>
         <View style={{ alignItems: 'center' }}>
-          <Text style={{ fontSize: 10, fontWeight: '700', color: lc.green, textTransform: 'uppercase', letterSpacing: 2.5, marginBottom: 8 }}>Lekcja 1</Text>
-          <Text style={{ fontSize: 26, fontWeight: '900', color: lc.bone }}>Układ pokarmowy</Text>
-          <Text style={{ fontSize: 13, color: lc.mut, marginTop: 5 }}>Usta · Przełyk · Żołądek</Text>
+          <Animated.Text style={[{ fontSize: 10, fontWeight: '700', color: lc.green, textTransform: 'uppercase', letterSpacing: 2.5, marginBottom: 8 }, tagStyle]}>
+            Lekcja 1
+          </Animated.Text>
+          <Animated.Text style={[{ fontSize: 26, fontWeight: '900', color: lc.bone }, titleStyle]}>
+            Układ pokarmowy
+          </Animated.Text>
+          <Animated.Text style={[{ fontSize: 13, color: lc.mut, marginTop: 5 }, titleStyle]}>
+            Usta · Przełyk · Żołądek
+          </Animated.Text>
         </View>
-        <View style={{ flexDirection: 'row', gap: 28, alignItems: 'center' }}>
+        <Animated.View style={[{ flexDirection: 'row', gap: 28, alignItems: 'center' }, cardsStyle]}>
           {[
             { p: 'a', label: 'Część 1a', sub: 'Usta · Przełyk', done: doneA, time: timeA, active: true, onSel: onSelectA },
             { p: 'b', label: 'Część 1b', sub: 'Żołądek', done: false, time: null, active: doneA, onSel: onSelectB },
           ].map(({ p, label, sub, done, time, active, onSel }) => (
             <TouchableOpacity key={p} onPress={active ? onSel : undefined}
               style={{ alignItems: 'center', gap: 10, opacity: active ? 1 : 0.3 }}>
-              <View style={{ width: 88, height: 88, borderRadius: 44, borderWidth: 4, alignItems: 'center', justifyContent: 'center', backgroundColor: lc.card, borderColor: done ? lc.green : p === 'a' ? lc.amber : lc.blue }}>
-                <Text style={{ fontSize: 24, color: done ? lc.green : active ? (p === 'a' ? lc.amber : lc.blue) : lc.faint }}>★</Text>
+              <View style={{ width: 88, height: 88, borderRadius: 44, borderWidth: 4, alignItems: 'center', justifyContent: 'center', backgroundColor: lc.card, borderColor: done ? lc.green : p === 'a' ? lc.amber : lc.green }}>
+                <Text style={{ fontSize: 24, color: done ? lc.green : active ? (p === 'a' ? lc.amber : lc.green) : lc.faint }}>★</Text>
               </View>
               <Text style={{ fontSize: 13, fontWeight: '800', color: active ? lc.bone : lc.mut }}>{label}</Text>
               <Text style={{ fontSize: 11, color: lc.mut }}>{sub}</Text>
@@ -68,7 +102,7 @@ function PartSelector({ timeA, onSelectA, onSelectB, onBack }) {
               {!done && p === 'a' && <Text style={{ fontSize: 10, color: lc.amber }}>zacznij tutaj</Text>}
             </TouchableOpacity>
           ))}
-        </View>
+        </Animated.View>
       </View>
     </View>
   );
@@ -76,47 +110,92 @@ function PartSelector({ timeA, onSelectA, onSelectB, onBack }) {
 
 function IntroScreen({ part, onStart, onBack, loading, dbError, fromDb }) {
   const lc = useLessonColors();
+
+  const tagStyle    = useFadeSlideIn(0,   -10, 280);
+  const hookStyle   = useFadeSlideIn(120,  22, 380);
+  const statusStyle = useFadeSlideIn(280,   8, 240);
+  const btnSlide    = useRef(new Animated.Value(70)).current;
+  const btnOpacity  = useRef(new Animated.Value(0)).current;
+  const screenOpacity = useRef(new Animated.Value(1)).current;
+
+  useEffect(() => {
+    Animated.parallel([
+      Animated.timing(btnOpacity, { toValue: 1, duration: 380, delay: 220, useNativeDriver: true, easing: Easing.out(Easing.quad) }),
+      Animated.timing(btnSlide,   { toValue: 0, duration: 380, delay: 220, useNativeDriver: true, easing: Easing.out(Easing.back(1.3)) }),
+    ]).start();
+  }, []);
+
+  const handleStart = () => {
+    if (loading) return;
+    Animated.timing(screenOpacity, { toValue: 0, duration: 180, useNativeDriver: true }).start(() => onStart());
+  };
+
   const hooks = { a: 'Żujesz 700 razy dziennie.\nWiesz po co?', b: 'Twój żołądek mógłby strawić\nsam siebie. Prawie.' };
+
   return (
-    <View style={{ flex: 1, backgroundColor: lc.bg0 }}>
+    <Animated.View style={{ flex: 1, backgroundColor: lc.bg0, opacity: screenOpacity }}>
       <TouchableOpacity onPress={onBack} style={{ padding: 10, margin: 16 }}>
         <Text style={{ fontSize: 22, color: lc.bone }}>←</Text>
       </TouchableOpacity>
       <View style={{ flex: 1, alignItems: 'center', justifyContent: 'center', padding: 32, gap: 24 }}>
-        <Text style={{ fontSize: 10, fontWeight: '700', color: lc.green, textTransform: 'uppercase', letterSpacing: 2.5, textAlign: 'center' }}>
+        <Animated.Text style={[{ fontSize: 10, fontWeight: '700', color: lc.green, textTransform: 'uppercase', letterSpacing: 2.5, textAlign: 'center' }, tagStyle]}>
           Układ pokarmowy · Część {part === 'a' ? '1a' : '1b'}
-        </Text>
-        <Text style={{ fontSize: 30, fontWeight: '900', lineHeight: 38, textAlign: 'center', color: lc.bone }}>{hooks[part] || ''}</Text>
-        {loading && (
-          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
-            <ActivityIndicator size="small" color={lc.mut} />
-            <Text style={{ fontSize: 11, color: lc.mut }}>Ładowanie lekcji…</Text>
-          </View>
-        )}
-        {!loading && fromDb && (
-          <Text style={{ fontSize: 10, color: lc.green, opacity: 0.6 }}>✓ lekcja z bazy danych</Text>
-        )}
-        {!loading && dbError && (
-          <Text style={{ fontSize: 10, color: lc.amber, opacity: 0.7 }}>⚠ {dbError} — używam wbudowanej lekcji</Text>
-        )}
+        </Animated.Text>
+        <Animated.Text style={[{ fontSize: 30, fontWeight: '900', lineHeight: 38, textAlign: 'center', color: lc.bone }, hookStyle]}>
+          {hooks[part] || ''}
+        </Animated.Text>
+        <Animated.View style={statusStyle}>
+          {loading && (
+            <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+              <ActivityIndicator size="small" color={lc.mut} />
+              <Text style={{ fontSize: 11, color: lc.mut }}>Ładowanie lekcji…</Text>
+            </View>
+          )}
+          {!loading && fromDb && (
+            <Text style={{ fontSize: 10, color: lc.green, opacity: 0.6 }}>✓ lekcja z bazy danych</Text>
+          )}
+          {!loading && dbError && (
+            <Text style={{ fontSize: 10, color: lc.amber, opacity: 0.7 }}>⚠ {dbError} — używam wbudowanej lekcji</Text>
+          )}
+        </Animated.View>
       </View>
-      <View style={{ backgroundColor: lc.bg2, borderTopLeftRadius: 28, borderTopRightRadius: 28, padding: 24, paddingBottom: 40, borderWidth: 1, borderColor: lc.stroke }}>
-        <TouchableOpacity onPress={onStart} style={[{ width: '100%', padding: 17, borderRadius: 20, backgroundColor: lc.green, alignItems: 'center' }, loading && { opacity: 0.4 }]} disabled={loading}>
+      <Animated.View style={{
+        transform: [{ translateY: btnSlide }], opacity: btnOpacity,
+        backgroundColor: lc.bg2, borderTopLeftRadius: 28, borderTopRightRadius: 28,
+        padding: 24, paddingBottom: 40, borderWidth: 1, borderColor: lc.stroke,
+      }}>
+        <TouchableOpacity onPress={handleStart}
+          style={[{ width: '100%', padding: 17, borderRadius: 20, backgroundColor: lc.green, alignItems: 'center' }, loading && { opacity: 0.4 }]}
+          disabled={loading}>
           <Text style={{ fontSize: 17, fontWeight: '900', color: '#042E14' }}>Zaczynamy →</Text>
         </TouchableOpacity>
-      </View>
-    </View>
+      </Animated.View>
+    </Animated.View>
   );
 }
 
 function OutroScreen({ part, time, score, onContinue, onBack }) {
   const lc = useLessonColors();
-  const endsWithA  = part?.endsWith('A');
-  const nextPart   = endsWithA ? part.replace('A', 'B') : null;
+  const endsWithA = part?.endsWith('A');
+  const nextPart  = endsWithA ? part.replace('A', 'B') : null;
+
+  const headerStyle = useFadeSlideIn(0,   -16, 300);
+  const xpStyle     = useFadeSlideIn(100,  20, 380);
+  const statsStyle  = useFadeSlideIn(220,  24, 340);
+  const badgeStyle  = useFadeSlideIn(340,  16, 300);
+  const btnSlide    = useRef(new Animated.Value(60)).current;
+  const btnOpacity  = useRef(new Animated.Value(0)).current;
+
+  useEffect(() => {
+    Animated.parallel([
+      Animated.timing(btnOpacity, { toValue: 1, duration: 320, delay: 400, useNativeDriver: true }),
+      Animated.timing(btnSlide,   { toValue: 0, duration: 320, delay: 400, useNativeDriver: true, easing: Easing.out(Easing.quad) }),
+    ]).start();
+  }, []);
 
   return (
     <View style={{ flex: 1, backgroundColor: lc.bg0 }}>
-      <View style={{ padding: 18, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
+      <Animated.View style={[{ padding: 18, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }, headerStyle]}>
         <TouchableOpacity onPress={onBack} style={{ padding: 10 }}>
           <Text style={{ fontSize: 22, color: lc.bone }}>←</Text>
         </TouchableOpacity>
@@ -124,9 +203,9 @@ function OutroScreen({ part, time, score, onContinue, onBack }) {
           Część {part?.toLowerCase()} ukończona
         </Text>
         <View style={{ width: 44 }} />
-      </View>
+      </Animated.View>
 
-      <View style={{ padding: 28, alignItems: 'center' }}>
+      <Animated.View style={[{ padding: 28, alignItems: 'center' }, xpStyle]}>
         <Text style={{ fontSize: 11, fontWeight: '700', color: lc.green, textTransform: 'uppercase', letterSpacing: 2.5, marginBottom: 8 }}>Zdobyte XP</Text>
         <Text style={{ fontSize: 80, fontWeight: '900', color: lc.green, lineHeight: 88 }}>
           {score}<Text style={{ fontSize: 20, opacity: 0.6 }}> XP</Text>
@@ -134,46 +213,54 @@ function OutroScreen({ part, time, score, onContinue, onBack }) {
         <Text style={{ fontSize: 13, color: lc.mut, marginTop: 6, textAlign: 'center' }}>
           {endsWithA ? 'Świetna robota — pierwsza połowa za Tobą!' : 'Lekcja ukończona!'}
         </Text>
-      </View>
+      </Animated.View>
 
-      <View style={{ flexDirection: 'row', justifyContent: 'center', gap: 14, paddingHorizontal: 16 }}>
+      <Animated.View style={[{ flexDirection: 'row', justifyContent: 'center', gap: 14, paddingHorizontal: 16 }, statsStyle]}>
         <View style={{ alignItems: 'center', padding: 18, borderRadius: 20, backgroundColor: lc.amber + '14', borderWidth: 1, borderColor: lc.amber + '30', gap: 4 }}>
           <Text style={{ fontSize: 20, fontWeight: '900', color: lc.amber }}>{fT(time || 0)}</Text>
           <Text style={{ fontSize: 10, color: lc.mut, textTransform: 'uppercase', letterSpacing: 1 }}>Czas</Text>
         </View>
-        <View style={{ alignItems: 'center', padding: 18, borderRadius: 20, backgroundColor: lc.blue + '14', borderWidth: 1, borderColor: lc.blue + '30', gap: 4 }}>
-          <Text style={{ fontSize: 20, fontWeight: '900', color: lc.blue }}>{score} XP</Text>
+        <View style={{ alignItems: 'center', padding: 18, borderRadius: 20, backgroundColor: lc.green + '14', borderWidth: 1, borderColor: lc.green + '30', gap: 4 }}>
+          <Text style={{ fontSize: 20, fontWeight: '900', color: lc.green }}>{score} XP</Text>
           <Text style={{ fontSize: 10, color: lc.mut, textTransform: 'uppercase', letterSpacing: 1 }}>Wynik</Text>
         </View>
-      </View>
+      </Animated.View>
 
-      {part === '1A' && (
-        <View style={{ margin: 16, padding: 16, backgroundColor: lc.blue + '14', borderRadius: 16, borderWidth: 1, borderColor: lc.blue + '44', alignItems: 'center' }}>
-          <Text style={{ fontSize: 18, color: lc.blue }}>★</Text>
-          <Text style={{ fontSize: 13, fontWeight: '900', color: lc.blue, marginTop: 4 }}>Odznaka odblokowana: First Step</Text>
-          <Text style={{ fontSize: 12, color: lc.mut, marginTop: 2 }}>Wykonałeś pierwszy krok!</Text>
-        </View>
-      )}
-      {part === '1B' && (
-        <View style={{ margin: 16, padding: 16, backgroundColor: lc.cardHi, borderRadius: 16, borderWidth: 1, borderColor: lc.stroke, alignItems: 'center' }}>
-          <Text style={{ fontSize: 18, color: '#b060ff' }}>★</Text>
-          <Text style={{ fontSize: 13, fontWeight: '900', color: '#b060ff', marginTop: 4 }}>Odznaka odblokowana: First Lesson</Text>
-          <Text style={{ fontSize: 12, color: lc.mut, marginTop: 2 }}>Ukończyłeś pierwszą pełną lekcję!</Text>
-        </View>
+      {(part === '1A' || part === '1B') && (
+        <Animated.View style={badgeStyle}>
+          {part === '1A' && (
+            <View style={{ margin: 16, padding: 16, backgroundColor: lc.green + '14', borderRadius: 16, borderWidth: 1, borderColor: lc.green + '44', alignItems: 'center' }}>
+              <Text style={{ fontSize: 18, color: lc.green }}>★</Text>
+              <Text style={{ fontSize: 13, fontWeight: '900', color: lc.green, marginTop: 4 }}>Odznaka odblokowana: First Step</Text>
+              <Text style={{ fontSize: 12, color: lc.mut, marginTop: 2 }}>Wykonałeś pierwszy krok!</Text>
+            </View>
+          )}
+          {part === '1B' && (
+            <View style={{ margin: 16, padding: 16, backgroundColor: lc.cardHi, borderRadius: 16, borderWidth: 1, borderColor: lc.stroke, alignItems: 'center' }}>
+              <Text style={{ fontSize: 18, color: '#b060ff' }}>★</Text>
+              <Text style={{ fontSize: 13, fontWeight: '900', color: '#b060ff', marginTop: 4 }}>Odznaka odblokowana: First Lesson</Text>
+              <Text style={{ fontSize: 12, color: lc.mut, marginTop: 2 }}>Ukończyłeś pierwszą pełną lekcję!</Text>
+            </View>
+          )}
+        </Animated.View>
       )}
 
       {endsWithA && nextPart && (
-        <View style={{ marginHorizontal: 16, padding: 14, backgroundColor: lc.faint, borderRadius: 14, alignItems: 'center' }}>
+        <Animated.View style={[{ marginHorizontal: 16, padding: 14, backgroundColor: lc.faint, borderRadius: 14, alignItems: 'center' }, badgeStyle]}>
           <Text style={{ fontSize: 12, color: lc.mut }}>Odblokowano</Text>
           <Text style={{ fontSize: 14, fontWeight: '800', color: lc.bone }}>Część {nextPart?.toLowerCase()} →</Text>
-        </View>
+        </Animated.View>
       )}
 
-      <View style={{ marginTop: 'auto', backgroundColor: lc.bg2, borderTopLeftRadius: 28, borderTopRightRadius: 28, padding: 24, paddingBottom: 40, borderWidth: 1, borderColor: lc.stroke }}>
+      <Animated.View style={{
+        marginTop: 'auto', transform: [{ translateY: btnSlide }], opacity: btnOpacity,
+        backgroundColor: lc.bg2, borderTopLeftRadius: 28, borderTopRightRadius: 28,
+        padding: 24, paddingBottom: 40, borderWidth: 1, borderColor: lc.stroke,
+      }}>
         <TouchableOpacity onPress={onContinue} style={{ width: '100%', padding: 17, borderRadius: 20, backgroundColor: lc.green, alignItems: 'center' }}>
           <Text style={{ fontSize: 17, fontWeight: '900', color: '#042E14' }}>Wróć do mapy →</Text>
         </TouchableOpacity>
-      </View>
+      </Animated.View>
     </View>
   );
 }
@@ -202,6 +289,18 @@ export default function LessonScreen({ navigation, route }) {
   const [exercises, setExercises] = useState(null);
   const [dbError, setDbError]     = useState(null);
   const { saveLessonComplete } = useProfile();
+
+  // Exercise fade+slide animation
+  const exOpacity = useRef(new Animated.Value(1)).current;
+  const exSlide   = useRef(new Animated.Value(0)).current;
+
+  // Playing area fade-in on screen switch
+  const playingOpacity = useRef(new Animated.Value(0)).current;
+
+  // Overlay animations
+  const doneSlide = useRef(new Animated.Value(280)).current;
+  const exitSlide = useRef(new Animated.Value(320)).current;
+  const exitBg    = useRef(new Animated.Value(0)).current;
 
   useEffect(() => {
     if (screen !== 'playing') return;
@@ -258,6 +357,44 @@ export default function LessonScreen({ navigation, route }) {
     return () => { cancelled = true; clearTimeout(timer); };
   }, [chapterNumber, part]);
 
+  // Animate exercise in on every step
+  useEffect(() => {
+    if (screen !== 'playing') return;
+    exOpacity.setValue(0);
+    exSlide.setValue(18);
+    Animated.parallel([
+      Animated.timing(exOpacity, { toValue: 1, duration: 220, useNativeDriver: true, easing: Easing.out(Easing.quad) }),
+      Animated.timing(exSlide,   { toValue: 0, duration: 220, useNativeDriver: true, easing: Easing.out(Easing.quad) }),
+    ]).start();
+  }, [qIdx, screen]);
+
+  // Fade in playing area
+  useEffect(() => {
+    if (screen !== 'playing') return;
+    playingOpacity.setValue(0);
+    Animated.timing(playingOpacity, { toValue: 1, duration: 220, useNativeDriver: true }).start();
+  }, [screen]);
+
+  // Slide up lessonDone sheet
+  useEffect(() => {
+    if (lessonDone) {
+      doneSlide.setValue(280);
+      Animated.spring(doneSlide, { toValue: 0, tension: 260, friction: 22, useNativeDriver: true }).start();
+    }
+  }, [lessonDone]);
+
+  // Slide up / fade confirmExit overlay
+  useEffect(() => {
+    if (confirmExit) {
+      exitSlide.setValue(320);
+      exitBg.setValue(0);
+      Animated.parallel([
+        Animated.spring(exitSlide, { toValue: 0, tension: 260, friction: 22, useNativeDriver: true }),
+        Animated.timing(exitBg,    { toValue: 1, duration: 220, useNativeDriver: true }),
+      ]).start();
+    }
+  }, [confirmExit]);
+
   const beginPlaying = () => {
     const q = [...exercises];
     queueRef.current = q;
@@ -282,7 +419,8 @@ export default function LessonScreen({ navigation, route }) {
       queueRef.current = newQ;
       setQueue(newQ);
     }
-    advance();
+    // Fade out current exercise, then advance
+    Animated.timing(exOpacity, { toValue: 0, duration: 120, useNativeDriver: true }).start(() => advance());
   };
 
   const [elapsedTime, setElapsedTime] = useState(0);
@@ -296,7 +434,7 @@ export default function LessonScreen({ navigation, route }) {
       const el = Math.round((Date.now() - startTs) / 1000);
       setElapsedTime(el);
       playWin();
-      saveLessonComplete(part, scoreRef.current)
+      saveLessonComplete(`${chapterNumber}:${part}`, scoreRef.current)
         .catch(e => setSaveError(e?.message ?? String(e)));
       setLessonDone(true);
     }
@@ -338,9 +476,9 @@ export default function LessonScreen({ navigation, route }) {
   const prompt = currentEx.p || (currentEx.t === 'IDENTIFY' ? 'Co to jest?' : '');
 
   return (
-    <View style={{ flex: 1, backgroundColor: lc.bg0 }}>
+    <Animated.View style={{ flex: 1, backgroundColor: lc.bg0, opacity: playingOpacity }}>
       <TopBar progress={qIdx / fixedTotal} streak={streak} onBack={() => setConfirmExit(true)} score={score} />
-      <View style={{ flex: 1 }}>
+      <Animated.View style={{ flex: 1, opacity: exOpacity, transform: [{ translateY: exSlide }] }}>
         {currentEx.t === 'IDENTIFY' && <IdentifyEx ex={currentEx} onDone={handleDone} prompt={prompt} key={`${part}-${qIdx}`} />}
         {currentEx.t === 'TAP'      && <TapEx      ex={currentEx} onDone={handleDone} prompt={prompt} key={`${part}-${qIdx}`} />}
         {currentEx.t === 'FUNC1'    && <Func1Ex    ex={currentEx} onDone={handleDone} prompt={prompt} key={`${part}-${qIdx}`} />}
@@ -349,10 +487,19 @@ export default function LessonScreen({ navigation, route }) {
         {currentEx.t === 'MATCH'    && <MatchEx    ex={currentEx} onDone={handleDone} prompt={prompt} key={`${part}-${qIdx}`} />}
         {currentEx.t === 'FUNC3'    && <Func3Ex    ex={currentEx} onDone={handleDone} prompt={prompt} key={`${part}-${qIdx}`} />}
         {currentEx.t === 'WRITE'    && <WriteEx    ex={currentEx} onDone={handleDone} prompt={prompt} key={`${part}-${qIdx}`} />}
-      </View>
+      </Animated.View>
+
       {confirmExit && (
-        <View style={{ position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, backgroundColor: 'rgba(0,0,0,0.6)', justifyContent: 'flex-end' }}>
-          <View style={{ backgroundColor: lc.bg2, borderTopLeftRadius: 28, borderTopRightRadius: 28, padding: 28, paddingBottom: 44, borderWidth: 1, borderColor: lc.stroke }}>
+        <Animated.View style={{
+          position: 'absolute', top: 0, left: 0, right: 0, bottom: 0,
+          justifyContent: 'flex-end',
+          backgroundColor: exitBg.interpolate({ inputRange: [0, 1], outputRange: ['rgba(0,0,0,0)', 'rgba(0,0,0,0.6)'] }),
+        }}>
+          <Animated.View style={{
+            transform: [{ translateY: exitSlide }],
+            backgroundColor: lc.bg2, borderTopLeftRadius: 28, borderTopRightRadius: 28,
+            padding: 28, paddingBottom: 44, borderWidth: 1, borderColor: lc.stroke,
+          }}>
             <Text style={{ fontSize: 18, fontWeight: '900', color: lc.bone, textAlign: 'center', marginBottom: 8 }}>Wyjść z lekcji?</Text>
             <Text style={{ fontSize: 13, color: lc.mut, textAlign: 'center', marginBottom: 24 }}>Postęp tej sesji zostanie utracony.</Text>
             <View style={{ flexDirection: 'row', gap: 12 }}>
@@ -365,11 +512,17 @@ export default function LessonScreen({ navigation, route }) {
                 <Text style={{ fontSize: 15, fontWeight: '800', color: '#fff' }}>Wyjdź</Text>
               </TouchableOpacity>
             </View>
-          </View>
-        </View>
+          </Animated.View>
+        </Animated.View>
       )}
+
       {lessonDone && (
-        <View style={{ position: 'absolute', bottom: 0, left: 0, right: 0, backgroundColor: lc.bg2, borderTopLeftRadius: 28, borderTopRightRadius: 28, padding: 32, paddingBottom: 48, borderWidth: 1, borderColor: lc.stroke, alignItems: 'center' }}>
+        <Animated.View style={{
+          position: 'absolute', bottom: 0, left: 0, right: 0,
+          transform: [{ translateY: doneSlide }],
+          backgroundColor: lc.bg2, borderTopLeftRadius: 28, borderTopRightRadius: 28,
+          padding: 32, paddingBottom: 48, borderWidth: 1, borderColor: lc.stroke, alignItems: 'center',
+        }}>
           <Text style={{ fontSize: 24, fontWeight: '900', color: lc.green, marginBottom: 4 }}>Lekcja ukończona!</Text>
           <Text style={{ fontSize: 14, color: lc.mut, marginBottom: 24 }}>Zdobyłeś {scoreRef.current} XP</Text>
           {saveError ? (
@@ -378,8 +531,8 @@ export default function LessonScreen({ navigation, route }) {
           <TouchableOpacity style={{ width: '100%', padding: 17, borderRadius: 20, backgroundColor: lc.green, alignItems: 'center' }} onPress={goToOutro}>
             <Text style={{ fontSize: 17, fontWeight: '900', color: '#042E14' }}>Zobacz wyniki →</Text>
           </TouchableOpacity>
-        </View>
+        </Animated.View>
       )}
-    </View>
+    </Animated.View>
   );
 }

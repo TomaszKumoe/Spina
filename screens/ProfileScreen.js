@@ -1,11 +1,12 @@
-import React, { useState, useEffect, useMemo } from 'react';
+import React, { useState, useEffect, useMemo, useRef } from 'react';
 import {
   View, Text, ScrollView, TouchableOpacity,
   TextInput, Switch, ActivityIndicator, Image, Alert, Modal, FlatList,
+  KeyboardAvoidingView, Platform,
 } from 'react-native';
 import * as ImagePicker from 'expo-image-picker';
-import Svg, { Circle, Line, Path, Rect, Polygon } from 'react-native-svg';
-import BottomNav from '../components/BottomNav';
+import Svg, { Circle, Line, Path, Rect } from 'react-native-svg';
+import PressScale from '../components/PressScale';
 import { useTheme } from '../theme/ThemeContext';
 import { useProfile, clearProfileCache } from '../lib/useProfile';
 import { supabase, SUPABASE_URL } from '../lib/supabase';
@@ -40,11 +41,11 @@ function memberSince(dateStr) {
 
 // ─ LEAGUE ───────────────────────────────────────────────
 const LEAGUES = [
-  { name:'Cell',   color:'#00aa44', minXp:0    },
-  { name:'Tissue', color:'#4a9ee8', minXp:100  },
-  { name:'Organ',  color:'#b060ff', minXp:300  },
-  { name:'System', color:'#ffcc00', minXp:700  },
-  { name:'Genome', color:'#cc2200', minXp:1500 },
+  { name:'Cell',   color:'#00ee77', minXp:0    },
+  { name:'Tissue', color:'#00ccaa', minXp:300  },
+  { name:'Organ',  color:'#b060ff', minXp:800  },
+  { name:'System', color:'#ffcc00', minXp:1500 },
+  { name:'Genome', color:'#cc2200', minXp:3000 },
 ];
 function currentLeague(xp) {
   let l = LEAGUES[0];
@@ -243,18 +244,23 @@ const SI = {
   Sun:   ({ c }) => <Svg width="20" height="20" viewBox="0 0 20 20" fill="none"><Circle cx="10" cy="10" r="3.5" fill={c}/>{[0,45,90,135,180,225,270,315].map((deg,i)=>{const r=Math.PI*deg/180,x1=10+Math.cos(r)*5.5,y1=10+Math.sin(r)*5.5,x2=10+Math.cos(r)*7.5,y2=10+Math.sin(r)*7.5;return <Line key={i} x1={x1} y1={y1} x2={x2} y2={y2} stroke={c} strokeWidth="1.5" strokeLinecap="round"/>})}</Svg>,
   Lock:  ({ c }) => <Svg width="20" height="20" viewBox="0 0 20 20" fill="none"><Rect x="4" y="9" width="12" height="9" rx="2.5" stroke={c} strokeWidth="1.4" fill="none"/><Path d="M7 9 L7 6.5 C7 4.5 13 4.5 13 6.5 L13 9" stroke={c} strokeWidth="1.4" strokeLinecap="round" fill="none"/><Circle cx="10" cy="13.5" r="1.5" fill={c}/></Svg>,
   Mail:  ({ c }) => <Svg width="20" height="20" viewBox="0 0 20 20" fill="none"><Rect x="2" y="5" width="16" height="11" rx="2" stroke={c} strokeWidth="1.4" fill="none"/><Path d="M2 7 L10 12 L18 7" stroke={c} strokeWidth="1.4" strokeLinecap="round" fill="none"/></Svg>,
-  Trash: ({ c }) => <Svg width="20" height="20" viewBox="0 0 20 20" fill="none"><Line x1="3" y1="6" x2="17" y2="6" stroke={c} strokeWidth="1.4" strokeLinecap="round"/><Path d="M8 6 L8 4 L12 4 L12 6" stroke={c} strokeWidth="1.4" fill="none" strokeLinecap="round" strokeLinejoin="round"/><Path d="M5 6 L6 17 L14 17 L15 6" stroke={c} strokeWidth="1.4" fill="none" strokeLinecap="round" strokeLinejoin="round"/><Line x1="10" y1="9" x2="10" y2="14" stroke={c} strokeWidth="1.4" strokeLinecap="round"/></Svg>,
   Door:  ({ c }) => <Svg width="20" height="20" viewBox="0 0 20 20" fill="none"><Rect x="5" y="2" width="9" height="16" rx="1.5" stroke={c} strokeWidth="1.4" fill="none"/><Circle cx="12" cy="10" r="1" fill={c}/><Line x1="14" y1="8" x2="18" y2="10" stroke={c} strokeWidth="1.4" strokeLinecap="round"/><Line x1="14" y1="12" x2="18" y2="10" stroke={c} strokeWidth="1.4" strokeLinecap="round"/></Svg>,
 };
 
 // ─ SETTINGS SCREEN ──────────────────────────────────────
-function SettingsScreen({ onBack, onSignOut, isDark, onToggleDark, C }) {
+function SettingsScreen({ onBack, onSignOut, onDeleteAccount, isDark, onToggleDark, C }) {
   const [view,          setView]          = useState('main');
   const [notifications, setNotifications] = useState(false);
+  const [msgNotif,      setMsgNotif]      = useState(true);
   const [logoutConfirm, setLogoutConfirm] = useState(false);
 
   useEffect(() => {
     isDailyNotificationScheduled().then(setNotifications);
+    supabase.auth.getUser().then(({ data: { user } }) => {
+      if (!user) return;
+      supabase.from('users').select('msg_notifications').eq('id', user.id).single()
+        .then(({ data }) => { if (data) setMsgNotif(!!data.msg_notifications); });
+    });
   }, []);
 
   async function handleToggleNotifications(value) {
@@ -269,6 +275,19 @@ function SettingsScreen({ onBack, onSignOut, isDark, onToggleDark, C }) {
       await cancelDailyNotification();
     }
     setNotifications(value);
+  }
+
+  async function handleToggleMsgNotif(value) {
+    if (value) {
+      const granted = await requestNotificationPermission();
+      if (!granted) {
+        Alert.alert('Brak uprawnień', 'Włącz powiadomienia w ustawieniach systemu dla aplikacji Spina.');
+        return;
+      }
+    }
+    setMsgNotif(value);
+    const { data: { user } } = await supabase.auth.getUser();
+    if (user) await supabase.from('users').update({ msg_notifications: value }).eq('id', user.id);
   }
 
   const [newPass,       setNewPass]       = useState('');
@@ -288,12 +307,16 @@ function SettingsScreen({ onBack, onSignOut, isDark, onToggleDark, C }) {
   }
 
   async function handleChangeEmail() {
-    if (!newEmail || !newEmail.includes('@')) { setEmailMsg('Podaj poprawny adres e-mail.'); return; }
+    if (!newEmail.toLowerCase().endsWith('@gmail.com')) {
+      setEmailMsg('Adres musi kończyć się na @gmail.com');
+      return;
+    }
     setEmailSaving(true);
-    const { error } = await supabase.auth.updateUser({ email: newEmail });
+    const { data: { user } } = await supabase.auth.getUser();
+    const { error } = await supabase.from('users').update({ email: newEmail.toLowerCase() }).eq('id', user.id);
     setEmailSaving(false);
     if (error) setEmailMsg('Błąd: ' + error.message);
-    else { setEmailMsg('Link weryfikacyjny wysłany na nowy adres.'); setNewEmail(''); }
+    else { setEmailMsg('E-mail został zmieniony!'); setNewEmail(''); }
   }
 
   const tc = { false: C.surface2, true: '#00aa44' };
@@ -360,48 +383,19 @@ function SettingsScreen({ onBack, onSignOut, isDark, onToggleDark, C }) {
         <TextInput value={newEmail} onChangeText={setNewEmail}
           style={{ backgroundColor:C.surface, borderWidth:1, borderColor:C.border,
             borderRadius:14, padding:14, fontSize:14, color:C.text }}
-          placeholder="Nowy adres e-mail" placeholderTextColor={C.muted}
-          keyboardType="email-address" autoCapitalize="none"/>
-        {!!emailMsg && <Text style={{ fontSize:12, color:emailMsg.includes('Błąd') ? C.red : C.green, fontWeight:'600', paddingHorizontal:4 }}>{emailMsg}</Text>}
+          placeholder="twojnazwa@gmail.com" placeholderTextColor={C.muted}
+          keyboardType="email-address" autoCapitalize="none" autoCorrect={false}/>
+        {!!emailMsg && <Text style={{ fontSize:12, color:emailMsg.includes('Błąd') || emailMsg.includes('musi') ? C.red : C.green, fontWeight:'600', paddingHorizontal:4 }}>{emailMsg}</Text>}
         <TouchableOpacity onPress={handleChangeEmail}
           style={[{ backgroundColor:C.green, borderRadius:14, padding:14, alignItems:'center' },
             (emailSaving || !newEmail) && { opacity:0.4 }]}
           disabled={emailSaving || !newEmail}>
           {emailSaving ? <ActivityIndicator color="#fff"/> : <Text style={{ fontSize:14, fontWeight:'800', color:'#fff' }}>Zapisz nowy e-mail</Text>}
         </TouchableOpacity>
-        <Text style={{ fontSize:11, color:C.muted, textAlign:'center', lineHeight:18 }}>
-          Wyślemy link weryfikacyjny na nowy adres.{'\n'}Zmiana wejdzie w życie po kliknięciu linku.
-        </Text>
       </View>
     </View>
   );
 
-  if (view === 'deleteConfirm') return (
-    <View style={{ flex:1, backgroundColor:C.bg }}>
-      <Back label="Usuń konto"/>
-      <View style={{ padding:16, gap:12 }}>
-        <View style={{ backgroundColor:C.surface, borderWidth:1, borderColor:C.border,
-          borderRadius:20, padding:20, alignItems:'center', gap:12 }}>
-          <Text style={{ fontSize:32 }}>⚠️</Text>
-          <Text style={{ fontSize:16, fontWeight:'900', color:C.text, textAlign:'center' }}>
-            Tej operacji nie można cofnąć
-          </Text>
-          <Text style={{ fontSize:13, color:C.muted, textAlign:'center', lineHeight:20 }}>
-            Wszystkie Twoje dane, postępy, XP i streak zostaną trwale usunięte.
-          </Text>
-        </View>
-        <TouchableOpacity onPress={onSignOut}
-          style={{ backgroundColor:C.red, borderRadius:14, padding:14, alignItems:'center' }}>
-          <Text style={{ fontSize:14, fontWeight:'800', color:'#fff' }}>Usuń moje konto</Text>
-        </TouchableOpacity>
-        <TouchableOpacity onPress={() => setView('main')}
-          style={{ backgroundColor:C.surface2, borderWidth:1, borderColor:C.border,
-            borderRadius:14, padding:14, alignItems:'center' }}>
-          <Text style={{ fontSize:14, fontWeight:'800', color:C.text }}>Anuluj</Text>
-        </TouchableOpacity>
-      </View>
-    </View>
-  );
 
   return (
     <View style={{ flex:1, backgroundColor:C.bg }}>
@@ -423,16 +417,20 @@ function SettingsScreen({ onBack, onSignOut, isDark, onToggleDark, C }) {
           />
         </Section>
         <Section title="Powiadomienia">
-          <SRow last
+          <SRow
             icon={<Svg width="20" height="20" viewBox="0 0 20 20" fill="none"><Path d="M10 2.5 C7 2.5 5 5 5 8 L5 13 L3 15 L17 15 L15 13 L15 8 C15 5 13 2.5 10 2.5Z" stroke={ic} strokeWidth="1.4" strokeLinejoin="round" fill="none"/><Path d="M8 15 Q8 17.5 10 17.5 Q12 17.5 12 15" stroke={ic} strokeWidth="1.4" strokeLinecap="round" fill="none"/></Svg>}
             label="Powiadomienia dzienne"
             right={<Switch value={notifications} onValueChange={handleToggleNotifications} trackColor={tc} thumbColor="#fff"/>}
           />
+          <SRow last
+            icon={<Svg width="20" height="20" viewBox="0 0 20 20" fill="none"><Path d="M4 4 L16 4 L16 13 L10 13 L6 17 L6 13 L4 13 Z" stroke={ic} strokeWidth="1.4" strokeLinejoin="round" fill="none"/><Path d="M7 8 L13 8 M7 10.5 L11 10.5" stroke={ic} strokeWidth="1.2" strokeLinecap="round"/></Svg>}
+            label="Powiadomienia o wiadomościach"
+            right={<Switch value={msgNotif} onValueChange={handleToggleMsgNotif} trackColor={tc} thumbColor="#fff"/>}
+          />
         </Section>
         <Section title="Konto">
           <SRow icon={<SI.Lock c={ic}/>}  label="Zmień hasło"  onPress={() => setView('password')}/>
-          <SRow icon={<SI.Mail c={ic}/>}  label="Zmień e-mail" onPress={() => setView('email')}/>
-          <SRow last danger icon={<SI.Trash c={C.red}/>} label="Usuń konto" onPress={() => setView('deleteConfirm')}/>
+          <SRow last icon={<SI.Mail c={ic}/>}  label="Zmień e-mail" onPress={() => setView('email')}/>
         </Section>
         {!logoutConfirm ? (
           <TouchableOpacity onPress={() => setLogoutConfirm(true)}
@@ -663,6 +661,218 @@ function SocialSection({ C, following, setFollowing, onSave, myUserId }) {
   );
 }
 
+// ─ CHAT MODAL ───────────────────────────────────────────
+// Wymaga tabeli: messages(id uuid, from_user_id uuid, to_user_id uuid, content text, created_at timestamptz)
+function ChatModal({ visible, onClose, myId, otherId, otherName, otherNat, C }) {
+  const [messages, setMessages] = useState([]);
+  const [input,    setInput]    = useState('');
+  const [sending,  setSending]  = useState(false);
+  const [loading,  setLoading]  = useState(false);
+  const scrollRef = useRef(null);
+
+  useEffect(() => {
+    if (visible && myId && otherId) fetchMessages();
+  }, [visible, myId, otherId]);
+
+  async function fetchMessages() {
+    setLoading(true);
+    const { data, error } = await supabase
+      .from('messages')
+      .select('id, from_user_id, to_user_id, content, created_at')
+      .or(`from_user_id.eq.${myId},from_user_id.eq.${otherId}`)
+      .or(`to_user_id.eq.${myId},to_user_id.eq.${otherId}`)
+      .order('created_at', { ascending: true });
+    if (!error) {
+      // filtruj tylko tę parę — serwer zwrócił szerszy zestaw
+      setMessages((data || []).filter(m =>
+        (m.from_user_id === myId && m.to_user_id === otherId) ||
+        (m.from_user_id === otherId && m.to_user_id === myId)
+      ));
+    }
+    setLoading(false);
+    setTimeout(() => scrollRef.current?.scrollToEnd({ animated: false }), 100);
+  }
+
+  async function sendMessage() {
+    const text = input.trim();
+    if (!text || !myId || !otherId) return;
+    setSending(true);
+    setInput('');
+    const { data, error } = await supabase.from('messages').insert({
+      from_user_id: myId, to_user_id: otherId, content: text,
+    }).select().single();
+    if (error) {
+      Alert.alert('Błąd wysyłania', error.message);
+      setInput(text);
+    } else {
+      setMessages(prev => [...prev, data]);
+      setTimeout(() => scrollRef.current?.scrollToEnd({ animated: true }), 80);
+    }
+    setSending(false);
+  }
+
+  const ACCENT = '#b060ff';
+
+  return (
+    <Modal visible={visible} animationType="slide" transparent onRequestClose={onClose}>
+      <View style={{ flex: 1, backgroundColor: 'rgba(0,0,0,0.6)', justifyContent: 'flex-end' }}>
+        <KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
+          style={{ backgroundColor: C.bg, borderTopLeftRadius: 28, borderTopRightRadius: 28,
+            maxHeight: '90%', flex: 1, marginTop: '10%' }}>
+
+          {/* Header */}
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12,
+            padding: 16, borderBottomWidth: 1, borderBottomColor: C.border }}>
+            <View style={{ width: 38, height: 38, borderRadius: 19,
+              backgroundColor: ACCENT + '22', borderWidth: 1, borderColor: ACCENT + '55',
+              alignItems: 'center', justifyContent: 'center' }}>
+              <Text style={{ fontSize: 15, fontWeight: '900', color: ACCENT }}>
+                {(otherName || '?').charAt(0).toUpperCase()}
+              </Text>
+            </View>
+            <View style={{ flex: 1 }}>
+              <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
+                <Text style={{ fontSize: 15, fontWeight: '900', color: C.text }}>{otherName}</Text>
+                <FlagImg code={otherNat} size={14}/>
+              </View>
+            </View>
+            <TouchableOpacity onPress={onClose}
+              style={{ width: 32, height: 32, borderRadius: 16, backgroundColor: C.surface2,
+                alignItems: 'center', justifyContent: 'center' }}>
+              <Text style={{ color: C.muted, fontSize: 16 }}>✕</Text>
+            </TouchableOpacity>
+          </View>
+
+          {/* Messages */}
+          {loading ? (
+            <ActivityIndicator color={C.muted} style={{ marginTop: 40 }}/>
+          ) : (
+            <ScrollView ref={scrollRef} style={{ flex: 1 }}
+              contentContainerStyle={{ padding: 16, gap: 8 }}>
+              {messages.length === 0 && (
+                <Text style={{ textAlign: 'center', color: C.muted, marginTop: 40, fontSize: 13 }}>
+                  Napisz pierwszą wiadomość
+                </Text>
+              )}
+              {messages.map(m => {
+                const mine = m.from_user_id === myId;
+                return (
+                  <View key={m.id} style={{ alignItems: mine ? 'flex-end' : 'flex-start' }}>
+                    <View style={{ maxWidth: '78%', backgroundColor: mine ? ACCENT : C.surface2,
+                      borderRadius: 16, borderBottomRightRadius: mine ? 4 : 16,
+                      borderBottomLeftRadius: mine ? 16 : 4,
+                      paddingVertical: 9, paddingHorizontal: 14,
+                      borderWidth: 1, borderColor: mine ? ACCENT : C.border }}>
+                      <Text style={{ fontSize: 14, color: mine ? '#fff' : C.text, lineHeight: 20 }}>
+                        {m.content}
+                      </Text>
+                    </View>
+                    <Text style={{ fontSize: 9, color: C.muted, marginTop: 3, marginHorizontal: 4 }}>
+                      {new Date(m.created_at).toLocaleTimeString('pl', { hour: '2-digit', minute: '2-digit' })}
+                    </Text>
+                  </View>
+                );
+              })}
+            </ScrollView>
+          )}
+
+          {/* Input */}
+          <View style={{ flexDirection: 'row', gap: 8, padding: 12,
+            borderTopWidth: 1, borderTopColor: C.border }}>
+            <TextInput value={input} onChangeText={setInput}
+              style={{ flex: 1, backgroundColor: C.surface2, borderWidth: 1, borderColor: C.border,
+                borderRadius: 20, paddingVertical: 10, paddingHorizontal: 16,
+                fontSize: 14, color: C.text }}
+              placeholder="Wiadomość…" placeholderTextColor={C.muted}
+              onSubmitEditing={sendMessage} returnKeyType="send"/>
+            <TouchableOpacity onPress={sendMessage}
+              disabled={!input.trim() || sending}
+              style={{ width: 44, height: 44, borderRadius: 22,
+                backgroundColor: input.trim() ? ACCENT : C.surface2,
+                alignItems: 'center', justifyContent: 'center' }}>
+              {sending
+                ? <ActivityIndicator color="#fff" size="small"/>
+                : <Text style={{ color: '#fff', fontSize: 18 }}>↑</Text>}
+            </TouchableOpacity>
+          </View>
+        </KeyboardAvoidingView>
+      </View>
+    </Modal>
+  );
+}
+
+// ─ CHAT SECTION ─────────────────────────────────────────
+function ChatSection({ C, following, followers, myUserId }) {
+  const [chatTarget, setChatTarget] = useState(null);
+
+  const people = useMemo(() => {
+    const map = {};
+    [...following, ...followers].forEach(u => {
+      if (u.id && u.id !== myUserId) map[u.id] = u;
+    });
+    return Object.values(map);
+  }, [following, followers]);
+
+  const ACCENT_COLORS = ['#cc2200','#ffcc00','#4a9ee8','#b060ff','#00aa44'];
+  const accentFor = id => ACCENT_COLORS[Math.abs((id?.charCodeAt(0) ?? 0) + (id?.charCodeAt(4) ?? 0)) % ACCENT_COLORS.length];
+
+  if (people.length === 0) {
+    return (
+      <View style={{ backgroundColor: C.surface, borderWidth: 1, borderColor: C.border,
+        borderRadius: 20, padding: 20, alignItems: 'center', gap: 8 }}>
+        <Text style={{ fontSize: 13, fontWeight: '800', color: C.text }}>Czat</Text>
+        <Text style={{ fontSize: 12, color: C.muted, textAlign: 'center' }}>
+          Obserwuj kogoś, żeby móc z nim rozmawiać
+        </Text>
+      </View>
+    );
+  }
+
+  return (
+    <View style={{ backgroundColor: C.surface, borderWidth: 1, borderColor: C.border, borderRadius: 20 }}>
+      <View style={{ padding: 16, paddingBottom: 8, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 12, fontWeight: '800', color: C.text }}>Czat</Text>
+        <Text style={{ fontSize: 10, color: C.muted }}>{people.length} osób</Text>
+      </View>
+      {people.map((person, i) => {
+        const color = accentFor(person.id);
+        const name  = person.name || person.username || 'Użytkownik';
+        return (
+          <TouchableOpacity key={person.id} onPress={() => setChatTarget(person)}
+            style={{ flexDirection: 'row', alignItems: 'center', gap: 12,
+              paddingVertical: 12, paddingHorizontal: 16,
+              borderTopWidth: i === 0 ? 1 : 1, borderTopColor: C.border }}>
+            <View style={{ width: 40, height: 40, borderRadius: 20,
+              backgroundColor: color + '22', borderWidth: 1.5, borderColor: color + '66',
+              alignItems: 'center', justifyContent: 'center' }}>
+              <Text style={{ fontSize: 16, fontWeight: '900', color }}>{name.charAt(0).toUpperCase()}</Text>
+            </View>
+            <View style={{ flex: 1 }}>
+              <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
+                <Text style={{ fontSize: 14, fontWeight: '800', color: C.text }}>{name}</Text>
+                <FlagImg code={person.nationality} size={13}/>
+              </View>
+            </View>
+            <Text style={{ fontSize: 18, color: C.muted }}>›</Text>
+          </TouchableOpacity>
+        );
+      })}
+
+      {chatTarget && (
+        <ChatModal
+          visible={!!chatTarget}
+          onClose={() => setChatTarget(null)}
+          myId={myUserId}
+          otherId={chatTarget.id}
+          otherName={chatTarget.name || chatTarget.username || 'Użytkownik'}
+          otherNat={chatTarget.nationality}
+          C={C}
+        />
+      )}
+    </View>
+  );
+}
+
 // ─ PROFILE SCREEN ───────────────────────────────────────
 export default function ProfileScreen({ navigation }) {
   const { colors: C, isDark, toggle } = useTheme();
@@ -675,10 +885,19 @@ export default function ProfileScreen({ navigation }) {
   const [avatarSaving,   setAvatarSaving]   = useState(false);
   const [avatarTs,       setAvatarTs]       = useState(Date.now());
   const [following,      setFollowing]      = useState([]);
+  const [followers,      setFollowers]      = useState([]);
   const [showNatPicker,  setShowNatPicker]  = useState(false);
+  const [showChat,       setShowChat]       = useState(false);
+  const [showFollowing,  setShowFollowingSection] = useState(false);
 
   useEffect(() => { if (profile?.username) setNameInput(profile.username); }, [profile?.username]);
   useEffect(() => { if (profile?.following?.length) setFollowing(profile.following); }, [profile?.following]);
+  useEffect(() => {
+    if (!profile?.id) return;
+    supabase.from('users').select('id, username, nationality')
+      .like('following', `%${profile.id}%`)
+      .then(({ data }) => setFollowers(data || []));
+  }, [profile?.id]);
 
   const xp       = profile?.xp     ?? 0;
   const streak   = profile?.streak ?? 0;
@@ -697,6 +916,14 @@ export default function ProfileScreen({ navigation }) {
   }
 
   async function handleSignOut() { clearProfileCache(); await supabase.auth.signOut(); }
+
+  async function handleDeleteAccount() {
+    try {
+      await supabase.rpc('delete_user');
+    } catch (_) {}
+    clearProfileCache();
+    await supabase.auth.signOut();
+  }
 
   async function handlePickPhoto() {
     const perm = await ImagePicker.requestMediaLibraryPermissionsAsync();
@@ -741,7 +968,7 @@ export default function ProfileScreen({ navigation }) {
     setAvatarSaving(false);
   }
 
-  if (loading) {
+  if (loading && !profile) {
     return (
       <View style={{ flex:1, backgroundColor:C.bg, justifyContent:'center', alignItems:'center' }}>
         <ActivityIndicator color={C.red}/>
@@ -751,10 +978,11 @@ export default function ProfileScreen({ navigation }) {
 
   if (showSettings) {
     return <SettingsScreen onBack={() => setShowSettings(false)} onSignOut={handleSignOut}
-      isDark={isDark} onToggleDark={toggle} C={C}/>;
+      onDeleteAccount={handleDeleteAccount} isDark={isDark} onToggleDark={toggle} C={C}/>;
   }
 
-  const card = { backgroundColor:C.surface, borderWidth:1, borderColor:C.border, borderRadius:20, padding:16 };
+  const lc   = league.color;
+  const card = { backgroundColor:C.surface, borderWidth:1.5, borderColor: lc + '55', borderRadius:20, padding:16 };
 
   return (
     <View style={{ flex:1, backgroundColor:C.bg }}>
@@ -764,37 +992,77 @@ export default function ProfileScreen({ navigation }) {
         <TouchableOpacity onPress={() => setShowSettings(true)}
           style={{ width:36, height:36, backgroundColor:C.surface2, borderWidth:1,
             borderColor:C.border, borderRadius:10, alignItems:'center', justifyContent:'center' }}>
-          <Text style={{ color:C.text, fontSize:18 }}>⚙</Text>
+          <Svg width={18} height={18} viewBox="0 0 20 20" fill="none">
+            <Circle cx={10} cy={10} r={3} stroke={C.text} strokeWidth={1.5}/>
+            <Path d="M10 2v2M10 16v2M2 10h2M16 10h2M4.22 4.22l1.42 1.42M14.36 14.36l1.42 1.42M4.22 15.78l1.42-1.42M14.36 5.64l1.42-1.42"
+              stroke={C.text} strokeWidth={1.5} strokeLinecap="round"/>
+          </Svg>
         </TouchableOpacity>
       </View>
 
       <ScrollView contentContainerStyle={{ padding:16, paddingBottom:90, gap:12 }}>
 
-        {/* Avatar card */}
+        {/* ── Hero stats ── */}
+        <View style={{ flexDirection:'row', gap:8 }}>
+          <PressScale pressedScale={0.93} tension={280} friction={11} style={{ flex:1 }}>
+            <View style={{ backgroundColor:C.surface, borderWidth:1.5,
+              borderColor:league.color + '55', borderRadius:16, padding:14, alignItems:'center', gap:2 }}>
+              <Text style={{ fontSize:36, fontWeight:'900', color:C.green, lineHeight:40 }}>
+                {followers.length}
+              </Text>
+              <Text style={{ fontSize:10, fontWeight:'800', color:C.muted, textTransform:'uppercase', letterSpacing:0.6 }}>
+                Obserwujący
+              </Text>
+            </View>
+          </PressScale>
+          <PressScale pressedScale={0.93} tension={280} friction={11} style={{ flex:1 }}>
+            <View style={{ backgroundColor:C.surface, borderWidth:1.5,
+              borderColor:C.green + '66', borderRadius:16, padding:14, alignItems:'center', gap:2 }}>
+              <Text style={{ fontSize:36, fontWeight:'900', color:C.green, lineHeight:40 }}>
+                {xp}
+              </Text>
+              <Text style={{ fontSize:10, fontWeight:'800', color:C.muted, textTransform:'uppercase', letterSpacing:0.6 }}>
+                XP
+              </Text>
+            </View>
+          </PressScale>
+          <PressScale pressedScale={0.93} tension={280} friction={11} style={{ flex:1 }}>
+            <View style={{ backgroundColor: league.color + '18', borderWidth:1.5,
+              borderColor:league.color + '55', borderRadius:16, padding:14, alignItems:'center', gap:2 }}>
+              <Text style={{ fontSize:24, fontWeight:'900', color:league.color, lineHeight:30 }}>
+                {league.name}
+              </Text>
+              <Text style={{ fontSize:10, fontWeight:'800', color:C.muted, textTransform:'uppercase', letterSpacing:0.6 }}>
+                Liga
+              </Text>
+            </View>
+          </PressScale>
+        </View>
+
+        {/* ── Avatar card ── */}
         <View style={card}>
           <View style={{ flexDirection:'row', alignItems:'center', gap:16,
             marginBottom:editing ? 16 : 0 }}>
 
-            {/* Avatar + photo button */}
             <TouchableOpacity onPress={handlePickPhoto} disabled={avatarSaving}
               style={{ opacity: avatarSaving ? 0.6 : 1 }}>
               {profile?.avatar_url && !avatarSaving ? (
                 <Image source={{ uri: profile.avatar_url + '?t=' + avatarTs }}
-                  style={{ width:64, height:64, borderRadius:32 }} />
+                  style={{ width:60, height:60, borderRadius:30 }} />
               ) : (
-                <View style={{ width:64, height:64, borderRadius:32,
+                <View style={{ width:60, height:60, borderRadius:30,
                   backgroundColor:'#7b4f9e', alignItems:'center', justifyContent:'center' }}>
                   {avatarSaving
                     ? <ActivityIndicator color="#fff" size="small"/>
-                    : <Text style={{ fontSize:28, fontWeight:'800', color:'#fff' }}>
+                    : <Text style={{ fontSize:26, fontWeight:'800', color:'#fff' }}>
                         {dispName.charAt(0).toUpperCase()}
                       </Text>}
                 </View>
               )}
-              <View style={{ position:'absolute', bottom:0, right:0, width:20, height:20,
-                borderRadius:10, backgroundColor:C.surface2, borderWidth:1.5,
+              <View style={{ position:'absolute', bottom:0, right:0, width:18, height:18,
+                borderRadius:9, backgroundColor:C.surface2, borderWidth:1.5,
                 borderColor:C.border, alignItems:'center', justifyContent:'center' }}>
-                <Svg width={11} height={11} viewBox="0 0 11 11">
+                <Svg width={10} height={10} viewBox="0 0 11 11">
                   <Line x1={5.5} y1={1} x2={5.5} y2={10} stroke={C.muted} strokeWidth={1.8} strokeLinecap="round"/>
                   <Line x1={1} y1={5.5} x2={10} y2={5.5} stroke={C.muted} strokeWidth={1.8} strokeLinecap="round"/>
                 </Svg>
@@ -802,42 +1070,24 @@ export default function ProfileScreen({ navigation }) {
             </TouchableOpacity>
 
             <View style={{ flex:1 }}>
-              {/* Name + flag */}
               <View style={{ flexDirection:'row', alignItems:'center', gap:6, marginBottom:2 }}>
                 <Text style={{ fontSize:17, fontWeight:'900', color:C.text }}>{dispName}</Text>
                 <FlagImg code={natCode} size={16} />
               </View>
-              <Text style={{ fontSize:11, color:C.muted, marginBottom:8 }}>
+              <Text style={{ fontSize:11, color:C.muted, marginBottom:6 }}>
                 {memberSince(profile?.authCreatedAt) ?? 'Członek'}
               </Text>
-              <View style={{ flexDirection:'row', gap:6, alignItems:'center', flexWrap:'wrap' }}>
-                <View style={{ backgroundColor:league.color+'22', borderRadius:100,
-                  paddingVertical:3, paddingHorizontal:10, borderWidth:1, borderColor:league.color }}>
-                  <Text style={{ fontSize:11, fontWeight:'700', color:league.color }}>{league.name}</Text>
-                </View>
-                {streak > 0 && (
-                  <View style={{ flexDirection:'row', alignItems:'center', gap:4,
-                    backgroundColor:'#cc220022', borderRadius:100,
-                    paddingVertical:3, paddingHorizontal:10, borderWidth:1, borderColor:'#cc2200' }}>
-                    <Svg width={8} height={11} viewBox="0 0 9 13">
-                      <Path d="M5.5 0L2 6H5L2.5 13L9 5H5.5L7 0Z" fill="#cc2200"/>
-                    </Svg>
-                    <Text style={{ fontSize:11, fontWeight:'700', color:'#cc2200' }}>{streak}</Text>
-                  </View>
-                )}
-                {/* Nationality badge */}
-                <TouchableOpacity onPress={() => setShowNatPicker(true)}
-                  style={{ flexDirection:'row', alignItems:'center', gap:5,
-                    backgroundColor:C.surface2, borderRadius:100,
-                    paddingVertical:3, paddingHorizontal:10, borderWidth:1, borderColor:C.border }}>
-                  {natCode
-                    ? <><FlagImg code={natCode} size={13} />
-                        <Text style={{ fontSize:11, fontWeight:'700', color:C.muted }}>
-                          {COUNTRIES.find(c => c.code === natCode)?.name ?? natCode}
-                        </Text></>
-                    : <Text style={{ fontSize:11, fontWeight:'700', color:C.muted }}>+ Kraj</Text>}
-                </TouchableOpacity>
-              </View>
+              <TouchableOpacity onPress={() => setShowNatPicker(true)}
+                style={{ flexDirection:'row', alignItems:'center', gap:5, alignSelf:'flex-start',
+                  backgroundColor:C.surface2, borderRadius:100,
+                  paddingVertical:3, paddingHorizontal:10, borderWidth:1, borderColor:C.border }}>
+                {natCode
+                  ? <><FlagImg code={natCode} size={12} />
+                      <Text style={{ fontSize:11, fontWeight:'700', color:C.muted }}>
+                        {COUNTRIES.find(c => c.code === natCode)?.name ?? natCode}
+                      </Text></>
+                  : <Text style={{ fontSize:11, fontWeight:'700', color:C.muted }}>+ Kraj</Text>}
+              </TouchableOpacity>
             </View>
 
             <TouchableOpacity onPress={() => setEditing(e => !e)}
@@ -873,47 +1123,54 @@ export default function ProfileScreen({ navigation }) {
           )}
         </View>
 
-        {/* Stat cards */}
-        <View style={{ flexDirection:'row', gap:8 }}>
-          <View style={{ flex:1, backgroundColor:C.red, borderRadius:16, padding:12 }}>
-            <Text style={{ fontSize:9, color:'#ffccbb', fontWeight:'700', textTransform:'uppercase', letterSpacing:0.8, marginBottom:2 }}>Łączne XP</Text>
-            <View style={{ flexDirection:'row', alignItems:'center', gap:4 }}>
-              <Svg width="14" height="14" viewBox="0 0 22 22" fill="none">
-                <Polygon points="11,2 14,8 21,9 16,14 17,21 11,18 5,21 6,14 1,9 8,8" fill="#fff"/>
-              </Svg>
-              <Text style={{ fontSize:22, fontWeight:'900', color:'#fff' }}>{xp}</Text>
-            </View>
-            <Text style={{ fontSize:10, color:'#ffccbb', fontWeight:'600' }}>doświadczenie</Text>
-          </View>
-          <View style={{ flex:1, backgroundColor:'#ffcc00', borderRadius:16, padding:12 }}>
-            <Text style={{ fontSize:9, color:'#5a4000', fontWeight:'700', textTransform:'uppercase', letterSpacing:0.8, marginBottom:2 }}>Streak</Text>
-            <Text style={{ fontSize:22, fontWeight:'900', color:'#1a1000', lineHeight:26 }}>{streak}</Text>
-            <Text style={{ fontSize:10, color:'#5a4000', fontWeight:'600' }}>dni z rzędu</Text>
-          </View>
-          <View style={{ flex:1, backgroundColor:league.color, borderRadius:16, padding:12 }}>
-            <Text style={{ fontSize:9, color:'rgba(255,255,255,0.7)', fontWeight:'700', textTransform:'uppercase', letterSpacing:0.8, marginBottom:2 }}>Liga</Text>
-            <View style={{ flexDirection:'row', alignItems:'center', gap:5 }}>
-              <LeagueIcon color="#fff" size={16}/>
-              <Text style={{ fontSize:16, fontWeight:'900', color:'#fff' }}>{league.name}</Text>
-            </View>
-            {next && <Text style={{ fontSize:10, color:'rgba(255,255,255,0.75)', fontWeight:'600' }}>{next.minXp - xp} XP do {next.name}</Text>}
-          </View>
+        {/* ── Social shortcuts ── */}
+        <View style={{ backgroundColor:C.surface, borderWidth:1.5, borderColor:lc+'55', borderRadius:16 }}>
+          <TouchableOpacity onPress={() => { setShowChat(v => !v); setShowFollowingSection(false); }}
+            style={{ flexDirection:'row', alignItems:'center', paddingVertical:14, paddingHorizontal:16,
+              borderBottomWidth:1, borderBottomColor:C.border }}>
+            <Svg width={18} height={18} viewBox="0 0 20 20" fill="none">
+              <Path d="M4 4L16 4L16 13L10 13L6 17L6 13L4 13Z" stroke={C.text} strokeWidth={1.4} strokeLinejoin="round" fill="none"/>
+            </Svg>
+            <Text style={{ flex:1, fontSize:14, fontWeight:'700', color:C.text, marginLeft:10 }}>Czat</Text>
+            <Text style={{ fontSize:18, color:C.muted }}>{showChat ? '∧' : '∨'}</Text>
+          </TouchableOpacity>
+          <TouchableOpacity onPress={() => { setShowFollowingSection(v => !v); setShowChat(false); }}
+            style={{ flexDirection:'row', alignItems:'center', paddingVertical:14, paddingHorizontal:16 }}>
+            <Svg width={18} height={18} viewBox="0 0 20 20" fill="none">
+              <Path d="M13 11C15.2 11 17 12.8 17 15v2H3v-2c0-2.2 1.8-4 4-4h6z" stroke={C.text} strokeWidth={1.4} fill="none"/>
+              <Circle cx={10} cy={7} r={3} stroke={C.text} strokeWidth={1.4} fill="none"/>
+            </Svg>
+            <Text style={{ flex:1, fontSize:14, fontWeight:'700', color:C.text, marginLeft:10 }}>
+              Obserwowani
+              {following.length > 0 && <Text style={{ color:C.muted }}> · {following.length}</Text>}
+            </Text>
+            <Text style={{ fontSize:18, color:C.muted }}>{showFollowing ? '∧' : '∨'}</Text>
+          </TouchableOpacity>
         </View>
 
-        {/* Activity chart */}
-        <ActivityChart lessonProgress={lessonProgress} streak={streak} C={C}/>
+        {showChat && (
+          <ChatSection C={C} following={following} followers={followers} myUserId={profile?.id}/>
+        )}
+        {showFollowing && (
+          <SocialSection C={C} following={following} setFollowing={setFollowing} onSave={saveFollowing} myUserId={profile?.id}/>
+        )}
 
-        {/* Social */}
-        <SocialSection C={C} following={following} setFollowing={setFollowing} onSave={saveFollowing} myUserId={profile?.id}/>
+        {/* ── Activity chart ── */}
+        <PressScale pressedScale={0.97} tension={250} friction={14}>
+          <ActivityChart lessonProgress={lessonProgress} streak={streak} C={C}/>
+        </PressScale>
 
-        {/* Credits */}
-        <View style={{ alignItems:'center', paddingVertical:12 }}>
-          <Text style={{ fontSize:10, color:C.muted, textAlign:'center', lineHeight:16 }}>
-            Ilustracje anatomiczne pochodzą z{'\n'}
-            <Text style={{ fontWeight:'700' }}>Flaticon.com</Text>
-            {' '}— darmowa biblioteka ikon i ilustracji.
+        {/* ── Dlaczego Spina ── */}
+        <PressScale pressedScale={0.97} tension={250} friction={14}>
+        <View style={{ backgroundColor:C.surface, borderWidth:1, borderColor:C.border,
+          borderRadius:16, padding:16, borderLeftWidth:3, borderLeftColor:C.muted }}>
+          <Text style={{ fontSize:11, fontWeight:'800', textTransform:'uppercase',
+            letterSpacing:1, color:C.muted, marginBottom:6 }}>Dlaczego Spina?</Text>
+          <Text style={{ fontSize:13, color:C.muted, lineHeight:20 }}>
+            Większość ludzi wie więcej o swoim samochodzie niż o własnym ciele. Anatomię, genetykę i biologię można przyswoić jak język — codziennie, w małych porcjach. Spina to robi.
           </Text>
         </View>
+        </PressScale>
 
       </ScrollView>
 
@@ -925,7 +1182,6 @@ export default function ProfileScreen({ navigation }) {
         C={C}
       />
 
-      <BottomNav active="Profile" navigation={navigation}/>
     </View>
   );
 }
